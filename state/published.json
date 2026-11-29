@@ -10798,5 +10798,75 @@
   ],
   "published_at": "2026-11-29T10:00:34+00:00",
   "text": "Середні ціни на пальне на Житомирщині: А-95 — 80,17, ДП — 94,50, Газ — 61,00 грн/л."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "zhytomyr",
+  "kind": "currency",
+  "message_ids": [
+   330
+  ],
+  "published_at": "2026-11-29T17:00:16+00:00",
+  "text": "Курс НБУ на 30 листопада: USD 45,02 грн, готівка 44,80/45,40; EUR 49,35 грн, готівка 48,90/49,90."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "berdychiv",
+  "kind": "currency",
+  "message_ids": [
+   176
+  ],
+  "published_at": "2026-11-29T17:00:16+00:00",
+  "text": "Курс НБУ на 30 листопада: USD 45,02 грн, готівка 44,80/45,40; EUR 49,35 грн, готівка 48,90/49,90."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "korosten",
+  "kind": "currency",
+  "message_ids": [
+   184
+  ],
+  "published_at": "2026-11-29T17:00:16+00:00",
+  "text": "Курс НБУ на 30 листопада: USD 45,02 грн, готівка 44,80/45,40; EUR 49,35 грн, готівка 48,90/49,90."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "zvyahel",
+  "kind": "currency",
+  "message_ids": [
+   196
+  ],
+  "published_at": "2026-11-29T17:00:16+00:00",
+  "text": "Курс НБУ на 30 листопада: USD 45,02 грн, готівка 44,80/45,40; EUR 49,35 грн, готівка 48,90/49,90."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "malyn",
+  "kind": "currency",
+  "message_ids": [
+   207
+  ],
+  "published_at": "2026-11-29T17:00:16+00:00",
+  "text": "Курс НБУ на 30 листопада: USD 45,02 грн, готівка 44,80/45,40; EUR 49,35 грн, готівка 48,90/49,90."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "radomyshl",
+  "kind": "currency",
+  "message_ids": [
+   173
+  ],
+  "published_at": "2026-11-29T17:00:16+00:00",
+  "text": "Курс НБУ на 30 листопада: USD 45,02 грн, готівка 44,80/45,40; EUR 49,35 грн, готівка 48,90/49,90."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "korostyshiv",
+  "kind": "currency",
+  "message_ids": [
+   163
+  ],
+  "published_at": "2026-11-29T17:00:16+00:00",
+  "text": "Курс НБУ на 30 листопада: USD 45,02 грн, готівка 44,80/45,40; EUR 49,35 грн, готівка 48,90/49,90."
  }
 ]
