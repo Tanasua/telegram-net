@@ -12268,5 +12268,75 @@
   ],
   "published_at": "2026-12-06T10:00:23+00:00",
   "text": "Середні ціни на пальне на Житомирщині: А-95 — 79,80, ДП — 93,36, Газ — 59,87 грн/л."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "zhytomyr",
+  "kind": "currency",
+  "message_ids": [
+   351
+  ],
+  "published_at": "2026-12-06T17:00:27+00:00",
+  "text": "Курс НБУ на 7 грудня: USD 45,11 грн, готівка 44,80/45,40; EUR 48,74 грн, готівка 48,50/49,50."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "berdychiv",
+  "kind": "currency",
+  "message_ids": [
+   197
+  ],
+  "published_at": "2026-12-06T17:00:27+00:00",
+  "text": "Курс НБУ на 7 грудня: USD 45,11 грн, готівка 44,80/45,40; EUR 48,74 грн, готівка 48,50/49,50."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "korosten",
+  "kind": "currency",
+  "message_ids": [
+   205
+  ],
+  "published_at": "2026-12-06T17:00:27+00:00",
+  "text": "Курс НБУ на 7 грудня: USD 45,11 грн, готівка 44,80/45,40; EUR 48,74 грн, готівка 48,50/49,50."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "zvyahel",
+  "kind": "currency",
+  "message_ids": [
+   217
+  ],
+  "published_at": "2026-12-06T17:00:27+00:00",
+  "text": "Курс НБУ на 7 грудня: USD 45,11 грн, готівка 44,80/45,40; EUR 48,74 грн, готівка 48,50/49,50."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "malyn",
+  "kind": "currency",
+  "message_ids": [
+   228
+  ],
+  "published_at": "2026-12-06T17:00:27+00:00",
+  "text": "Курс НБУ на 7 грудня: USD 45,11 грн, готівка 44,80/45,40; EUR 48,74 грн, готівка 48,50/49,50."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "radomyshl",
+  "kind": "currency",
+  "message_ids": [
+   194
+  ],
+  "published_at": "2026-12-06T17:00:27+00:00",
+  "text": "Курс НБУ на 7 грудня: USD 45,11 грн, готівка 44,80/45,40; EUR 48,74 грн, готівка 48,50/49,50."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "korostyshiv",
+  "kind": "currency",
+  "message_ids": [
+   184
+  ],
+  "published_at": "2026-12-06T17:00:27+00:00",
+  "text": "Курс НБУ на 7 грудня: USD 45,11 грн, готівка 44,80/45,40; EUR 48,74 грн, готівка 48,50/49,50."
  }
 ]
