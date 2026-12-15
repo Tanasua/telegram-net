@@ -5,8 +5,10 @@
     "quiet_to_hour": 7,
     "max_age_hours": 12,
     "pool_ttl_hours": 10,
-    "national_daily_limit": 4,
-    "national_slot_hours": [12, 17],
+    "national_daily_limit": 1,
+    "national_slot_hours": [
+      9
+    ],
     "alerts_source": "zhytomyrmilitaryadministration",
     "addresses": [
       "Котики",
@@ -20,7 +22,8 @@
     ],
     "address_every": 3,
     "weather_hour": 8,
-    "markets_hour": 19
+    "markets_hour": 19,
+    "alerts_relay": false
   },
   "channels": [
     {

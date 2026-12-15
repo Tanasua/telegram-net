@@ -253,9 +253,12 @@ def cmd_alerts(args) -> int:
     import httpx
 
     config = load_config(args.config)
-    sender = None if args.dry_run else _publisher(required=True)
+    relay_on = config.settings.alerts_relay
+    if not relay_on:
+        logger.warning("Сигнали тривоги на паузі (settings.alerts_relay=false): цикл лише відлічує розклад workflow")
+    sender = None if args.dry_run or not relay_on else _publisher(required=True)
     map_provider = None
-    if not args.no_map:
+    if not args.no_map and relay_on:
         from telegram_net.neptun import capture_map
 
         map_provider = capture_map
