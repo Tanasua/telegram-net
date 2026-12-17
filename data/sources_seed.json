@@ -23,7 +23,7 @@
     "address_every": 3,
     "weather_hour": 8,
     "markets_hour": 19,
-    "alerts_relay": false
+    "alerts_relay": true
   },
   "channels": [
     {
