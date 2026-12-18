@@ -209,6 +209,32 @@ def test_media_comes_from_first_candidate_that_has_it(tmp_path):
     assert [m.url for m in p.media] == ["https://cdn/c2-1.jpg", "https://cdn/c2-2.jpg"]
 
 
+def test_video_cover_frame_is_skipped_when_real_photos_exist(tmp_path):
+    # Як 18.12 з Ортвіном: альбом починається з відео, яке t.me/s не віддає
+    # файлом, — першим у списку стоїть його розмитий кадр-обкладинка.
+    state = _state(tmp_path)
+    cover = {"type": "photo", "url": "https://cdn/c1-cover", "cover": True}
+    state.pool["c1"]["media"] = [cover] + state.pool["c1"]["media"]
+    (first,), _ = prepare(_run([_post(media="first")]), make_config(), state, NOW)
+    assert [m.url for m in first.media] == ["https://cdn/c1-1.jpg"]
+    (album,), _ = prepare(_run([_post()]), make_config(), state, NOW)
+    assert [m.url for m in album.media] == ["https://cdn/c1-1.jpg", "https://cdn/c1-2.jpg"]
+
+
+def test_real_photos_of_later_candidate_beat_cover_of_first(tmp_path):
+    state = _state(tmp_path, ("c1", "local"), ("c2", "local"))
+    state.pool["c1"]["media"] = [{"type": "photo", "url": "https://cdn/c1-cover", "cover": True}]
+    (p,), _ = prepare(_run([_post(candidate_ids=["c1", "c2"], media="first")]), make_config(), state, NOW)
+    assert [m.url for m in p.media] == ["https://cdn/c2-1.jpg"]
+
+
+def test_cover_frame_is_used_when_nothing_else_exists(tmp_path):
+    state = _state(tmp_path)
+    state.pool["c1"]["media"] = [{"type": "photo", "url": "https://cdn/c1-cover", "cover": True}]
+    (p,), _ = prepare(_run([_post(media="first")]), make_config(), state, NOW)
+    assert [m.url for m in p.media] == ["https://cdn/c1-cover"]
+
+
 def test_publish_step_needs_only_httpx():
     """publish.yml ставить лише httpx. Якщо крок публікації потягне bs4, lxml чи
     feedparser (через імпорт модулів збору), workflow впаде ще до першого посту."""

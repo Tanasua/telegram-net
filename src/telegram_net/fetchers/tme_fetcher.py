@@ -7,7 +7,8 @@
 
 Обмеження веб-версії: лише публічні канали з увімкненим переглядом, ~20
 останніх повідомлень на сторінку (старіші — через ?before=<id>), великі відео
-віддаються без посилання на файл — тоді беремо кадр-обкладинку як фото.
+віддаються без посилання на файл — тоді беремо кадр-обкладинку як фото з позначкою
+cover (у пост він іде, лише якщо інших фото немає — див. publish.py).
 """
 
 from __future__ import annotations
@@ -77,7 +78,7 @@ def _message_media(msg: Tag) -> tuple[FetchedMedia, ...]:
         else:
             thumb = _bg_url(el.select_one(".tgme_widget_message_video_thumb"))
             if thumb:
-                media.append(FetchedMedia(type="photo", url=thumb))
+                media.append(FetchedMedia(type="photo", url=thumb, cover=True))
     return tuple(media)
 
 
