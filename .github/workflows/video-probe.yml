@@ -1,0 +1,27 @@
+name: Video probe (service channel only)
+
+# Тимчасова проба: чи може бот брати великі відео з публічних каналів через
+# пересилання у приватний службовий канал. Запускається лише пушем у цю гілку;
+# у канали мережі нічого не надсилає (див. probe/video_probe.py).
+on:
+  push:
+    branches: ["claude/video-probe"]
+    paths: ["probe/**", ".github/workflows/video-probe.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet "httpx>=0.27"
+      - name: Probe
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python probe/video_probe.py
