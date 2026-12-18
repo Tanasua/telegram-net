@@ -1,522 +1,6 @@
 [
  {
   "candidate_ids": [
-   "299cc573"
-  ],
-  "channel_id": "zhytomyr",
-  "kind": "local",
-  "message_ids": [
-   247
-  ],
-  "published_at": "2026-11-18T07:18:04+00:00",
-  "run_id": "2026-11-18T07-48",
-  "source_urls": [
-   "https://zhitomir-online.com/u-zhytomyrskomu-adminsudi-pratsiuiut-20-suddiv-a-za-normatyvom-potribno-252-navantazhennia-nayvyshche-v-ukraini.html"
-  ],
-  "text": "⚖️ У Житомирському адмінсуді працює 20 суддів замість потрібних за нормативом 252\n\nЗа даними мапи судів, за дев'ять місяців 2026 року до суду надійшло 42 674 справи й матеріали, у середньому по 2133 на суддю. Це найбільше навантаження серед окружних адмінсудів України: у 12 разів вище за норму.\n\nНа цей час уже надійшло більше справ, ніж за весь 2025 рік (39 894), коли перевищення нормативу було у 8,5 раза."
- },
- {
-  "candidate_ids": [
-   "7dc884a1",
-   "9ceb5ff9",
-   "1741f50c",
-   "c9e20379",
-   "4894c2a3",
-   "1a5b288e",
-   "9028bf3b",
-   "650ace95",
-   "4d2d7dfb",
-   "2a69974a"
-  ],
-  "channel_id": "berdychiv",
-  "kind": "oblast",
-  "message_ids": [
-   99
-  ],
-  "published_at": "2026-11-18T07:49:19+00:00",
-  "run_id": "2026-11-18T09-47",
-  "source_urls": [
-   "https://t.me/zhytomir_info/31795",
-   "https://t.me/zhytomyr/45371",
-   "https://t.me/korostentoday/38344",
-   "https://t.me/malyn_inform/102012",
-   "https://t.me/Officially_in_Berdychiv/66390",
-   "https://t.me/suspilnezhytomyr/42688",
-   "https://zhitomir-online.com/u-zhytomyrskiy-hromadi-pislia-rosiyskoho-udaru-zahorivsia-promyslovyy-ob-iekt.html",
-   "https://t.me/zhytomyrmilitaryadministration/58293",
-   "https://t.me/DSNS_Zhytomyr/39653",
-   "https://t.me/dsns_telegram/80769"
-  ],
-  "text": "🔥 Уночі росіяни вдарили по промисловому об'єкту в Житомирській громаді\n\nЗа повідомленням голови ОВА Віталія Бунечка, на місці влучання спалахнула пожежа. Рятувальники, попри загрозу повторних ударів, оперативно її ліквідували: працювали 19 рятувальників і 5 одиниць техніки.\n\nІнформація про загиблих і травмованих не надходила."
- },
- {
-  "candidate_ids": [
-   "e742663f"
-  ],
-  "channel_id": "korosten",
-  "kind": "local",
-  "message_ids": [
-   115
-  ],
-  "published_at": "2026-11-18T07:49:19+00:00",
-  "run_id": "2026-11-18T09-47",
-  "source_urls": [
-   "https://korosten-rada.gov.ua/kp-vodokanal-informuye-sogodni-18-11-2026-r-vidsutnist-vody-r-n-lotnogo-pashyny/"
-  ],
-  "text": "🚰 У Коростені сьогодні може не бути води в районі Льотного й Пашини\n\nЧерез аварійно-відновлювальні роботи на вул. Кемського, 46 протягом дня можлива тимчасова відсутність води. Водоканал відновить водопостачання одразу після завершення робіт."
- },
- {
-  "candidate_ids": [
-   "7dc884a1",
-   "9ceb5ff9",
-   "1741f50c",
-   "c9e20379",
-   "4894c2a3",
-   "1a5b288e",
-   "9028bf3b",
-   "650ace95",
-   "4d2d7dfb",
-   "2a69974a"
-  ],
-  "channel_id": "zvyahel",
-  "kind": "oblast",
-  "message_ids": [
-   127
-  ],
-  "published_at": "2026-11-18T07:49:19+00:00",
-  "run_id": "2026-11-18T09-47",
-  "source_urls": [
-   "https://t.me/zhytomir_info/31795",
-   "https://t.me/zhytomyr/45371",
-   "https://t.me/korostentoday/38344",
-   "https://t.me/malyn_inform/102012",
-   "https://t.me/Officially_in_Berdychiv/66390",
-   "https://t.me/suspilnezhytomyr/42688",
-   "https://zhitomir-online.com/u-zhytomyrskiy-hromadi-pislia-rosiyskoho-udaru-zahorivsia-promyslovyy-ob-iekt.html",
-   "https://t.me/zhytomyrmilitaryadministration/58293",
-   "https://t.me/DSNS_Zhytomyr/39653",
-   "https://t.me/dsns_telegram/80769"
-  ],
-  "text": "🔥 Уночі росіяни вдарили по промисловому об'єкту в Житомирській громаді\n\nЗа повідомленням голови ОВА Віталія Бунечка, на місці влучання спалахнула пожежа. Рятувальники, попри загрозу повторних ударів, оперативно її ліквідували: працювали 19 рятувальників і 5 одиниць техніки.\n\nІнформація про загиблих і травмованих не надходила."
- },
- {
-  "candidate_ids": [
-   "7dc884a1",
-   "9ceb5ff9",
-   "1741f50c",
-   "c9e20379",
-   "4894c2a3",
-   "1a5b288e",
-   "9028bf3b",
-   "650ace95",
-   "4d2d7dfb",
-   "2a69974a"
-  ],
-  "channel_id": "malyn",
-  "kind": "oblast",
-  "message_ids": [
-   141
-  ],
-  "published_at": "2026-11-18T07:49:19+00:00",
-  "run_id": "2026-11-18T09-47",
-  "source_urls": [
-   "https://t.me/zhytomir_info/31795",
-   "https://t.me/zhytomyr/45371",
-   "https://t.me/korostentoday/38344",
-   "https://t.me/malyn_inform/102012",
-   "https://t.me/Officially_in_Berdychiv/66390",
-   "https://t.me/suspilnezhytomyr/42688",
-   "https://zhitomir-online.com/u-zhytomyrskiy-hromadi-pislia-rosiyskoho-udaru-zahorivsia-promyslovyy-ob-iekt.html",
-   "https://t.me/zhytomyrmilitaryadministration/58293",
-   "https://t.me/DSNS_Zhytomyr/39653",
-   "https://t.me/dsns_telegram/80769"
-  ],
-  "text": "🔥 Уночі росіяни вдарили по промисловому об'єкту в Житомирській громаді\n\nЗа повідомленням голови ОВА Віталія Бунечка, на місці влучання спалахнула пожежа. Рятувальники, попри загрозу повторних ударів, оперативно її ліквідували: працювали 19 рятувальників і 5 одиниць техніки.\n\nІнформація про загиблих і травмованих не надходила."
- },
- {
-  "candidate_ids": [
-   "7dc884a1",
-   "9ceb5ff9",
-   "1741f50c",
-   "c9e20379",
-   "4894c2a3",
-   "1a5b288e",
-   "9028bf3b",
-   "650ace95",
-   "4d2d7dfb",
-   "2a69974a"
-  ],
-  "channel_id": "radomyshl",
-  "kind": "local",
-  "message_ids": [
-   109
-  ],
-  "published_at": "2026-11-18T07:49:19+00:00",
-  "run_id": "2026-11-18T09-47",
-  "source_urls": [
-   "https://t.me/zhytomir_info/31795",
-   "https://t.me/zhytomyr/45371",
-   "https://t.me/korostentoday/38344",
-   "https://t.me/malyn_inform/102012",
-   "https://t.me/Officially_in_Berdychiv/66390",
-   "https://t.me/suspilnezhytomyr/42688",
-   "https://zhitomir-online.com/u-zhytomyrskiy-hromadi-pislia-rosiyskoho-udaru-zahorivsia-promyslovyy-ob-iekt.html",
-   "https://t.me/zhytomyrmilitaryadministration/58293",
-   "https://t.me/DSNS_Zhytomyr/39653",
-   "https://t.me/dsns_telegram/80769"
-  ],
-  "text": "🔥 Уночі росіяни вдарили по промисловому об'єкту в Житомирській громаді\n\nЗа повідомленням голови ОВА Віталія Бунечка, на місці влучання спалахнула пожежа. Рятувальники, попри загрозу повторних ударів, оперативно її ліквідували: працювали 19 рятувальників і 5 одиниць техніки.\n\nІнформація про загиблих і травмованих не надходила."
- },
- {
-  "candidate_ids": [
-   "7dc884a1",
-   "9ceb5ff9",
-   "1741f50c",
-   "c9e20379",
-   "4894c2a3",
-   "1a5b288e",
-   "9028bf3b",
-   "650ace95",
-   "4d2d7dfb",
-   "2a69974a"
-  ],
-  "channel_id": "korostyshiv",
-  "kind": "local",
-  "message_ids": [
-   99
-  ],
-  "published_at": "2026-11-18T07:49:19+00:00",
-  "run_id": "2026-11-18T09-47",
-  "source_urls": [
-   "https://t.me/zhytomir_info/31795",
-   "https://t.me/zhytomyr/45371",
-   "https://t.me/korostentoday/38344",
-   "https://t.me/malyn_inform/102012",
-   "https://t.me/Officially_in_Berdychiv/66390",
-   "https://t.me/suspilnezhytomyr/42688",
-   "https://zhitomir-online.com/u-zhytomyrskiy-hromadi-pislia-rosiyskoho-udaru-zahorivsia-promyslovyy-ob-iekt.html",
-   "https://t.me/zhytomyrmilitaryadministration/58293",
-   "https://t.me/DSNS_Zhytomyr/39653",
-   "https://t.me/dsns_telegram/80769"
-  ],
-  "text": "🔥 Уночі росіяни вдарили по промисловому об'єкту в Житомирській громаді\n\nЗа повідомленням голови ОВА Віталія Бунечка, на місці влучання спалахнула пожежа. Рятувальники, попри загрозу повторних ударів, оперативно її ліквідували: працювали 19 рятувальників і 5 одиниць техніки.\n\nІнформація про загиблих і травмованих не надходила."
- },
- {
-  "candidate_ids": [
-   "7dc884a1",
-   "9ceb5ff9",
-   "1741f50c",
-   "c9e20379",
-   "4894c2a3",
-   "1a5b288e",
-   "9028bf3b",
-   "650ace95",
-   "4d2d7dfb",
-   "2a69974a"
-  ],
-  "channel_id": "zhytomyr",
-  "kind": "local",
-  "message_ids": [
-   248
-  ],
-  "published_at": "2026-11-18T08:04:03+00:00",
-  "run_id": "2026-11-18T09-47",
-  "source_urls": [
-   "https://t.me/zhytomir_info/31795",
-   "https://t.me/zhytomyr/45371",
-   "https://t.me/korostentoday/38344",
-   "https://t.me/malyn_inform/102012",
-   "https://t.me/Officially_in_Berdychiv/66390",
-   "https://t.me/suspilnezhytomyr/42688",
-   "https://zhitomir-online.com/u-zhytomyrskiy-hromadi-pislia-rosiyskoho-udaru-zahorivsia-promyslovyy-ob-iekt.html",
-   "https://t.me/zhytomyrmilitaryadministration/58293",
-   "https://t.me/DSNS_Zhytomyr/39653",
-   "https://t.me/dsns_telegram/80769"
-  ],
-  "text": "🔥 Уночі росіяни вдарили по промисловому об'єкту в Житомирській громаді\n\nЗа повідомленням голови ОВА Віталія Бунечка, на місці влучання спалахнула пожежа. Рятувальники, попри загрозу повторних ударів, оперативно її ліквідували: працювали 19 рятувальників і 5 одиниць техніки.\n\nІнформація про загиблих і травмованих не надходила."
- },
- {
-  "candidate_ids": [
-   "64489432",
-   "4e7b41f9",
-   "3e5cd719"
-  ],
-  "channel_id": "berdychiv",
-  "kind": "oblast",
-  "message_ids": [
-   100
-  ],
-  "published_at": "2026-11-18T08:34:39+00:00",
-  "run_id": "2026-11-18T09-47",
-  "source_urls": [
-   "https://t.me/rio_berdychiv_informatsiya/37319",
-   "https://www.berdichev.biz/zemletrus-u-rumunii-mahnitudoiu-5-7-vidchuly-v-moldov/",
-   "https://t.me/suspilnenews/79451"
-  ],
-  "text": "🌍 Уночі Україну сколихнув землетрус із Румунії: поштовхи відчули й сусіди Бердичева\n\nБлизько 02:48 у румунській сейсмічній зоні Вранча стався землетрус магнітудою близько 5,3–5,7 за різними попередніми даними. Поштовхи зафіксували в кількох областях України, зокрема у Вінницькій і Київській, а також у Молдові."
- },
- {
-  "candidate_ids": [
-   "8fe3daf4",
-   "5c2f3554"
-  ],
-  "channel_id": "korosten",
-  "kind": "oblast",
-  "message_ids": [
-   116
-  ],
-  "published_at": "2026-11-18T08:34:39+00:00",
-  "run_id": "2026-11-18T09-47",
-  "source_urls": [
-   "https://t.me/DSNS_Zhytomyr/39663",
-   "https://zhitomir-online.com/na-pivnochi-zhytomyrshchyny-susidy-vynesly-z-palaiuchoho-budynku-cholovika.html"
-  ],
-  "text": "🚒 В Олевську сусіди винесли з палаючого будинку 29-річного чоловіка\n\nВночі в приватній оселі виникла пожежа. Ще до приїзду рятувальників сусіди винесли чоловіка без свідомості з задимленого будинку. Рятувальники надали йому домедичну допомогу, його госпіталізували з отруєнням чадним газом.\n\nПожежу ліквідували. Попередньо, вона виникла через порушення правил монтажу димаря, остаточну причину встановлюватимуть далі."
- },
- {
-  "candidate_ids": [
-   "bfa1aa4a"
-  ],
-  "channel_id": "zhytomyr",
-  "kind": "local",
-  "message_ids": [
-   249
-  ],
-  "published_at": "2026-11-18T08:49:58+00:00",
-  "run_id": "2026-11-18T09-47",
-  "source_urls": [
-   "https://zhitomir-online.com/u-zhytomyri-shche-12-svitloforiv-pratsiuvatymut-pid-chas-vidkliuchen-obladnannia-obitsiaiut-vstanovyty-za-dva-tyzhni.html"
-  ],
-  "text": "🚦 У Житомирі ще 12 світлофорів працюватимуть під час відключень світла\n\nРезервне живлення для них мають встановити протягом одного–двох тижнів: усі комплекти вже є в постачальника, а монтаж одного триває 1–2 дні. Зараз такі автономні блоки є на 32 світлофорних об'єктах.\n\nНові акумулятори забезпечуватимуть роботу світлофорів 8–12 годин залежно від навантаження."
- },
- {
-  "candidate_ids": [
-   "7dc884a1",
-   "9ceb5ff9",
-   "1741f50c",
-   "c9e20379",
-   "4894c2a3",
-   "1a5b288e",
-   "9028bf3b",
-   "650ace95",
-   "4d2d7dfb",
-   "2a69974a"
-  ],
-  "channel_id": "korosten",
-  "kind": "oblast",
-  "message_ids": [
-   117
-  ],
-  "published_at": "2026-11-18T09:20:51+00:00",
-  "run_id": "2026-11-18T09-47",
-  "source_urls": [
-   "https://t.me/zhytomir_info/31795",
-   "https://t.me/zhytomyr/45371",
-   "https://t.me/korostentoday/38344",
-   "https://t.me/malyn_inform/102012",
-   "https://t.me/Officially_in_Berdychiv/66390",
-   "https://t.me/suspilnezhytomyr/42688",
-   "https://zhitomir-online.com/u-zhytomyrskiy-hromadi-pislia-rosiyskoho-udaru-zahorivsia-promyslovyy-ob-iekt.html",
-   "https://t.me/zhytomyrmilitaryadministration/58293",
-   "https://t.me/DSNS_Zhytomyr/39653",
-   "https://t.me/dsns_telegram/80769"
-  ],
-  "text": "🔥 Уночі росіяни вдарили по промисловому об'єкту в Житомирській громаді\n\nЗа повідомленням голови ОВА Віталія Бунечка, на місці влучання спалахнула пожежа. Рятувальники, попри загрозу повторних ударів, оперативно її ліквідували: працювали 19 рятувальників і 5 одиниць техніки.\n\nІнформація про загиблих і травмованих не надходила."
- },
- {
-  "candidate_ids": [
-   "b6c37c73"
-  ],
-  "channel_id": "zhytomyr",
-  "kind": "local",
-  "message_ids": [
-   250
-  ],
-  "published_at": "2026-11-18T09:20:51+00:00",
-  "run_id": "2026-11-18T09-47",
-  "source_urls": [
-   "https://zhitomir-online.com/u-zhytomyri-opratsiuvaly-385-zaiav-na-zhytlovi-vauchery-po-2-mln-hrn-cherez-shcho-vidmovliaiut.html"
-  ],
-  "text": "🏠 У Житомирі опрацювали всі 385 заяв переселенців на житлові ваучери по 2 млн грн\n\nШановні, на засіданні виконкому 18 листопада затвердили два рішення комісії: одне про погодження допомоги, друге про відмову одному заявнику через наявність власного житла. Програма — для учасників бойових дій та людей з інвалідністю внаслідок війни з окупованих територій.\n\nЗ 1 серпня умови стали суворішими: відмовити можуть, якщо заявник чи члени сім'ї продали або подарували житло після 24 лютого 2022 року. Заяву подають через «Дію», ваучер діє п'ять років, гроші перераховують продавцю або банку."
- },
- {
-  "candidate_ids": [
-   "f9fa6217",
-   "58a36f1f",
-   "671abab7",
-   "91f84bc7"
-  ],
-  "channel_id": "berdychiv",
-  "kind": "oblast",
-  "message_ids": [
-   101
-  ],
-  "published_at": "2026-11-18T09:50:11+00:00",
-  "run_id": "2026-11-18T11-48",
-  "source_urls": [
-   "https://t.me/zhytomir_info/31804",
-   "https://zhitomir-online.com/rosiia-atakuvala-enerhoob-iekty-zhytomyra-v-oblasti-zafiksuvaly-novi-znestrumlennia.html",
-   "https://t.me/korostentoday/38355",
-   "https://t.me/Officially_in_Berdychiv/66394"
-  ],
-  "text": "⚡️ Після атаки є руйнування енергетики в Житомирі, в області знеструмлення\n\nУночі й уранці Росія вдарила дронами по енергетиці, зокрема в Житомирі, повідомив прем'єр-міністр Сергій Корецький. За даними Укренерго, без світла є споживачі в Житомирській та ще семи областях.\n\nДо кінця доби діють графіки обмеження потужності для промисловості й погодинних відключень для всіх споживачів (від 1 до 3 черг). Актуальні графіки дивіться на сайті свого оператора."
- },
- {
-  "candidate_ids": [
-   "f9fa6217",
-   "58a36f1f",
-   "671abab7",
-   "91f84bc7"
-  ],
-  "channel_id": "zvyahel",
-  "kind": "oblast",
-  "message_ids": [
-   128
-  ],
-  "published_at": "2026-11-18T09:50:11+00:00",
-  "run_id": "2026-11-18T11-48",
-  "source_urls": [
-   "https://t.me/zhytomir_info/31804",
-   "https://zhitomir-online.com/rosiia-atakuvala-enerhoob-iekty-zhytomyra-v-oblasti-zafiksuvaly-novi-znestrumlennia.html",
-   "https://t.me/korostentoday/38355",
-   "https://t.me/Officially_in_Berdychiv/66394"
-  ],
-  "text": "⚡️ Після атаки є руйнування енергетики в Житомирі, в області знеструмлення\n\nУночі й уранці Росія вдарила дронами по енергетиці, зокрема в Житомирі, повідомив прем'єр-міністр Сергій Корецький. За даними Укренерго, без світла є споживачі в Житомирській та ще семи областях.\n\nДо кінця доби діють графіки обмеження потужності для промисловості й погодинних відключень для всіх споживачів (від 1 до 3 черг). Актуальні графіки дивіться на сайті свого оператора."
- },
- {
-  "candidate_ids": [
-   "f9fa6217",
-   "58a36f1f",
-   "671abab7",
-   "91f84bc7"
-  ],
-  "channel_id": "malyn",
-  "kind": "oblast",
-  "message_ids": [
-   142
-  ],
-  "published_at": "2026-11-18T09:50:11+00:00",
-  "run_id": "2026-11-18T11-48",
-  "source_urls": [
-   "https://t.me/zhytomir_info/31804",
-   "https://zhitomir-online.com/rosiia-atakuvala-enerhoob-iekty-zhytomyra-v-oblasti-zafiksuvaly-novi-znestrumlennia.html",
-   "https://t.me/korostentoday/38355",
-   "https://t.me/Officially_in_Berdychiv/66394"
-  ],
-  "text": "⚡️ Після атаки є руйнування енергетики в Житомирі, в області знеструмлення\n\nУночі й уранці Росія вдарила дронами по енергетиці, зокрема в Житомирі, повідомив прем'єр-міністр Сергій Корецький. За даними Укренерго, без світла є споживачі в Житомирській та ще семи областях.\n\nДо кінця доби діють графіки обмеження потужності для промисловості й погодинних відключень для всіх споживачів (від 1 до 3 черг). Актуальні графіки дивіться на сайті свого оператора."
- },
- {
-  "candidate_ids": [
-   "f9fa6217",
-   "58a36f1f",
-   "671abab7",
-   "91f84bc7"
-  ],
-  "channel_id": "radomyshl",
-  "kind": "oblast",
-  "message_ids": [
-   110
-  ],
-  "published_at": "2026-11-18T09:50:11+00:00",
-  "run_id": "2026-11-18T11-48",
-  "source_urls": [
-   "https://t.me/zhytomir_info/31804",
-   "https://zhitomir-online.com/rosiia-atakuvala-enerhoob-iekty-zhytomyra-v-oblasti-zafiksuvaly-novi-znestrumlennia.html",
-   "https://t.me/korostentoday/38355",
-   "https://t.me/Officially_in_Berdychiv/66394"
-  ],
-  "text": "⚡️ Після атаки є руйнування енергетики в Житомирі, в області знеструмлення\n\nУночі й уранці Росія вдарила дронами по енергетиці, зокрема в Житомирі, повідомив прем'єр-міністр Сергій Корецький. За даними Укренерго, без світла є споживачі в Житомирській та ще семи областях.\n\nДо кінця доби діють графіки обмеження потужності для промисловості й погодинних відключень для всіх споживачів (від 1 до 3 черг). Актуальні графіки дивіться на сайті свого оператора."
- },
- {
-  "candidate_ids": [
-   "ce78de1b",
-   "09d9c1d9"
-  ],
-  "channel_id": "korostyshiv",
-  "kind": "local",
-  "message_ids": [
-   100
-  ],
-  "published_at": "2026-11-18T09:50:11+00:00",
-  "run_id": "2026-11-18T11-48",
-  "source_urls": [
-   "https://polissya.today/u-lisi-pid-korostyshevom-tekhnika-kopaye-pisok-lyudy-obureni-y-pidozryuyut-nezakonnyy-vydobutok",
-   "https://t.me/malyn_inform/102016"
-  ],
-  "text": "🌲 У лісі під Коростишевом техніка копає пісок — люди обурені\n\nОчевидці в районі Долини сфотографували екскаватор, який завантажує пісок із котловану посеред соснового лісу. За їхніми словами, водій посилався на «дозвіл мера». У коментарях частина людей припускає, що пісок везуть на ремонт переправи.\n\nМешканці нагадують, що для видобутку піску потрібні кар'єр і документи, і побоюються, що яма стане стихійним сміттєзвалищем. Громада чекає реакції міської ради, екоінспекції й правоохоронців."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "zhytomyr",
-  "kind": "fuel",
-  "message_ids": [
-   251
-  ],
-  "published_at": "2026-11-18T10:00:27+00:00",
-  "text": "Середні ціни на пальне на Житомирщині: А-95 — 87,30, ДП — 100,92, Газ — 61,78 грн/л."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "berdychiv",
-  "kind": "fuel",
-  "message_ids": [
-   102
-  ],
-  "published_at": "2026-11-18T10:00:27+00:00",
-  "text": "Середні ціни на пальне на Житомирщині: А-95 — 87,30, ДП — 100,92, Газ — 61,78 грн/л."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "korosten",
-  "kind": "fuel",
-  "message_ids": [
-   118
-  ],
-  "published_at": "2026-11-18T10:00:27+00:00",
-  "text": "Середні ціни на пальне на Житомирщині: А-95 — 87,30, ДП — 100,92, Газ — 61,78 грн/л."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "zvyahel",
-  "kind": "fuel",
-  "message_ids": [
-   129
-  ],
-  "published_at": "2026-11-18T10:00:27+00:00",
-  "text": "Середні ціни на пальне на Житомирщині: А-95 — 87,30, ДП — 100,92, Газ — 61,78 грн/л."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "malyn",
-  "kind": "fuel",
-  "message_ids": [
-   143
-  ],
-  "published_at": "2026-11-18T10:00:27+00:00",
-  "text": "Середні ціни на пальне на Житомирщині: А-95 — 87,30, ДП — 100,92, Газ — 61,78 грн/л."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "radomyshl",
-  "kind": "fuel",
-  "message_ids": [
-   111
-  ],
-  "published_at": "2026-11-18T10:00:27+00:00",
-  "text": "Середні ціни на пальне на Житомирщині: А-95 — 87,30, ДП — 100,92, Газ — 61,78 грн/л."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "korostyshiv",
-  "kind": "fuel",
-  "message_ids": [
-   101
-  ],
-  "published_at": "2026-11-18T10:00:27+00:00",
-  "text": "Середні ціни на пальне на Житомирщині: А-95 — 87,30, ДП — 100,92, Газ — 61,78 грн/л."
- },
- {
-  "candidate_ids": [
    "0867ba16",
    "2a3b5e48",
    "afe30583"
@@ -12216,5 +11700,75 @@
    "https://www.berdichev.biz/kompensatsiya-za-vidkliuchennya-svitla-politsiya-poperedzhaie-pro-novu/"
   ],
   "text": "⚠️ Нова афера: «компенсація за відключення світла»\n\nУкраїнцям розсилають у месенджерах повідомлення про нібито державну виплату за тривалі відключення електроенергії. Під виглядом реєстрації на сайті шахраї виманюють особисті й банківські дані. Один житель Житомирського району вже втратив так 23 тисячі гривень.\n\nЯк не потрапити на гачок:\n— не переходьте за сумнівними посиланнями з повідомлень у месенджерах і соцмережах;\n— перевіряйте інформацію про виплати лише на офіційних ресурсах установ;\n— нікому не називайте реквізити картки, паролі, PIN-коди й коди з SMS."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "zhytomyr",
+  "kind": "fuel",
+  "message_ids": [
+   398
+  ],
+  "published_at": "2026-12-18T10:00:24+00:00",
+  "text": "Середні ціни на пальне на Житомирщині: А-95 — 77,05, ДП — 89,80, Газ — 57,24 грн/л."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "berdychiv",
+  "kind": "fuel",
+  "message_ids": [
+   244
+  ],
+  "published_at": "2026-12-18T10:00:24+00:00",
+  "text": "Середні ціни на пальне на Житомирщині: А-95 — 77,05, ДП — 89,80, Газ — 57,24 грн/л."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "korosten",
+  "kind": "fuel",
+  "message_ids": [
+   251
+  ],
+  "published_at": "2026-12-18T10:00:24+00:00",
+  "text": "Середні ціни на пальне на Житомирщині: А-95 — 77,05, ДП — 89,80, Газ — 57,24 грн/л."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "zvyahel",
+  "kind": "fuel",
+  "message_ids": [
+   264
+  ],
+  "published_at": "2026-12-18T10:00:24+00:00",
+  "text": "Середні ціни на пальне на Житомирщині: А-95 — 77,05, ДП — 89,80, Газ — 57,24 грн/л."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "malyn",
+  "kind": "fuel",
+  "message_ids": [
+   274
+  ],
+  "published_at": "2026-12-18T10:00:24+00:00",
+  "text": "Середні ціни на пальне на Житомирщині: А-95 — 77,05, ДП — 89,80, Газ — 57,24 грн/л."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "radomyshl",
+  "kind": "fuel",
+  "message_ids": [
+   239
+  ],
+  "published_at": "2026-12-18T10:00:24+00:00",
+  "text": "Середні ціни на пальне на Житомирщині: А-95 — 77,05, ДП — 89,80, Газ — 57,24 грн/л."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "korostyshiv",
+  "kind": "fuel",
+  "message_ids": [
+   228
+  ],
+  "published_at": "2026-12-18T10:00:24+00:00",
+  "text": "Середні ціни на пальне на Житомирщині: А-95 — 77,05, ДП — 89,80, Газ — 57,24 грн/л."
  }
 ]
