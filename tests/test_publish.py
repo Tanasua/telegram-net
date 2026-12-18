@@ -228,6 +228,18 @@ def test_real_photos_of_later_candidate_beat_cover_of_first(tmp_path):
     assert [m.url for m in p.media] == ["https://cdn/c2-1.jpg"]
 
 
+def test_video_goes_first_and_wins_over_photos_of_earlier_candidate(tmp_path):
+    state = _state(tmp_path, ("c1", "local"), ("c2", "local"))
+    state.pool["c2"]["media"] = [
+        {"type": "photo", "url": "https://cdn/c2-1.jpg"},
+        {"type": "video", "url": "https://cdn/c2-v.mp4", "duration_sec": 30},
+    ]
+    (first,), _ = prepare(_run([_post(candidate_ids=["c1", "c2"], media="first")]), make_config(), state, NOW)
+    assert [(m.type, m.url) for m in first.media] == [("video", "https://cdn/c2-v.mp4")]
+    (album,), _ = prepare(_run([_post(candidate_ids=["c1", "c2"])]), make_config(), state, NOW)
+    assert [m.url for m in album.media] == ["https://cdn/c2-v.mp4", "https://cdn/c2-1.jpg"]
+
+
 def test_cover_frame_is_used_when_nothing_else_exists(tmp_path):
     state = _state(tmp_path)
     state.pool["c1"]["media"] = [{"type": "photo", "url": "https://cdn/c1-cover", "cover": True}]

@@ -500,7 +500,7 @@ def brief_text(brief: dict) -> str:
             for x in (
                 f"фото {photos}" if photos else "",
                 f"відео {videos}" if videos else "",
-                f"кадр з відео {covers}" if covers else "",
+                f"велике відео без файлу (лише кадр) {covers}" if covers else "",
             )
             if x
         ) or "без медіа"

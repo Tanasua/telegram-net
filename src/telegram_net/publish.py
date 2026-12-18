@@ -98,13 +98,18 @@ def _render(headline: str, text: str, channel: ChannelConfig) -> tuple[str, str]
 
 
 def pick_media(candidate_media: Sequence[list[dict]]) -> list[FetchedMedia]:
-    """Медіа для посту — з першого кандидата, де воно є: фото з різних джерел
-    про одну подію зазвичай повторюють одне одного.
+    """Медіа для посту з кандидатів новини. Відео — пріоритетний контент, тому:
 
-    Кадри-обкладинки відео (cover) — не фото з новини, а перший кадр відео, яке
-    не вдалося взяти файлом; він буває розмитим або сильно збільшеним (так 18.12
-    замість фото пса Ортвіна вийшло саме його око). Тому спершу шукаємо справжні
-    фото чи відео в усіх кандидатах, а обкладинку беремо лише як останній варіант.
+    1. перший кандидат, у якого є відео з файлом, — його медіа, відео попереду
+       (з media: first у пост іде саме відео);
+    2. інакше перший кандидат зі справжніми фото;
+    3. кадр-обкладинка відео (cover) — лише якщо більше нічого немає. Це перший
+       кадр відео, яке веб-версія t.me не віддає файлом («Media is too big»);
+       він буває розмитим або сильно збільшеним (так 18.12 замість фото пса
+       Ортвіна вийшло саме його око).
+
+    Фото з різних джерел про одну подію зазвичай повторюють одне одного, тому
+    медіа береться з одного кандидата, а не змішується.
     """
     def convert(items: list[dict]) -> list[FetchedMedia]:
         return [
@@ -112,8 +117,11 @@ def pick_media(candidate_media: Sequence[list[dict]]) -> list[FetchedMedia]:
             for m in items
         ]
 
-    for found in candidate_media:
-        real = [m for m in found if not m.get("cover")]
+    real_lists = [[m for m in found if not m.get("cover")] for found in candidate_media]
+    for real in real_lists:
+        if any(m["type"] == "video" for m in real):
+            return convert([m for m in real if m["type"] == "video"] + [m for m in real if m["type"] != "video"])
+    for real in real_lists:
         if real:
             return convert(real)
     for found in candidate_media:

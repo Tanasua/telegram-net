@@ -78,7 +78,7 @@ def _message_media(msg: Tag) -> tuple[FetchedMedia, ...]:
         else:
             thumb = _bg_url(el.select_one(".tgme_widget_message_video_thumb"))
             if thumb:
-                media.append(FetchedMedia(type="photo", url=thumb, cover=True))
+                media.append(FetchedMedia(type="photo", url=thumb, duration_sec=duration, cover=True))
     return tuple(media)
 
 
