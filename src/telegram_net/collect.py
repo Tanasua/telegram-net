@@ -186,7 +186,15 @@ def _consider(
     if source.type == "telegram" and len(text) < MIN_SOCIAL_CHARS:
         return {"result": "empty"}
     published_at = item.published_at
-    media = [{"type": m.type, "url": m.url, **({"duration_sec": m.duration_sec} if m.duration_sec else {})} for m in item.media]
+    media = [
+        {
+            "type": m.type,
+            "url": m.url,
+            **({"duration_sec": m.duration_sec} if m.duration_sec else {}),
+            **({"cover": True} if m.cover else {}),
+        }
+        for m in item.media
+    ]
     enriched = False
 
     if source.type in ("website", "web_scrape") and articles is not None:
@@ -484,9 +492,18 @@ def brief_text(brief: dict) -> str:
     for c in brief["candidates"]:
         target = c["channel_id"] or "мережа"
         media = c.get("media", [])
-        photos = len([m for m in media if m["type"] == "photo"])
-        videos = len(media) - photos
-        media_note = ", ".join(x for x in (f"фото {photos}" if photos else "", f"відео {videos}" if videos else "") if x) or "без медіа"
+        covers = len([m for m in media if m.get("cover")])
+        photos = len([m for m in media if m["type"] == "photo" and not m.get("cover")])
+        videos = len(media) - photos - covers
+        media_note = ", ".join(
+            x
+            for x in (
+                f"фото {photos}" if photos else "",
+                f"відео {videos}" if videos else "",
+                f"велике відео без файлу (лише кадр) {covers}" if covers else "",
+            )
+            if x
+        ) or "без медіа"
         age = f"{c['age_minutes']} хв" if c.get("age_minutes") is not None else "час невідомий"
         text = c["text"]
         tail = ""
