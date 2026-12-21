@@ -2,76 +2,6 @@
  {
   "candidate_ids": [],
   "channel_id": "zhytomyr",
-  "kind": "currency",
-  "message_ids": [
-   305
-  ],
-  "published_at": "2026-11-21T17:00:18+00:00",
-  "text": "Курс НБУ на 23 листопада: USD 44,93 грн, готівка 44,75/45,45; EUR 49,28 грн, готівка 49,15/50,15."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "berdychiv",
-  "kind": "currency",
-  "message_ids": [
-   151
-  ],
-  "published_at": "2026-11-21T17:00:18+00:00",
-  "text": "Курс НБУ на 23 листопада: USD 44,93 грн, готівка 44,75/45,45; EUR 49,28 грн, готівка 49,15/50,15."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "korosten",
-  "kind": "currency",
-  "message_ids": [
-   159
-  ],
-  "published_at": "2026-11-21T17:00:18+00:00",
-  "text": "Курс НБУ на 23 листопада: USD 44,93 грн, готівка 44,75/45,45; EUR 49,28 грн, готівка 49,15/50,15."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "zvyahel",
-  "kind": "currency",
-  "message_ids": [
-   171
-  ],
-  "published_at": "2026-11-21T17:00:18+00:00",
-  "text": "Курс НБУ на 23 листопада: USD 44,93 грн, готівка 44,75/45,45; EUR 49,28 грн, готівка 49,15/50,15."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "malyn",
-  "kind": "currency",
-  "message_ids": [
-   182
-  ],
-  "published_at": "2026-11-21T17:00:18+00:00",
-  "text": "Курс НБУ на 23 листопада: USD 44,93 грн, готівка 44,75/45,45; EUR 49,28 грн, готівка 49,15/50,15."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "radomyshl",
-  "kind": "currency",
-  "message_ids": [
-   148
-  ],
-  "published_at": "2026-11-21T17:00:18+00:00",
-  "text": "Курс НБУ на 23 листопада: USD 44,93 грн, готівка 44,75/45,45; EUR 49,28 грн, готівка 49,15/50,15."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "korostyshiv",
-  "kind": "currency",
-  "message_ids": [
-   138
-  ],
-  "published_at": "2026-11-21T17:00:18+00:00",
-  "text": "Курс НБУ на 23 листопада: USD 44,93 грн, готівка 44,75/45,45; EUR 49,28 грн, готівка 49,15/50,15."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "zhytomyr",
   "kind": "weather",
   "message_ids": [
    306
@@ -9154,5 +9084,75 @@
    "https://t.me/rio_berdychiv_informatsiya/38388"
   ],
   "text": "🥉 Бердичівський боксер Олег Чулячеєв — бронза Кубка України\n\nБердичів'янин Олег Чулячеєв виборов бронзу Кубка України з боксу. У півфінальному бою він зустрівся з Олексієм Козелком із Хмельницького — поєдинок пройшов у жорсткій боротьбі. Вітаємо спортсмена! 👏"
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "zhytomyr",
+  "kind": "currency",
+  "message_ids": [
+   420
+  ],
+  "published_at": "2026-12-21T17:00:35+00:00",
+  "text": "Курс НБУ на 22 грудня: USD 45,24 грн, готівка 44,85/45,45; EUR 48,40 грн, готівка 47,90/48,90."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "berdychiv",
+  "kind": "currency",
+  "message_ids": [
+   264
+  ],
+  "published_at": "2026-12-21T17:00:35+00:00",
+  "text": "Курс НБУ на 22 грудня: USD 45,24 грн, готівка 44,85/45,45; EUR 48,40 грн, готівка 47,90/48,90."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "korosten",
+  "kind": "currency",
+  "message_ids": [
+   270
+  ],
+  "published_at": "2026-12-21T17:00:35+00:00",
+  "text": "Курс НБУ на 22 грудня: USD 45,24 грн, готівка 44,85/45,45; EUR 48,40 грн, готівка 47,90/48,90."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "zvyahel",
+  "kind": "currency",
+  "message_ids": [
+   284
+  ],
+  "published_at": "2026-12-21T17:00:35+00:00",
+  "text": "Курс НБУ на 22 грудня: USD 45,24 грн, готівка 44,85/45,45; EUR 48,40 грн, готівка 47,90/48,90."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "malyn",
+  "kind": "currency",
+  "message_ids": [
+   296
+  ],
+  "published_at": "2026-12-21T17:00:35+00:00",
+  "text": "Курс НБУ на 22 грудня: USD 45,24 грн, готівка 44,85/45,45; EUR 48,40 грн, готівка 47,90/48,90."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "radomyshl",
+  "kind": "currency",
+  "message_ids": [
+   256
+  ],
+  "published_at": "2026-12-21T17:00:35+00:00",
+  "text": "Курс НБУ на 22 грудня: USD 45,24 грн, готівка 44,85/45,45; EUR 48,40 грн, готівка 47,90/48,90."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "korostyshiv",
+  "kind": "currency",
+  "message_ids": [
+   245
+  ],
+  "published_at": "2026-12-21T17:00:35+00:00",
+  "text": "Курс НБУ на 22 грудня: USD 45,24 грн, готівка 44,85/45,45; EUR 48,40 грн, готівка 47,90/48,90."
  }
 ]
