@@ -14,6 +14,10 @@ class FetchedMedia:
     type: MediaType
     url: str
     duration_sec: float | None = None
+    # Кадр-обкладинка відео, яке веб-версія t.me не віддає файлом. Це не фото
+    # з новини: часто розмитий або дуже збільшений перший кадр, тому в пост
+    # він іде лише тоді, коли інших фото чи відео немає.
+    cover: bool = False
 
 
 @dataclass(frozen=True)
