@@ -7,7 +7,9 @@ from telegram_net.config import load_config
 
 def test_seed_config_loads_and_is_consistent():
     config = load_config("data/sources_seed.json")
-    assert len(config.channels) == 7 and len(config.active_channels) >= 6
+    assert len(config.channels) == 7
+    # Мережа тимчасово зведена до одного каналу («Мій Бердичів»); решта вимкнені, але лишаються в конфігу.
+    assert [c.channel_id for c in config.active_channels] == ["berdychiv"]
     assert all(c.alert_district for c in config.active_channels)
     channel_ids = {c.channel_id for c in config.channels}
     for s in config.sources:

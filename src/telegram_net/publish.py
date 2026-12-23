@@ -66,6 +66,9 @@ class PreparedPost:
     with_cta: bool
     urgent: bool = False
     run_id: str | None = None
+    cover_title: str | None = None  # є — пост виходить із дизайнерською обкладинкою (фото + заголовок на ньому)
+    cover_photo: str | None = None
+    fallback_html: str | None = None  # звичайний вигляд поста, якщо обкладинку не вдалося зробити
 
 
 @dataclass
@@ -221,6 +224,22 @@ def prepare(decisions: dict, config: Config, state: State, now: dt.datetime | No
             media = media[:1] if media_mode == "first" else media[:MAX_MEDIA_GROUP_SIZE]
 
         plain, html_text = _render(headline, text, channel)
+        cover_title = cover_photo = fallback_html = None
+        if post.get("cover"):
+            photo = next((m for m in media if m.type == "photo"), None) if media else None
+            if photo is None:
+                for cid in candidate_ids:
+                    photo = next((FetchedMedia(type=m["type"], url=m["url"]) for m in state.pool[cid].get("media", []) if m["type"] == "photo"), None)
+                    if photo:
+                        break
+            if photo is None or not headline:
+                fail("cover: потрібні заголовок і фото в кандидата")
+                continue
+            # Заголовок лежить на картинці — у підписі його не дублюємо.
+            fallback_html = html_text
+            cover_title, cover_photo = headline, photo.url
+            plain, html_text = _render("", text, channel)
+            media = [photo]
 
         limit = settings.max_caption_chars if media else settings.max_text_chars
         visible_len = utf16_len(plain) + signature_len(channel)
@@ -240,6 +259,9 @@ def prepare(decisions: dict, config: Config, state: State, now: dt.datetime | No
             with_cta=True,
             urgent=bool(post.get("urgent")),
             run_id=str(decisions.get("run_id")),
+            cover_title=cover_title,
+            cover_photo=cover_photo,
+            fallback_html=fallback_html,
         )
         prepared.append(item)
         in_run.setdefault(channel.channel_id, []).append(item)
@@ -370,6 +392,7 @@ def schedule(prepared: list[PreparedPost], config: Config, state: State, now: dt
                 "run_id": p.run_id,
                 "urgent": p.urgent,
                 "attempts": 0,
+                **({"cover": {"title": p.cover_title, "photo": p.cover_photo, "fallback_html": p.fallback_html}} if p.cover_title else {}),
             }
         )
     return entries
@@ -392,7 +415,10 @@ def drain(config: Config, state: State, publisher: Publisher, now: dt.datetime |
             continue
         media = tuple(FetchedMedia(type=m["type"], url=m["url"], duration_sec=m.get("duration_sec")) for m in entry["media"])
         try:
-            message_ids = publisher.publish(channel.telegram_chat_id, entry["html"], build_media_batches(media))
+            message_ids = _send_cover(publisher, channel, entry) if entry.get("cover") else None
+            if message_ids is None:
+                html_text = entry["cover"]["fallback_html"] if entry.get("cover") else entry["html"]
+                message_ids = publisher.publish(channel.telegram_chat_id, html_text, build_media_batches(media))
         except Exception as exc:
             entry["attempts"] = entry.get("attempts", 0) + 1
             logger.exception("Не вдалося надіслати пост із черги в %s", entry["channel_id"])
@@ -417,6 +443,28 @@ def drain(config: Config, state: State, publisher: Publisher, now: dt.datetime |
         sent_lines.append(f"{entry['channel_id']} · {entry['kind']} · надіслано, повідомлення {message_ids}")
     state.queue = remaining
     return sent_lines, errors
+
+
+def _send_cover(publisher, channel: ChannelConfig, entry: dict) -> list[int] | None:
+    """Пост з дизайнерською обкладинкою: фото джерела + заголовок на ньому.
+    None — не вийшло (немає фото, немає Pillow, видавець не вміє надсилати
+    файл): тоді пост виходить звичайним, новина не губиться."""
+    cover = entry["cover"]
+    send = getattr(publisher, "send_photo_bytes", None)
+    if send is None:
+        return None
+    try:
+        import httpx
+
+        from telegram_net.cover import render_cover
+
+        resp = httpx.get(cover["photo"], follow_redirects=True, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+        resp.raise_for_status()
+        image = render_cover(resp.content, cover["title"], channel)
+    except Exception as exc:
+        logger.warning("Обкладинку не зроблено (%s) — публікую пост звичайно", exc)
+        return None
+    return [send(channel.telegram_chat_id, image, entry["html"], f"cover_{channel.channel_id}.jpg")]
 
 
 def format_report(report: Report) -> str:

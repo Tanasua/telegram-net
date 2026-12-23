@@ -43,7 +43,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install --quiet "httpx>=0.27"
+        run: pip install --quiet "httpx>=0.27" "pillow>=10.0"
 
       - name: Publish
         id: publish
