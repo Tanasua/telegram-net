@@ -74,7 +74,7 @@ class TelegramPublisher:
         if caption:
             data["caption"] = caption
             data["parse_mode"] = "HTML"
-        resp = self._http.post(f"{self._base_url}/sendPhoto", data=data, files={"photo": (filename, image, "image/png")})
+        resp = self._http.post(f"{self._base_url}/sendPhoto", data=data, files={"photo": (filename, image, "image/jpeg" if filename.lower().endswith((".jpg", ".jpeg")) else "image/png")})
         return self._parse("sendPhoto", resp)["result"]["message_id"]
 
     def send_media_group(

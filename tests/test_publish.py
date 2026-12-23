@@ -327,3 +327,60 @@ def test_evening_summary_is_dropped_rather_than_moved_to_morning(tmp_path):
     rubric = {"channel_id": "malyn", "kind": "evening", "text": "Головне за день у Малині."}
     publish_run(_run([_post(candidate_ids=["c1"]), rubric]), config, state, publisher, late)
     assert len(publisher.sent) == 1 and state.queue == []  # новина вийшла, підсумок не переїхав на ранок
+
+
+def test_cover_post_is_validated_and_goes_out_as_generated_image(tmp_path, monkeypatch):
+    state = _state(tmp_path)
+    state.pool["c1"]["media"] = [{"type": "photo", "url": "https://img/1.jpg"}]
+    prepared, errors = prepare(_run([_post(cover=True, headline="Великий заголовок")]), make_config(), state, NOW)
+    assert not errors
+    p = prepared[0]
+    assert p.cover_title == "Великий заголовок" and p.cover_photo == "https://img/1.jpg"
+    assert "Великий заголовок" not in p.plain_text  # заголовок лежить на картинці
+    assert "Великий заголовок" in p.fallback_html
+
+    sent = []
+
+    class CoverPublisher(FakePublisher):
+        def send_photo_bytes(self, chat_id, image, caption=None, filename="x"):
+            sent.append((chat_id, image, caption, filename))
+            return 7
+
+    import httpx
+    from PIL import Image
+    import io
+
+    buf = io.BytesIO()
+    Image.new("RGB", (800, 600), (50, 80, 120)).save(buf, "JPEG")
+    monkeypatch.setattr(httpx, "get", lambda *a, **k: httpx.Response(200, content=buf.getvalue(), request=httpx.Request("GET", a[0])))
+    pub = CoverPublisher()
+    report = publish_run(_run([_post(cover=True, headline="Великий заголовок")]), make_config(), state, pub, NOW)
+    assert report.ok, report.errors
+    assert len(sent) == 1 and sent[0][1][:2] == b"\xff\xd8" and not pub.sent
+
+
+def test_cover_falls_back_to_plain_post_when_image_cannot_be_made(tmp_path, monkeypatch):
+    state = _state(tmp_path)
+    state.pool["c1"]["media"] = [{"type": "photo", "url": "https://img/1.jpg"}]
+    import httpx
+
+    def boom(*a, **k):
+        raise httpx.ConnectError("net")
+
+    monkeypatch.setattr(httpx, "get", boom)
+
+    class CoverPublisher(FakePublisher):
+        def send_photo_bytes(self, *a, **k):
+            raise AssertionError("не мало дійти")
+
+    pub = CoverPublisher()
+    report = publish_run(_run([_post(cover=True, headline="Великий заголовок")]), make_config(), state, pub, NOW)
+    assert report.ok, report.errors
+    assert len(pub.sent) == 1 and "Великий заголовок" in pub.sent[0][1]  # звичайний пост із жирним заголовком
+
+
+def test_cover_needs_headline_and_photo(tmp_path):
+    state = _state(tmp_path)
+    state.pool["c1"]["media"] = []  # без фото
+    _, errors = prepare(_run([_post(cover=True, headline="Заголовок")]), make_config(), state, NOW)
+    assert errors and "cover" in errors[0]

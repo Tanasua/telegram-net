@@ -5,9 +5,11 @@
     "quiet_to_hour": 7,
     "max_age_hours": 12,
     "pool_ttl_hours": 10,
-    "national_daily_limit": 1,
+    "national_daily_limit": 3,
     "national_slot_hours": [
-      9
+      9,
+      13,
+      18
     ],
     "alerts_source": "zhytomyrmilitaryadministration",
     "addresses": [
@@ -30,7 +32,7 @@
       "channel_id": "zhytomyr",
       "name": "Житомир",
       "telegram_chat_id": "@myzhytomyrnews",
-      "active": true,
+      "active": false,
       "alert_district": "Житомирський",
       "daily_limit": 12,
       "max_posts_per_run": 3,
@@ -48,7 +50,7 @@
       "telegram_chat_id": "@myberdychivnews",
       "active": true,
       "alert_district": "Бердичівський",
-      "daily_limit": 12,
+      "daily_limit": 18,
       "max_posts_per_run": 3,
       "subscribe_cta": "Підписатися на «Мій Бердичів»",
       "weather": {
@@ -62,7 +64,7 @@
       "channel_id": "korosten",
       "name": "Коростень",
       "telegram_chat_id": "@mykorostennews",
-      "active": true,
+      "active": false,
       "alert_district": "Коростенський",
       "daily_limit": 12,
       "max_posts_per_run": 3,
@@ -78,7 +80,7 @@
       "channel_id": "zvyahel",
       "name": "Звягель (Новоград-Волинський)",
       "telegram_chat_id": "@myzvyahelnews",
-      "active": true,
+      "active": false,
       "alert_district": "Звягельський",
       "daily_limit": 12,
       "max_posts_per_run": 3,
@@ -94,7 +96,7 @@
       "channel_id": "malyn",
       "name": "Малин",
       "telegram_chat_id": "@mymalynnews",
-      "active": true,
+      "active": false,
       "alert_district": "Коростенський",
       "daily_limit": 12,
       "max_posts_per_run": 3,
@@ -110,7 +112,7 @@
       "channel_id": "radomyshl",
       "name": "Радомишль",
       "telegram_chat_id": "@myradomyshlnews",
-      "active": true,
+      "active": false,
       "alert_district": "Житомирський",
       "daily_limit": 12,
       "max_posts_per_run": 3,
@@ -126,7 +128,7 @@
       "channel_id": "korostyshiv",
       "name": "Коростишів",
       "telegram_chat_id": "@mykorostyshivnews",
-      "active": true,
+      "active": false,
       "alert_district": "Житомирський",
       "daily_limit": 12,
       "max_posts_per_run": 3,
@@ -855,6 +857,56 @@
       "handle_or_url": "@radomyshl_city",
       "active": true,
       "note": "Єдиний живий телеграм-канал міста; багато моніторингу тривог — редактор відсіює",
+      "kind": "public"
+    },
+    {
+      "scope": "local",
+      "channel_id": "berdychiv",
+      "type": "website",
+      "name": "Бердичівська міська рада (сайт)",
+      "handle_or_url": "https://berdychiv-rada.gov.ua/feed",
+      "active": true,
+      "note": "Офіційні новини громади; RSS працює",
+      "kind": "media"
+    },
+    {
+      "scope": "local",
+      "channel_id": "berdychiv",
+      "type": "website",
+      "name": "Мій Бердичів — історія (berdychiv.in.ua)",
+      "handle_or_url": "https://berdychiv.in.ua/feed",
+      "active": true,
+      "note": "Історія й люди міста, рідкі, але цікаві матеріали (вічнозелене)",
+      "kind": "media"
+    },
+    {
+      "scope": "local",
+      "channel_id": "berdychiv",
+      "type": "website",
+      "name": "Андрушівка.info",
+      "handle_or_url": "https://andrushivka.info/feed",
+      "active": true,
+      "note": "Андрушівська громада Бердичівського району; RSS працює",
+      "kind": "media"
+    },
+    {
+      "scope": "local",
+      "channel_id": "berdychiv",
+      "type": "telegram",
+      "name": "andrushivka.info (Telegram)",
+      "handle_or_url": "@andrushivka_info",
+      "active": true,
+      "note": "Андрушівка, 2,4 тис.",
+      "kind": "public"
+    },
+    {
+      "scope": "local",
+      "channel_id": "berdychiv",
+      "type": "telegram",
+      "name": "Shvaikivka",
+      "handle_or_url": "@shvaikivka",
+      "active": true,
+      "note": "Швайківська громада, мало дописів",
       "kind": "public"
     }
   ]
