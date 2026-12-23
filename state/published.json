@@ -2,76 +2,6 @@
  {
   "candidate_ids": [],
   "channel_id": "zhytomyr",
-  "kind": "currency",
-  "message_ids": [
-   311
-  ],
-  "published_at": "2026-11-23T17:00:22+00:00",
-  "text": "Курс НБУ на 24 листопада: USD 45,08 грн, готівка 44,75/45,45; EUR 49,45 грн, готівка 49,15/50,15."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "berdychiv",
-  "kind": "currency",
-  "message_ids": [
-   157
-  ],
-  "published_at": "2026-11-23T17:00:22+00:00",
-  "text": "Курс НБУ на 24 листопада: USD 45,08 грн, готівка 44,75/45,45; EUR 49,45 грн, готівка 49,15/50,15."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "korosten",
-  "kind": "currency",
-  "message_ids": [
-   165
-  ],
-  "published_at": "2026-11-23T17:00:22+00:00",
-  "text": "Курс НБУ на 24 листопада: USD 45,08 грн, готівка 44,75/45,45; EUR 49,45 грн, готівка 49,15/50,15."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "zvyahel",
-  "kind": "currency",
-  "message_ids": [
-   177
-  ],
-  "published_at": "2026-11-23T17:00:22+00:00",
-  "text": "Курс НБУ на 24 листопада: USD 45,08 грн, готівка 44,75/45,45; EUR 49,45 грн, готівка 49,15/50,15."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "malyn",
-  "kind": "currency",
-  "message_ids": [
-   188
-  ],
-  "published_at": "2026-11-23T17:00:22+00:00",
-  "text": "Курс НБУ на 24 листопада: USD 45,08 грн, готівка 44,75/45,45; EUR 49,45 грн, готівка 49,15/50,15."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "radomyshl",
-  "kind": "currency",
-  "message_ids": [
-   154
-  ],
-  "published_at": "2026-11-23T17:00:22+00:00",
-  "text": "Курс НБУ на 24 листопада: USD 45,08 грн, готівка 44,75/45,45; EUR 49,45 грн, готівка 49,15/50,15."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "korostyshiv",
-  "kind": "currency",
-  "message_ids": [
-   144
-  ],
-  "published_at": "2026-11-23T17:00:22+00:00",
-  "text": "Курс НБУ на 24 листопада: USD 45,08 грн, готівка 44,75/45,45; EUR 49,45 грн, готівка 49,15/50,15."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "zhytomyr",
   "kind": "weather",
   "message_ids": [
    312
@@ -9536,5 +9466,75 @@
    "https://t.me/hellonovograd/33140"
   ],
   "text": "🏹 Лук, ніж і сокира: у Звягелі пройшли відкриті сімейні змагання\n\nУ Звягелі відбулися відкриті сімейні комплексні змагання зі стрільби з лука, спортивного метання ножа та сокири. До турніру долучилися місцеві жителі та гості з Житомира."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "zhytomyr",
+  "kind": "currency",
+  "message_ids": [
+   431
+  ],
+  "published_at": "2026-12-23T17:00:35+00:00",
+  "text": "Курс НБУ на 24 грудня: USD 44,99 грн, готівка 44,70/45,30; EUR 48,05 грн, готівка 47,75/48,75."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "berdychiv",
+  "kind": "currency",
+  "message_ids": [
+   276
+  ],
+  "published_at": "2026-12-23T17:00:35+00:00",
+  "text": "Курс НБУ на 24 грудня: USD 44,99 грн, готівка 44,70/45,30; EUR 48,05 грн, готівка 47,75/48,75."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "korosten",
+  "kind": "currency",
+  "message_ids": [
+   279
+  ],
+  "published_at": "2026-12-23T17:00:35+00:00",
+  "text": "Курс НБУ на 24 грудня: USD 44,99 грн, готівка 44,70/45,30; EUR 48,05 грн, готівка 47,75/48,75."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "zvyahel",
+  "kind": "currency",
+  "message_ids": [
+   295
+  ],
+  "published_at": "2026-12-23T17:00:35+00:00",
+  "text": "Курс НБУ на 24 грудня: USD 44,99 грн, готівка 44,70/45,30; EUR 48,05 грн, готівка 47,75/48,75."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "malyn",
+  "kind": "currency",
+  "message_ids": [
+   306
+  ],
+  "published_at": "2026-12-23T17:00:35+00:00",
+  "text": "Курс НБУ на 24 грудня: USD 44,99 грн, готівка 44,70/45,30; EUR 48,05 грн, готівка 47,75/48,75."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "radomyshl",
+  "kind": "currency",
+  "message_ids": [
+   264
+  ],
+  "published_at": "2026-12-23T17:00:35+00:00",
+  "text": "Курс НБУ на 24 грудня: USD 44,99 грн, готівка 44,70/45,30; EUR 48,05 грн, готівка 47,75/48,75."
+ },
+ {
+  "candidate_ids": [],
+  "channel_id": "korostyshiv",
+  "kind": "currency",
+  "message_ids": [
+   253
+  ],
+  "published_at": "2026-12-23T17:00:35+00:00",
+  "text": "Курс НБУ на 24 грудня: USD 44,99 грн, готівка 44,70/45,30; EUR 48,05 грн, готівка 47,75/48,75."
  }
 ]
