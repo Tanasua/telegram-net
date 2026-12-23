@@ -100,6 +100,39 @@ def _render(headline: str, text: str, channel: ChannelConfig) -> tuple[str, str]
     return plain, f"{body}\n\n{signature_html(channel)}"
 
 
+def pick_media(candidate_media: Sequence[list[dict]]) -> list[FetchedMedia]:
+    """Медіа для посту з кандидатів новини. Відео — пріоритетний контент, тому:
+
+    1. перший кандидат, у якого є відео з файлом, — його медіа, відео попереду
+       (з media: first у пост іде саме відео);
+    2. інакше перший кандидат зі справжніми фото;
+    3. кадр-обкладинка відео (cover) — лише якщо більше нічого немає. Це перший
+       кадр відео, яке веб-версія t.me не віддає файлом («Media is too big»);
+       він буває розмитим або сильно збільшеним (так 18.12 замість фото пса
+       Ортвіна вийшло саме його око).
+
+    Фото з різних джерел про одну подію зазвичай повторюють одне одного, тому
+    медіа береться з одного кандидата, а не змішується.
+    """
+    def convert(items: list[dict]) -> list[FetchedMedia]:
+        return [
+            FetchedMedia(type=m["type"], url=m["url"], duration_sec=m.get("duration_sec"), cover=bool(m.get("cover")))
+            for m in items
+        ]
+
+    real_lists = [[m for m in found if not m.get("cover")] for found in candidate_media]
+    for real in real_lists:
+        if any(m["type"] == "video" for m in real):
+            return convert([m for m in real if m["type"] == "video"] + [m for m in real if m["type"] != "video"])
+    for real in real_lists:
+        if real:
+            return convert(real)
+    for found in candidate_media:
+        if found:
+            return convert(found)
+    return []
+
+
 def prepare(decisions: dict, config: Config, state: State, now: dt.datetime | None = None) -> tuple[list[PreparedPost], list[str]]:
     """Перевіряє всі пости, нічого не надсилаючи. Повертає (придатні, помилки)."""
     now = now or now_utc()
@@ -187,13 +220,7 @@ def prepare(decisions: dict, config: Config, state: State, now: dt.datetime | No
         media_mode = post.get("media", "all")
         media: list[FetchedMedia] = []
         if media_mode != "none":
-            # Медіа — з першого кандидата, де воно є: фото з різних джерел про одну
-            # подію зазвичай повторюють одне одного.
-            for cid in candidate_ids:
-                found = state.pool[cid].get("media", [])
-                if found:
-                    media = [FetchedMedia(type=m["type"], url=m["url"], duration_sec=m.get("duration_sec")) for m in found]
-                    break
+            media = pick_media([state.pool[cid].get("media", []) for cid in candidate_ids])
             media = media[:1] if media_mode == "first" else media[:MAX_MEDIA_GROUP_SIZE]
 
         plain, html_text = _render(headline, text, channel)

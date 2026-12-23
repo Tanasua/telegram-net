@@ -65,6 +65,8 @@ def test_parse_text_album_video_and_service_messages():
     )
     # Велике відео без посилання на файл — беремо обкладинку як фото.
     assert (parsed[4].media[0].type, parsed[4].media[0].url) == ("photo", "https://cdn.example/thumb.jpg")
+    # ...з позначкою, що це кадр з відео, а не фото з новини.
+    assert parsed[4].media[0].cover and not parsed[2].media[0].cover and not parsed[3].media[0].cover
 
 
 @respx.mock
