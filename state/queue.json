@@ -2,29 +2,6 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "15cc9bc1"
-  ],
-  "channel_id": "berdychiv",
-  "due_at": "2026-12-24T10:07:33+00:00",
-  "html": "<b>❄️ Яка погода буде на Святвечір і Різдво</b>\n\nНа Святвечір, 24 грудня, переважатиме хмарна погода з дощами, у Карпатах — сніг; вдень +3…+8°. На Різдво, 25 грудня, також очікуються опади, місцями — мокрий сніг. Через надходження холоднішої повітряної маси температура поступово знижуватиметься.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "local",
-  "media": [
-   {
-    "duration_sec": 71.0,
-    "type": "video",
-    "url": "https://cdn4.telesco.pe/file/1b5bde6d62.mp4?token=I3zLzMKIL-kTI5-owMsF_JphzruruBSq4wNVoQjQ8m9V0u79NU_6x9nE0DeFluA6gyLik98gwo9C-a4hT8mP4l-v1zqESjTLHl-N0oEdXa4Kg4sOi0TsNsaYABFdCbMXvXPQ1KNzO8XCbv0jOoSoz__9pBK5aCpyyEwn_PaLc6Ae-4EWFfVxbueGP4IB0Ke_GsyShf_xuk8KNC3aHTv4cTW_1YNfpTh5dqynZaL5z71yP-33f1x9VJhCpcisD4Jfdw-qwnrzJTg23umLXyCzPAKUzCwAt3VVHedbAY2bLFbX-1hSJUZQka54PDerbfhDVTMFpUdrkOibWWV-PM0Flw"
-   }
-  ],
-  "run_id": "2026-12-24T10-15",
-  "source_urls": [
-   "https://t.me/ukrinform_news/175187"
-  ],
-  "text": "❄️ Яка погода буде на Святвечір і Різдво\n\nНа Святвечір, 24 грудня, переважатиме хмарна погода з дощами, у Карпатах — сніг; вдень +3…+8°. На Різдво, 25 грудня, також очікуються опади, місцями — мокрий сніг. Через надходження холоднішої повітряної маси температура поступово знижуватиметься.",
-  "urgent": false
- },
- {
-  "attempts": 0,
-  "candidate_ids": [
    "e3e4874f",
    "3eead8d3",
    "8e612d70"
