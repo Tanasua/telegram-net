@@ -2,28 +2,6 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "3abf8367"
-  ],
-  "channel_id": "berdychiv",
-  "due_at": "2026-12-24T15:27:33+00:00",
-  "html": "<b>🌟 Коли засяє перша різдвяна зоря</b>\n\nЗа давньою традицією, родини сідають до столу на Святвечір із появою першої зірки на небі. Найраніше її очікують у Луганську — о 15:36, у Києві — о 16:02, найпізніше в Ужгороді — о 16:43.\n\nЧас для вашого міста — в інфографіці Укрінформу.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "local",
-  "media": [
-   {
-    "type": "photo",
-    "url": "https://cdn4.telesco.pe/file/vfcZa7WvhQu5ZMNWYlPOFpR_V528MDxmnGkHp1ugaea_JvH_8w5Cg6BZT2l6QHWR36fsiII07fmmvW0QmHX3z0IK0mdoBvyJbxNws3grFlCYB252lqyPURggXiSXEN-LvPM7GcvCw610I5rcJa6zG-kQfV0YxN9-tbXCi5n00BLFa37OWwJjXyREUw_F2iBl_DC5ImeNLybBNp4p9BTx2WVFBv7MmMfw9xd4rqUEpy4AyF6LJjJO052y-S79bFhBjrsK-wscKd8FhYzfRy1pST8sjWRpRpx26yvS60u8SnaCiH7pwje-qUampLzqC98feoAhCFjdbcfz8K2bDJWhPw.jpg"
-   }
-  ],
-  "run_id": "2026-12-24T14-45",
-  "source_urls": [
-   "https://t.me/ukrinform_news/175196"
-  ],
-  "text": "🌟 Коли засяє перша різдвяна зоря\n\nЗа давньою традицією, родини сідають до столу на Святвечір із появою першої зірки на небі. Найраніше її очікують у Луганську — о 15:36, у Києві — о 16:02, найпізніше в Ужгороді — о 16:43.\n\nЧас для вашого міста — в інфографіці Укрінформу.",
-  "urgent": false
- },
- {
-  "attempts": 0,
-  "candidate_ids": [
    "9b88b8eb"
   ],
   "channel_id": "berdychiv",
