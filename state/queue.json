@@ -2,31 +2,6 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "e7652665",
-   "344ae168"
-  ],
-  "channel_id": "berdychiv",
-  "due_at": "2026-12-24T14:47:33+00:00",
-  "html": "<b>💰 Зимова підтримка: по 1 000 грн щомісяця на одну людину</b>\n\nУряд затвердив програму додаткової підтримки: виплати передбачені за грудень, січень і лютий — разом 3 000 грн на людину. Гроші надійдуть автоматично на банківський рахунок або через Укрпошту.\n\nДопомогу отримають:\n🔹 пенсіонери, у яких пенсія з усіма доплатами не перевищує 7 567 грн;\n🔹 отримувачі державної соціальної допомоги — переселенці, малозабезпечені й багатодітні сім&#x27;ї, одинокі матері, люди без права на пенсію тощо.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "national",
-  "media": [
-   {
-    "duration_sec": 46.0,
-    "type": "photo",
-    "url": "https://cdn4.telesco.pe/file/OM20PKO6M5LUKI2SKrAiA9OQn_sXd3ZNf9h-nOkKB_IBfX05tOa--u2FOJJSQGBJQM4e-f5SZs7wUzYJpw2yCw1hKwfPYJp-Dz2ZbQKSsvclRJDb78Z8Kb58aqvggUoj50hGz5k9RrC-t6SOJDtnCI1VsfsxoGG4FNFyTJ94dMTnr6GsGjJ5TvKiBJ97kOKs8b420N10AxmtxIVCNzeUTW8xNtoZlPOTA-moNCThRevpesZJ4RqCzLmWzRWmzwsiqsr1-oMklXpiJvVotE45u4ytl-3Qzg5trLB-Ab2jSyBjjwZzDWTv_VRUVMqPBPYbbTmJQUla9CtcTipyf1czAg"
-   }
-  ],
-  "run_id": "2026-12-24T14-45",
-  "source_urls": [
-   "https://t.me/ukrinform_news/175197",
-   "https://t.me/zhytomyrmilitaryadministration/60839"
-  ],
-  "text": "💰 Зимова підтримка: по 1 000 грн щомісяця на одну людину\n\nУряд затвердив програму додаткової підтримки: виплати передбачені за грудень, січень і лютий — разом 3 000 грн на людину. Гроші надійдуть автоматично на банківський рахунок або через Укрпошту.\n\nДопомогу отримають:\n🔹 пенсіонери, у яких пенсія з усіма доплатами не перевищує 7 567 грн;\n🔹 отримувачі державної соціальної допомоги — переселенці, малозабезпечені й багатодітні сім'ї, одинокі матері, люди без права на пенсію тощо.",
-  "urgent": false
- },
- {
-  "attempts": 0,
-  "candidate_ids": [
    "3abf8367"
   ],
   "channel_id": "berdychiv",
