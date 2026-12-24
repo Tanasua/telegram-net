@@ -20,5 +20,27 @@
   ],
   "text": "🎒 Від парти до варти: 67 закладів освіти Житомирщини зібрали близько мільйона гривень\n\nВолонтери купили за ці кошти наземний роботизований комплекс і мікроавтобус для 12 бригади спецпризначення «Азов». Благодійна акція «Від парти до варти» об'єднала ліцеї, гімназії й дитячі садки області — серед них і навчальні заклади Семенівської громади Бердичівського району, які ми згадували сьогодні.",
   "urgent": false
+ },
+ {
+  "attempts": 0,
+  "candidate_ids": [
+   "9f1ec22d"
+  ],
+  "channel_id": "berdychiv",
+  "due_at": "2026-12-24T19:27:33+00:00",
+  "html": "<b>💡 25 грудня на Житомирщині знову будуть відключення світла</b>\n\nНа Різдво за розпорядженням «Укренерго» застосовуватимуть графіки обмеження потужності для промисловості та графіки погодинних відключень для всіх категорій споживачів.\n\nОбсяг обмежень протягом доби може змінюватися, тож перевіряйте свою чергу за посиланням: https://www.ztoe.com.ua/unhooking-search.php\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
+  "kind": "local",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://cdn4.telesco.pe/file/qCt1aZRA2gUqjBqckM0WorkbdYLlnnvKVzMVDTfG45TPVsD5lB9Bswrilv3uFwL7ib0CN43_ilgkUiZrl1BZBr4aN1tiggx4-txQBfF4Lwt6k0f29hsuhY5K7tP1qbf4-3SWqtXDls6Sd-f6k34PJ53SfQi-2VzS5PZKPu-GvLb4YcbFusWXyuOWFZIKopXYmviVmF3UlihpMPmNjopQ3z-0ydRQJw5v13w1tX4HoVyZQdupqTZKJ-eI3oSnfC9_QHdzBkdYZtyI3-ejQ0UsN06rVl-X2l09I7XEDd66MxNSBV9k7Bd2FsMlHbVyi4VDMK9xyYSxAy0jC4HS9fJbVA.jpg"
+   }
+  ],
+  "run_id": "2026-12-24T20-45",
+  "source_urls": [
+   "https://t.me/Officially_in_Berdychiv/67821"
+  ],
+  "text": "💡 25 грудня на Житомирщині знову будуть відключення світла\n\nНа Різдво за розпорядженням «Укренерго» застосовуватимуть графіки обмеження потужності для промисловості та графіки погодинних відключень для всіх категорій споживачів.\n\nОбсяг обмежень протягом доби може змінюватися, тож перевіряйте свою чергу за посиланням: https://www.ztoe.com.ua/unhooking-search.php",
+  "urgent": false
  }
 ]
