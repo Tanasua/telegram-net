@@ -2,28 +2,6 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "a997423f"
-  ],
-  "channel_id": "berdychiv",
-  "due_at": "2026-12-24T13:27:33+00:00",
-  "html": "<b>💰 Україна отримала $1,6 млрд від МВФ</b>\n\nКошти надійшли до держбюджету за результатами другого й третього переглядів програми EFF; про це повідомив прем&#x27;єр-міністр Сергій Корецький. Гроші підуть на фінансування пріоритетних видатків.\n\nЗагалом за програмою вже залучили близько $3,9 млрд із запланованих $8,1 млрд.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "national",
-  "media": [
-   {
-    "type": "photo",
-    "url": "https://cdn4.telesco.pe/file/uYKKwdOW5ts7da0E0PclK3jhtoOsjLGXaLK0DKTgP_jawnQZz9PK93q1NV3ELE6Fj0WHA9Wm-XVgZ3hPWmg9_v7SnuPn8tSzUAK1FCuVyGvp6T-1WYmAWRGaUKfwTFDfo3sNbz4rmwrtw8LgVLyIQcndslJsRrrKM0eY0qI0nk7Ng0-10Wf681J2cdAYZmx15NDg1vL0sWtptgl6mXds-Qce-m_HtXyg-Y8oAcFUiROVvfyi4YrNLj6agVhdqMINPxGujwYUg0BpBW9uzsuGLtReO9h_MZMJ90JoXQ7savzhLpmW2BTpHspKXG_xCSE8reRAft1xmaQTxha0hjZjjw.jpg"
-   }
-  ],
-  "run_id": "2026-12-24T13-15",
-  "source_urls": [
-   "https://t.me/ukrinform_news/175193"
-  ],
-  "text": "💰 Україна отримала $1,6 млрд від МВФ\n\nКошти надійшли до держбюджету за результатами другого й третього переглядів програми EFF; про це повідомив прем'єр-міністр Сергій Корецький. Гроші підуть на фінансування пріоритетних видатків.\n\nЗагалом за програмою вже залучили близько $3,9 млрд із запланованих $8,1 млрд.",
-  "urgent": false
- },
- {
-  "attempts": 0,
-  "candidate_ids": [
    "25c42201"
   ],
   "channel_id": "berdychiv",
