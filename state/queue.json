@@ -2,28 +2,6 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "d36682bc"
-  ],
-  "channel_id": "berdychiv",
-  "due_at": "2026-12-24T17:27:33+00:00",
-  "html": "<b>⚠️ На Житомирщині за 2026 рік — 771 справа про шахрайство</b>\n\nЗа даними Суспільного, цьогоріч в області зареєстрували 771 кримінальне провадження за фактами шахрайства. Людей ошукують під час онлайн-покупок, пропонують фальшивий заробіток і телефонують, представляючись працівниками банків.\n\nНе вірте «службі безпеки банку» по телефону, не повідомляйте коди з SMS і дані карток; якщо є сумнів — завершіть розмову й зателефонуйте на номер на звороті карти.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "oblast",
-  "media": [
-   {
-    "type": "photo",
-    "url": "https://cdn4.telesco.pe/file/OR-uS5Z-jmfmPWfTsOZpVK9Va1QTljmuoBV_UpumNPW3l9tANmgL97ZF0TOzBnz8X_sN5oTAUNLqkdHz5tYPezBPICnlRHElENHD83VcgQEeY5MLBCkSyfzmoCtN2CFoU2bgSc9VCA-AR4ggeLrYzJn0m2q3Chdp5uP9DZg3Ub47HSb8hJUS2_MRLetwyKoG2bhkK-ND_vdsxLp38ap9cLtn95mXjd10vcXT3bALfHLMP5XNYi2ebAVr2w_AN_HYY-Dm-GE1P_hM5ldSVnstLrLAHUOEO02qYdNGJC2Kre18sj_ycLAS7n4UovenbT5oEUKkzyEN3I0gKDfjGZIMgA.jpg"
-   }
-  ],
-  "run_id": "2026-12-24T16-15",
-  "source_urls": [
-   "https://t.me/suspilnezhytomyr/43225"
-  ],
-  "text": "⚠️ На Житомирщині за 2026 рік — 771 справа про шахрайство\n\nЗа даними Суспільного, цьогоріч в області зареєстрували 771 кримінальне провадження за фактами шахрайства. Людей ошукують під час онлайн-покупок, пропонують фальшивий заробіток і телефонують, представляючись працівниками банків.\n\nНе вірте «службі безпеки банку» по телефону, не повідомляйте коди з SMS і дані карток; якщо є сумнів — завершіть розмову й зателефонуйте на номер на звороті карти.",
-  "urgent": false
- },
- {
-  "attempts": 0,
-  "candidate_ids": [
    "f0d8274e"
   ],
   "channel_id": "berdychiv",
