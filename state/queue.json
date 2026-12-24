@@ -2,30 +2,6 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "79220e3a",
-   "1b4369f9"
-  ],
-  "channel_id": "berdychiv",
-  "due_at": "2026-12-24T08:47:33+00:00",
-  "html": "<b>🔥 У Бердичеві через прорив мережі немає тепла в дев&#x27;яти будинках на Бандери</b>\n\n«Бердичівтеплоенерго» тимчасово призупинило теплопостачання до будинків на вул. С. Бандери №№ 4, 6, 8, 10, 10а, 10б, 11, 13, 15.\n\nПрацівники готують аварійно-відновлювальні роботи; тепло повернуть після їх завершення.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "local",
-  "media": [
-   {
-    "type": "photo",
-    "url": "https://cdn4.telesco.pe/file/tpdISepdy2J560WVDK8SnZJpBtwfvwFIVNH5cPDdQlC6TKEe8-YG-xJzZ8_WOElDhJI0hJ0u7qwZQR9pbxXcrGcksi03elAx4HfQbvjvitek_Ml5qCHQadoXuXFic5Q0PKrx3qqIC2_W4fY0zMgQiaeo4vrIuZMzjYCG-GaCTb5wTcrntdXym_BKsWl8hH50MKi3eIQa5_s4JgSiUNNUBAp0kE74EL5mQzyd9jdaO9zJQqZTkpJXlj8OiMtZzr4D9vGnf-SYI6HP2JR1N2REEU-yugdHcd-WWxJ7hRT9FU_13uxsSM5P2MY_3QPvBegTs6MYPwyohF8YisNlAgAoDw.jpg"
-   }
-  ],
-  "run_id": "2026-12-24T10-15",
-  "source_urls": [
-   "https://t.me/Officially_in_Berdychiv/67799",
-   "https://t.me/rio_berdychiv_informatsiya/38465"
-  ],
-  "text": "🔥 У Бердичеві через прорив мережі немає тепла в дев'яти будинках на Бандери\n\n«Бердичівтеплоенерго» тимчасово призупинило теплопостачання до будинків на вул. С. Бандери №№ 4, 6, 8, 10, 10а, 10б, 11, 13, 15.\n\nПрацівники готують аварійно-відновлювальні роботи; тепло повернуть після їх завершення.",
-  "urgent": false
- },
- {
-  "attempts": 0,
-  "candidate_ids": [
    "3cd749e5"
   ],
   "channel_id": "berdychiv",
