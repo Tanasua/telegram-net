@@ -2,28 +2,6 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "aaadaf1b"
-  ],
-  "channel_id": "berdychiv",
-  "due_at": "2026-12-24T18:47:33+00:00",
-  "html": "<b>🎒 Від парти до варти: 67 закладів освіти Житомирщини зібрали близько мільйона гривень</b>\n\nВолонтери купили за ці кошти наземний роботизований комплекс і мікроавтобус для 12 бригади спецпризначення «Азов». Благодійна акція «Від парти до варти» об&#x27;єднала ліцеї, гімназії й дитячі садки області — серед них і навчальні заклади Семенівської громади Бердичівського району, які ми згадували сьогодні.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "oblast",
-  "media": [
-   {
-    "type": "photo",
-    "url": "https://cdn4.telesco.pe/file/kjwpYWoSEvlxbIFAvef3yAR80q7j9vbvLMaogjmirBhWHBc8TibhzGM1Mo8oMKbjFBwTAAk4vvcFv92kZwkoe4Bu6LeU5I6wUB43x9aoi5szy0uXsC13FJyxX5zXJ7bMfxLuTg34k0Jo3FRdFWT4YJOHsCLyoio0XTs5Hji6tavXlyQU4OPYm0MkJY7CBsFcjnvI1RMb0jeVftuHsd-Ox2i3lryM1otEvGPct5dB-ZjmEMl3bOToRVIkB92VJz8rOGX_BIOSXaWGN7qbQhlJ9_GxnrWVEkMHiPTcmwdHxrWhhhJu7Wtf54M_AxSuOXwr9IlqkHoU1EU4dc1heQsWzw.jpg"
-   }
-  ],
-  "run_id": "2026-12-24T17-45",
-  "source_urls": [
-   "https://t.me/suspilnezhytomyr/43228"
-  ],
-  "text": "🎒 Від парти до варти: 67 закладів освіти Житомирщини зібрали близько мільйона гривень\n\nВолонтери купили за ці кошти наземний роботизований комплекс і мікроавтобус для 12 бригади спецпризначення «Азов». Благодійна акція «Від парти до варти» об'єднала ліцеї, гімназії й дитячі садки області — серед них і навчальні заклади Семенівської громади Бердичівського району, які ми згадували сьогодні.",
-  "urgent": false
- },
- {
-  "attempts": 0,
-  "candidate_ids": [
    "9f1ec22d"
   ],
   "channel_id": "berdychiv",
