@@ -2,76 +2,6 @@
  {
   "candidate_ids": [],
   "channel_id": "zhytomyr",
-  "kind": "currency",
-  "message_ids": [
-   314
-  ],
-  "published_at": "2026-11-24T17:00:30+00:00",
-  "text": "Курс НБУ на 25 листопада: USD 45,35 грн, готівка 44,90/45,60; EUR 49,61 грн, готівка 49,05/50,05."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "berdychiv",
-  "kind": "currency",
-  "message_ids": [
-   160
-  ],
-  "published_at": "2026-11-24T17:00:30+00:00",
-  "text": "Курс НБУ на 25 листопада: USD 45,35 грн, готівка 44,90/45,60; EUR 49,61 грн, готівка 49,05/50,05."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "korosten",
-  "kind": "currency",
-  "message_ids": [
-   168
-  ],
-  "published_at": "2026-11-24T17:00:30+00:00",
-  "text": "Курс НБУ на 25 листопада: USD 45,35 грн, готівка 44,90/45,60; EUR 49,61 грн, готівка 49,05/50,05."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "zvyahel",
-  "kind": "currency",
-  "message_ids": [
-   180
-  ],
-  "published_at": "2026-11-24T17:00:30+00:00",
-  "text": "Курс НБУ на 25 листопада: USD 45,35 грн, готівка 44,90/45,60; EUR 49,61 грн, готівка 49,05/50,05."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "malyn",
-  "kind": "currency",
-  "message_ids": [
-   191
-  ],
-  "published_at": "2026-11-24T17:00:30+00:00",
-  "text": "Курс НБУ на 25 листопада: USD 45,35 грн, готівка 44,90/45,60; EUR 49,61 грн, готівка 49,05/50,05."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "radomyshl",
-  "kind": "currency",
-  "message_ids": [
-   157
-  ],
-  "published_at": "2026-11-24T17:00:30+00:00",
-  "text": "Курс НБУ на 25 листопада: USD 45,35 грн, готівка 44,90/45,60; EUR 49,61 грн, готівка 49,05/50,05."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "korostyshiv",
-  "kind": "currency",
-  "message_ids": [
-   147
-  ],
-  "published_at": "2026-11-24T17:00:30+00:00",
-  "text": "Курс НБУ на 25 листопада: USD 45,35 грн, готівка 44,90/45,60; EUR 49,61 грн, готівка 49,05/50,05."
- },
- {
-  "candidate_ids": [],
-  "channel_id": "zhytomyr",
   "kind": "weather",
   "message_ids": [
    315
@@ -9760,5 +9690,21 @@
   ],
   "published_at": "2026-12-24T17:00:26+00:00",
   "text": "Курс НБУ на 25 грудня: USD 44,96 грн, готівка 44,65/45,25; EUR 48,03 грн, готівка 47,60/48,60."
+ },
+ {
+  "candidate_ids": [
+   "3d20d791"
+  ],
+  "channel_id": "berdychiv",
+  "kind": "local",
+  "message_ids": [
+   296
+  ],
+  "published_at": "2026-12-24T17:02:44+00:00",
+  "run_id": "2026-12-24T16-15",
+  "source_urls": [
+   "https://t.me/rio_berdychiv_informatsiya/38479"
+  ],
+  "text": "Заклади освіти Семенівської громади зібрали гроші на транспортний засіб для бригади «Азов». На авто залишили назви шкіл, які долучилися до збору."
  }
 ]

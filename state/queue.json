@@ -2,33 +2,6 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "3d20d791"
-  ],
-  "channel_id": "berdychiv",
-  "cover": {
-   "fallback_html": "<b>Школи Семенівської громади зібрали кошти для «Азову»</b>\n\nЗаклади освіти Семенівської громади зібрали гроші на транспортний засіб для бригади «Азов». На авто залишили назви шкіл, які долучилися до збору.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-   "photo": "https://cdn4.telesco.pe/file/KV4EKklreiUw6fI8zKDZ608INC4Bwz5zjOuSSDe7_VqWdEkqkrvDDSyANx_fQiA8U2zkUy-Bv_6KI37lnoObcYg25J_YLOv5ZN5gJo07BHTENn_1J56HiIEG5H4T4Ep1kxP9B_x0NHnWZ9a0vre9ZRV5Cu3AUjMCtWu_S7LmX0_hZuvQehXh92QZwJe1Im8bwyZ8mfb3DFDu9XY7C6roVLbYYo1NZtq3ReKLxq12MkTYnO26yPc2GTaj4Xl2ySBsNFjfkAqBy-mEyy7P--0bmqCYPyveLQsLYhbRlYGM0hxPh5mjGW7W5phktgQ--xZq2q5ZAUwxUB64CZRJP4jL_A.jpg",
-   "title": "Школи Семенівської громади зібрали кошти для «Азову»"
-  },
-  "due_at": "2026-12-24T16:47:33+00:00",
-  "html": "Заклади освіти Семенівської громади зібрали гроші на транспортний засіб для бригади «Азов». На авто залишили назви шкіл, які долучилися до збору.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "local",
-  "media": [
-   {
-    "type": "photo",
-    "url": "https://cdn4.telesco.pe/file/KV4EKklreiUw6fI8zKDZ608INC4Bwz5zjOuSSDe7_VqWdEkqkrvDDSyANx_fQiA8U2zkUy-Bv_6KI37lnoObcYg25J_YLOv5ZN5gJo07BHTENn_1J56HiIEG5H4T4Ep1kxP9B_x0NHnWZ9a0vre9ZRV5Cu3AUjMCtWu_S7LmX0_hZuvQehXh92QZwJe1Im8bwyZ8mfb3DFDu9XY7C6roVLbYYo1NZtq3ReKLxq12MkTYnO26yPc2GTaj4Xl2ySBsNFjfkAqBy-mEyy7P--0bmqCYPyveLQsLYhbRlYGM0hxPh5mjGW7W5phktgQ--xZq2q5ZAUwxUB64CZRJP4jL_A.jpg"
-   }
-  ],
-  "run_id": "2026-12-24T16-15",
-  "source_urls": [
-   "https://t.me/rio_berdychiv_informatsiya/38479"
-  ],
-  "text": "Заклади освіти Семенівської громади зібрали гроші на транспортний засіб для бригади «Азов». На авто залишили назви шкіл, які долучилися до збору.",
-  "urgent": false
- },
- {
-  "attempts": 0,
-  "candidate_ids": [
    "d36682bc"
   ],
   "channel_id": "berdychiv",
