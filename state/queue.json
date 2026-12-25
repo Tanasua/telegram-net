@@ -2,28 +2,6 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "952bbcde"
-  ],
-  "channel_id": "berdychiv",
-  "due_at": "2026-12-25T10:16:55+00:00",
-  "html": "<b>📱 У «Дії» з&#x27;явився цифровий гаманець e-Wallet європейського зразка</b>\n\nМінцифри запустило в застосунку «Дія» гаманець e-Wallet за європейським стандартом EUDI Wallet. Поки доступні три документи: посвідчення особи, водійське посвідчення та підтвердження місця проживання. Дані можна передавати онлайн або через Bluetooth.\n\nСервіс працює в експериментальному режимі. Після завершення юридичних процедур українські цифрові документи можна буде використовувати в країнах ЄС.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "national",
-  "media": [
-   {
-    "type": "photo",
-    "url": "https://cdn4.telesco.pe/file/bQZnrE7Qswljdfh-63HjOIHWdcOWmgBag7yT9l-NS_0WE3KlfdJ02VNIal4I4gYzy-IM3V9QADnrKLxBpI9QuST2rsBNRD4B4Ber7IlL4yvbgCPC8HqR8oryiFCgsp5t__S2kAZjnKHBCbHk4T__aSSunTu8IJBZiJ30F_emIpqPq2uHD2bCWirI607dyMsLxdMHxj10waUC1anwBfVxaVv9oO_yeO_zd7JJ77wWhhz8E2agFwRlfG0jFcaGWxbUAQFJsa1hLB4ZP4XEhyyTqxJAxxhOTpo8z3End_7bzKXjPcmAp-dhvj2NJQeoZzdw_45nVQGu9g54TBs1jHHhPw.jpg"
-   }
-  ],
-  "run_id": "2026-12-25T11-45",
-  "source_urls": [
-   "https://t.me/zhytomyrmilitaryadministration/60886"
-  ],
-  "text": "📱 У «Дії» з'явився цифровий гаманець e-Wallet європейського зразка\n\nМінцифри запустило в застосунку «Дія» гаманець e-Wallet за європейським стандартом EUDI Wallet. Поки доступні три документи: посвідчення особи, водійське посвідчення та підтвердження місця проживання. Дані можна передавати онлайн або через Bluetooth.\n\nСервіс працює в експериментальному режимі. Після завершення юридичних процедур українські цифрові документи можна буде використовувати в країнах ЄС.",
-  "urgent": false
- },
- {
-  "attempts": 0,
-  "candidate_ids": [
    "2d9b2f0c"
   ],
   "channel_id": "berdychiv",
