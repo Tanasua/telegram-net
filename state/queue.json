@@ -2,23 +2,50 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "8c73190f"
+   "952bbcde"
   ],
   "channel_id": "berdychiv",
-  "due_at": "2026-12-25T09:36:55+00:00",
-  "html": "<b>🚒 У Бердичеві рятувальники зрізали двері квартири, щоб допомогти жінці</b>\n\nЖінка, яка не могла самостійно пересуватися, залишилася в квартирі, а її родичка не мала ключів. Щоб потрапити всередину, рятувальники ДСНС застосували шанцевий інструмент і бензоріз.\n\nПісля відкривання дверей жінку на м&#x27;яких ношах винесли з будинку й передали медикам для госпіталізації.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "local",
+  "due_at": "2026-12-25T10:16:55+00:00",
+  "html": "<b>📱 У «Дії» з&#x27;явився цифровий гаманець e-Wallet європейського зразка</b>\n\nМінцифри запустило в застосунку «Дія» гаманець e-Wallet за європейським стандартом EUDI Wallet. Поки доступні три документи: посвідчення особи, водійське посвідчення та підтвердження місця проживання. Дані можна передавати онлайн або через Bluetooth.\n\nСервіс працює в експериментальному режимі. Після завершення юридичних процедур українські цифрові документи можна буде використовувати в країнах ЄС.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
+  "kind": "national",
   "media": [
    {
     "type": "photo",
-    "url": "https://www.berdichev.biz/wp-content/uploads/2026/12/ryatuvalnyky-e1798182763352.jpg"
+    "url": "https://cdn4.telesco.pe/file/bQZnrE7Qswljdfh-63HjOIHWdcOWmgBag7yT9l-NS_0WE3KlfdJ02VNIal4I4gYzy-IM3V9QADnrKLxBpI9QuST2rsBNRD4B4Ber7IlL4yvbgCPC8HqR8oryiFCgsp5t__S2kAZjnKHBCbHk4T__aSSunTu8IJBZiJ30F_emIpqPq2uHD2bCWirI607dyMsLxdMHxj10waUC1anwBfVxaVv9oO_yeO_zd7JJ77wWhhz8E2agFwRlfG0jFcaGWxbUAQFJsa1hLB4ZP4XEhyyTqxJAxxhOTpo8z3End_7bzKXjPcmAp-dhvj2NJQeoZzdw_45nVQGu9g54TBs1jHHhPw.jpg"
    }
   ],
-  "run_id": "2026-12-25T10-15",
+  "run_id": "2026-12-25T11-45",
   "source_urls": [
-   "https://www.berdichev.biz/u-berdychevi-ryatuvalnyky-zrizaly-dveri-kvartyry-shchob-dopomohty-zhintsi/"
+   "https://t.me/zhytomyrmilitaryadministration/60886"
   ],
-  "text": "🚒 У Бердичеві рятувальники зрізали двері квартири, щоб допомогти жінці\n\nЖінка, яка не могла самостійно пересуватися, залишилася в квартирі, а її родичка не мала ключів. Щоб потрапити всередину, рятувальники ДСНС застосували шанцевий інструмент і бензоріз.\n\nПісля відкривання дверей жінку на м'яких ношах винесли з будинку й передали медикам для госпіталізації.",
+  "text": "📱 У «Дії» з'явився цифровий гаманець e-Wallet європейського зразка\n\nМінцифри запустило в застосунку «Дія» гаманець e-Wallet за європейським стандартом EUDI Wallet. Поки доступні три документи: посвідчення особи, водійське посвідчення та підтвердження місця проживання. Дані можна передавати онлайн або через Bluetooth.\n\nСервіс працює в експериментальному режимі. Після завершення юридичних процедур українські цифрові документи можна буде використовувати в країнах ЄС.",
+  "urgent": false
+ },
+ {
+  "attempts": 0,
+  "candidate_ids": [
+   "2d9b2f0c"
+  ],
+  "channel_id": "berdychiv",
+  "cover": {
+   "fallback_html": "<b>Різдвяний маковий рулет по-житомирськи: рецепт кулінарної блогерки</b>\n\nКулінарна блогерка з Житомирщини, яка називає себе Роза Василівна, розробила власний рецепт різдвяного макового рулету, частково запозичивши технологію приготування штолена. До тіста вона додає цукати, а макову начинку доповнює родзинками й горіхами.\n\nДетальний рецепт — у матеріалі Суспільного Житомир.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
+   "photo": "https://cdn4.telesco.pe/file/FVMbLp1HVN1xR1E3j9iDHQrkCq1U2hUmrFXjFjPyB1pzv8FnoPfr5Ugo6w2pTmIVj1bFogJAVUkF5orho2V1Jb5TuPB7oAKiVcDi7kmNZ0B5bhBDIWif-7cXnIF4PpLwnpamd7G9ZYefeICxCMJavWHOv3a4rqVR2EunGPNbjjtRyU98Ix34n8x7ravukIM7UizbDvl2rqDqlBPS06gYN2tbN9NwCxOgZ-o0FLgkcIGtzMR6WYwR5gVMbBnYRTVBQv3hOk3j18cnxuWLhJuPmGgNLuq5bDUpNOTNkiZK3TXLZvG04b0C3pEiDg0I-T742uHTz6U6XF2r7qSJutgArg.jpg",
+   "title": "Різдвяний маковий рулет по-житомирськи: рецепт кулінарної блогерки"
+  },
+  "due_at": "2026-12-25T10:56:55+00:00",
+  "html": "Кулінарна блогерка з Житомирщини, яка називає себе Роза Василівна, розробила власний рецепт різдвяного макового рулету, частково запозичивши технологію приготування штолена. До тіста вона додає цукати, а макову начинку доповнює родзинками й горіхами.\n\nДетальний рецепт — у матеріалі Суспільного Житомир.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
+  "kind": "oblast",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://cdn4.telesco.pe/file/FVMbLp1HVN1xR1E3j9iDHQrkCq1U2hUmrFXjFjPyB1pzv8FnoPfr5Ugo6w2pTmIVj1bFogJAVUkF5orho2V1Jb5TuPB7oAKiVcDi7kmNZ0B5bhBDIWif-7cXnIF4PpLwnpamd7G9ZYefeICxCMJavWHOv3a4rqVR2EunGPNbjjtRyU98Ix34n8x7ravukIM7UizbDvl2rqDqlBPS06gYN2tbN9NwCxOgZ-o0FLgkcIGtzMR6WYwR5gVMbBnYRTVBQv3hOk3j18cnxuWLhJuPmGgNLuq5bDUpNOTNkiZK3TXLZvG04b0C3pEiDg0I-T742uHTz6U6XF2r7qSJutgArg.jpg"
+   }
+  ],
+  "run_id": "2026-12-25T11-45",
+  "source_urls": [
+   "https://t.me/suspilnezhytomyr/43237"
+  ],
+  "text": "Кулінарна блогерка з Житомирщини, яка називає себе Роза Василівна, розробила власний рецепт різдвяного макового рулету, частково запозичивши технологію приготування штолена. До тіста вона додає цукати, а макову начинку доповнює родзинками й горіхами.\n\nДетальний рецепт — у матеріалі Суспільного Житомир.",
   "urgent": false
  }
 ]
