@@ -1,1 +1,29 @@
-[]
+[
+ {
+  "attempts": 0,
+  "candidate_ids": [
+   "9118cc61"
+  ],
+  "channel_id": "berdychiv",
+  "cover": {
+   "fallback_html": "<b>Українські паралижники виграли сім медалей на етапі Кубка світу</b>\n\nУ фінському Вуокатті завершився перший етап сезону Кубка світу з паралижних перегонів, і збірна України здобула сім нагород. «Золото» виборола Олександра Даниленко, срібними призерами стали Василь Кравчук (двічі) та Олександра Кононова. Бронзу здобули Роман Лобашев (двічі) та Григорій Шимко. Вітаємо! 🏅\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
+   "photo": "https://cdn4.telesco.pe/file/J3G3xPghzcQx_VBWsm33Q0kbL8uSGh6S0WNuHB61W2ZXVVJoRQK4ccLrtJ1zO6QMppmDEya-TuuzYKdhaNFPtTBtC382Ig8zAV_zLXjNCsPdRSsyHR2eQfgbaRX9Ysmgw8gwml13_lyG3zUHIU84CBWjN2XtFYdKoNuteUlSk5v2qtZhf2PTpdc5N_pLg_gMTNP0SPeNucBQgy2m6v1Of5PJpenJn4uH1JgDDv0PXf8MH0YsUDdy1UULi3A4mcBA9b0oiwMTzPQsKCNsZDelx9MtaSXOgGt0xFjIzujAbC9BcHteNuQlTDdkUOmfJVyTfnXib0s4L-G5iLQ2D0bkTA.jpg",
+   "title": "Українські паралижники виграли сім медалей на етапі Кубка світу"
+  },
+  "due_at": "2026-12-26T13:26:49+00:00",
+  "html": "У фінському Вуокатті завершився перший етап сезону Кубка світу з паралижних перегонів, і збірна України здобула сім нагород. «Золото» виборола Олександра Даниленко, срібними призерами стали Василь Кравчук (двічі) та Олександра Кононова. Бронзу здобули Роман Лобашев (двічі) та Григорій Шимко. Вітаємо! 🏅\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
+  "kind": "national",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://cdn4.telesco.pe/file/J3G3xPghzcQx_VBWsm33Q0kbL8uSGh6S0WNuHB61W2ZXVVJoRQK4ccLrtJ1zO6QMppmDEya-TuuzYKdhaNFPtTBtC382Ig8zAV_zLXjNCsPdRSsyHR2eQfgbaRX9Ysmgw8gwml13_lyG3zUHIU84CBWjN2XtFYdKoNuteUlSk5v2qtZhf2PTpdc5N_pLg_gMTNP0SPeNucBQgy2m6v1Of5PJpenJn4uH1JgDDv0PXf8MH0YsUDdy1UULi3A4mcBA9b0oiwMTzPQsKCNsZDelx9MtaSXOgGt0xFjIzujAbC9BcHteNuQlTDdkUOmfJVyTfnXib0s4L-G5iLQ2D0bkTA.jpg"
+   }
+  ],
+  "run_id": "2026-12-26T14-45",
+  "source_urls": [
+   "https://t.me/ukrinform_news/175276"
+  ],
+  "text": "У фінському Вуокатті завершився перший етап сезону Кубка світу з паралижних перегонів, і збірна України здобула сім нагород. «Золото» виборола Олександра Даниленко, срібними призерами стали Василь Кравчук (двічі) та Олександра Кононова. Бронзу здобули Роман Лобашев (двічі) та Григорій Шимко. Вітаємо! 🏅",
+  "urgent": false
+ }
+]
