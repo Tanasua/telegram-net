@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "attempts": 0,
+  "candidate_ids": [
+   "e8672834"
+  ],
+  "channel_id": "berdychiv",
+  "due_at": "2026-12-26T18:50:50+00:00",
+  "html": "<b>🎶 В Олевську відзначили переможців конкурсу колядок «Різдвяна зірка»</b>\n\nОбласний конкурс-фестиваль колядок, щедрівок і вертепів «Різдвяна зірка» відбувся вже всьоме. У фінальний день провели гала-концерт, показали виставу «Назар Стодоля» та організували різдвяний ярмарок, де звучали колядки й щедрівки та збирали донати на потреби військових.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
+  "kind": "oblast",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://cdn4.telesco.pe/file/UVo91-Xh55dc6FPYgwkOZhp66HSno5kcnZhEj5EPrTKe1P20MgwscIHWVYhGM2KuQWqm8guum_zQp0f0KxzceAtgTeuZnNSHdGb8YANreZysWOd8629JasoDooguBUUCCGMJ181pSEVIarmYdCNVwZiukGCuOyU3oYJI8z89FifZwz__lGfUr0ImNry4FLKJIDl3furYBThkoGlfCFuY_TRXmqAD_BZJ4ahfRX1sqWfM9N2ceJOXQfGlbziijngVtbo-s-7jRnL7GwURmsX0MO3bHb-ZddBdyaQTe9DyiV1l6ebmIfXUyS5RwQlmKRxh6Pq5B-CftoueFNWy7oF8DQ.jpg"
+   }
+  ],
+  "run_id": "2026-12-26T20-45",
+  "source_urls": [
+   "https://t.me/suspilnezhytomyr/43265"
+  ],
+  "text": "🎶 В Олевську відзначили переможців конкурсу колядок «Різдвяна зірка»\n\nОбласний конкурс-фестиваль колядок, щедрівок і вертепів «Різдвяна зірка» відбувся вже всьоме. У фінальний день провели гала-концерт, показали виставу «Назар Стодоля» та організували різдвяний ярмарок, де звучали колядки й щедрівки та збирали донати на потреби військових.",
+  "urgent": false
+ }
+]
