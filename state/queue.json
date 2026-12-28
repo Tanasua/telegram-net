@@ -2,31 +2,6 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "0cc99496",
-   "39575e87"
-  ],
-  "channel_id": "berdychiv",
-  "due_at": "2026-12-28T16:11:33+00:00",
-  "html": "<b>🚗 Практичні іспити на водійське в Бердичеві досі не повернули, хоч громада виконала умову</b>\n\nГромада закупила й передала Сервісному центру техніку вартістю 1 млн 200 тис. грн, але практичні іспити для отримання водійського посвідчення в Бердичеві досі не відновили. Депутати вкотре ставлять питання руба: чому й хто буксує попередні домовленості?\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "local",
-  "media": [
-   {
-    "duration_sec": 194.0,
-    "type": "photo",
-    "url": "https://cdn4.telesco.pe/file/k_P6dgJqDOYOTHk2Ag-3SSPwM0WpZTRI42Wyv0xk3XtAkMjAWbwR8eRdVR0KP2sfIbk0joe-uPouziGu_oy9JXR3MvWQETAZFMoF8B1Py2DoMyteyXA6rXYcmRW6C-8qNqwsEu7utYyBWIaaigQ-q6JNQkne-GY9l6ggvaa1QR4fzoxfEPOmmUyp54rZLR1G0hU5J_HjHc5hy0w6_qzdjsbGmMWfmfHFv1XLvQS907kDSlGbCRmYlZUg79qk9GZpFnH0jnDfqog3ixmCUuwcqob14yeHpdSku8DrmDiuaoChu7wR08Er0MAwXiBEjLekcEFZQjBCXcRAnX2DguuJIg"
-   }
-  ],
-  "run_id": "2026-12-28T17-45",
-  "source_urls": [
-   "https://t.me/Officially_in_Berdychiv/67934",
-   "https://t.me/rio_berdychiv_informatsiya/38543"
-  ],
-  "text": "🚗 Практичні іспити на водійське в Бердичеві досі не повернули, хоч громада виконала умову\n\nГромада закупила й передала Сервісному центру техніку вартістю 1 млн 200 тис. грн, але практичні іспити для отримання водійського посвідчення в Бердичеві досі не відновили. Депутати вкотре ставлять питання руба: чому й хто буксує попередні домовленості?",
-  "urgent": false
- },
- {
-  "attempts": 0,
-  "candidate_ids": [
    "03e55afe"
   ],
   "channel_id": "berdychiv",
