@@ -2,33 +2,6 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "c99a7a3b"
-  ],
-  "channel_id": "berdychiv",
-  "cover": {
-   "fallback_html": "<b>Понад 75 різдвяних посилок зібрали для захисників Бердичівщини</b>\n\n🫂 Мешканці Бердичівщини зібрали й відправили понад 75 різдвяних посилок для земляків, які зараз боронять Україну. До посилок поклали ліки, шкарпетки, солодощі.\n\nДякуємо всім, хто долучився!\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-   "photo": "https://cdn4.telesco.pe/file/ibJ7nic-5964vx3OuQKXF__TSDAlxtbnBRMq3LMlnWW0x2MIl583V2mtz4wdeCIJN7q8Hx7HZU5BgOkFDtjW5R-Gp7kwleCflyp0k7YYTWu8SUj3LjhLrNTNwZikCKx64HOm2_RdVV_w_koipgcNxvOJvhLKmKT_k1zRb7_SZ9UCcgUVIqUNR6eyoJlo1qbR4WvV7Rd-v2LCOXxVrhAkhZ6Ip_728gUNUmvqykQH6KQAX-4dSWhrd7oPLKhOD1oYHRKy-_uElPs_cRSEL2obdQ31fbsvuGgBmaPu8KXnQrI8KkI6JXqzbfSeW39ULsvgJj6DUkuzXIsg6pL5zxX76w.jpg",
-   "title": "Понад 75 різдвяних посилок зібрали для захисників Бердичівщини"
-  },
-  "due_at": "2026-12-29T10:46:48+00:00",
-  "html": "🫂 Мешканці Бердичівщини зібрали й відправили понад 75 різдвяних посилок для земляків, які зараз боронять Україну. До посилок поклали ліки, шкарпетки, солодощі.\n\nДякуємо всім, хто долучився!\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "local",
-  "media": [
-   {
-    "type": "photo",
-    "url": "https://cdn4.telesco.pe/file/ibJ7nic-5964vx3OuQKXF__TSDAlxtbnBRMq3LMlnWW0x2MIl583V2mtz4wdeCIJN7q8Hx7HZU5BgOkFDtjW5R-Gp7kwleCflyp0k7YYTWu8SUj3LjhLrNTNwZikCKx64HOm2_RdVV_w_koipgcNxvOJvhLKmKT_k1zRb7_SZ9UCcgUVIqUNR6eyoJlo1qbR4WvV7Rd-v2LCOXxVrhAkhZ6Ip_728gUNUmvqykQH6KQAX-4dSWhrd7oPLKhOD1oYHRKy-_uElPs_cRSEL2obdQ31fbsvuGgBmaPu8KXnQrI8KkI6JXqzbfSeW39ULsvgJj6DUkuzXIsg6pL5zxX76w.jpg"
-   }
-  ],
-  "run_id": "2026-12-29T11-45",
-  "source_urls": [
-   "https://t.me/rio_berdychiv_informatsiya/38564"
-  ],
-  "text": "🫂 Мешканці Бердичівщини зібрали й відправили понад 75 різдвяних посилок для земляків, які зараз боронять Україну. До посилок поклали ліки, шкарпетки, солодощі.\n\nДякуємо всім, хто долучився!",
-  "urgent": false
- },
- {
-  "attempts": 0,
-  "candidate_ids": [
    "108034a1"
   ],
   "channel_id": "berdychiv",
