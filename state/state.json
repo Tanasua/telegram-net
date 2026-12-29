@@ -1,7 +1,8 @@
 {
  "media_seen": {
   "https://andrushivka.info/wp-content/uploads/2020/12/fb-banner.jpg": [
-   "3932cc4a"
+   "3932cc4a",
+   "7507414b"
   ],
   "https://berdychiv-rada.gov.ua/wp-content/uploads/2023/06/Pls_bus-parneg9m6wf71tn2xrhzgxybk8i00bmr1l47zvt4m8-q6ebk86u92t0e38hlw335paqdff4jiwpef3aa2cpsw.jpg": [
    "b1e2835d"
@@ -223,6 +224,12 @@
   "https://cdn4.telesco.pe/file/EhEieobTuQ2sjb1fQQggiGCYbKUliQTiclSOXuXtf1nKuLdxFGeBeS0bkh9VwtZKebgUdoEQjkeNkcgFhICklpymYw3wS5NLAeXqRDqc6ZQyt0SEsH5DTFGkAiGWZiuMChWljJO2p_f6y6epyqOKvfRDREJgbr89BAxlG_u7lupyVU3cNXO1Kr_uMiLpNM7KhoDUqXvk73nUHWqlVNSGlIH59UmpOeuAILq0aPZlPTw5VX1KVXKf8pDSO23gwlx0hLkwRf_qGY9RxtWZdvUjDmaCvASQE_mmMrO0JHPPF13-cp_Jsw-Fazg44V3RjUMj7XtjxEv_WAobjzmLMUVkMQ.jpg": [
    "b4ae1a2d"
   ],
+  "https://cdn4.telesco.pe/file/EjeCzOtM1tqhLEtl3kE_4i239dve5csGmgqJJd6f75EQOl2P9xPUjCNjOajwENEtg3J1N5vhnbuwa682o4nvnltYF4SC6clGjGquh5ZmoPB_408-CFVJMWu93ynq4p0O88lCGW8DY5NhH2HtkHg7DQ1WjxhDIccmnQvIJ5xohpe6S8GCWOXxx9yVnL9qREeYql9UfTzymR3h6GJvJC9uPsvacAsHxlSHe2l4OZAUMW46lNvc5RW68NeW3blF8i3BJIc2idIt7xnPrkjwvOMxi30uitEwWlGsTCs6SuG6DclXoPbMlvepqsYqck5hUxdcQU8qU_NepgOWZQO4pDAoOw": [
+   "b2ec2a68"
+  ],
+  "https://cdn4.telesco.pe/file/EkLR4C9EdNFtBpNX1CV_Y5DK2pKjwe3RgXDOXBLTmQtit9Ao0xFd1uo9ELCn5E4yp4j_HSh5qFm72g2bUZ_k-WpF49KbBr_CgRsKQBIbssCE-44LviCBZkOVZ25Ay5I4TIdJUVDhytIp6axTCHG9vXQhPoCSWGANe3DO-x3F-VQ8UUY0r3NDQPBFSHWRiWybRVuVWEdFzXZe8OIjzgGeS8MDePP7d-xx9hXKzSOOKFuAiKG5xQvXPmsZ9svwINg4MdObv8O2p_r7swAxU02GvpUSTsK47y4mqKg1TxvNVD1pV7gHfIPSFltsQv8gsTEDxbJYfzSmCC44RJPWUb3Dxg.jpg": [
+   "98363755"
+  ],
   "https://cdn4.telesco.pe/file/EnPcFuI_4naFXIoGJZLdBzo8ydVd_NJZTbSNSCfWFnb47j9WGDmmC3h55vYOtzbA885t5JWHETPRV4TnjrC2iTTgpwChOVU6mKm9Zs1DeSgwQq3PhXoS6wqmEMgNUI4gpDb9WLYNFCRiyyAJwM0BQ9imiXi6i1TQZkohVXQkxoIKOYmpDbUqtFF7BRKu1rtqgBG8WkfCLXWCbrfu-zLqVpv7nH0vuJWpUmFxPKu_Al04kfPiqFZ17noyonMI0hGj3biLK6O3kZA46jEKUOv_an4AmQclXyCT7DuqUmckDoN0fnJePDstWxcmCshWqHBMaJcSRacJaj8O2Crnbq_deg.jpg": [
    "668df4fe"
   ],
@@ -376,6 +383,9 @@
   "https://cdn4.telesco.pe/file/Jiaf4ebXzFJdaDQsePe_yqMMoOMycpuy_-72KEnP5KSRlzCHspIoIC67ndZtgoJaGe3ygZ_kMcxSWNGnF1TfQFKWkxL_64hcctqeQ_4TIE2Jw3aQfN7UP0n6eR56P1GfxtQZK9S5ANZRBvOT7LBSpbn8tUM7Lqzk2KCS96iyr9qZFVJY_qY1JZuysFqvps5egLhmiN2tWtSCuhNl02am4vvIqdWbd1HwplkQCb43XDWhHTV3GIybr3nmQXhV35qso4hjHYUJfCIFgvz7-_UM6j0IOjXkLPQO27p6O4Jxfwd-4Bnv6XwBtC2ae_ayPEqCE0BXw_3cHNuBYxZe1ttNkA.jpg": [
    "741e9088"
   ],
+  "https://cdn4.telesco.pe/file/JprpmGrj7OID-R2ZSbSPE3iy2hlHEFINcUpXnju9T44QvuGYIGHdLrjdBC_Z3Lk766zv1ynoRhlyzguYkCxgzEAaoDp_OBMClxEWuYO7QFYBODwNui17Wp3iIbuAzg0bCB2u7bGyc1eHF01lfeyNLPYHbOgxf1aaR45G8wqsN9Nzo6UivHRQHTPrpjVHGkvEQp6VTYQL10cnxSjZUIo9LP8HrMZ16hWctJPZJLRuYLAO4x5yFrezVni_stKEp7JsrqtGFizesQlZx6dn9evr_4A4NSbO0ZdZdJlwYf-x9zHO65hQfN6OIP4h9yAnAMR_X6R6AURQ5r8ri3BCYmFuVQ.jpg": [
+   "8b905dc9"
+  ],
   "https://cdn4.telesco.pe/file/Js1GbGVfhDoZPxmcfwzyak6KU6BN9Hn4UvKqauKDfmJzi7YMjjPorjSCWMneOaHbLD252t_MuvNzoHJrD8U0GeBNVM4UeO3O9YPOGtiGQMGgGO-e-J1cpdJYeLT4DWh6RfaZHG7zYw7OZ47SF0Gn8NxdFGiamETi3-gkzTg2gN9brgLevZw71Vgk2-6ZLNSWZWgeizr5nzyJAvnEjBqLxklHrH4IrvSCMbcn14nNtyl_QXVkXjpVs7a_S8pLHQoj4oDSkBj4SiFDpey8ZRyzT0BKCD_noBVHuhc4fNab89J8ifHpqcqDkiLSv0QWH2FqW_8PM7LM-cMXgbpTSO7Ing.jpg": [
    "b536b0ef"
   ],
@@ -390,6 +400,9 @@
   ],
   "https://cdn4.telesco.pe/file/K031UuvGVF89klFr5gh3LSZjwj6WI5ygN4ZUlEwqT4ZDlw7ciQ0vGnfuD28WdZORVC5NuCgyrHrLyqYtUoPNjglYbC-YHlPb3R8qc7xZ9NBRDVbmYFzA_AwXkWWTyX35hOpsxNT9AOFQMe5r9QyrSa26ogJA2Q-9I3oxxn1oDIjK1-D30AVldaqqcp7bLvSPZrNrZog9lHZzp-QGYvTStknvRQJwNdtUd_xiTdxVyvMc9rDtlX3TSJSc4FXqUCwWoE4W4RJfg7enZFkCWHAWIqiG3esVTl-Yf6S282x34MBr0x3x0UdI3A6gTeai0TxfZU1TX9bHm1-kQdnwKAD5Ww.jpg": [
    "bcb6845c"
+  ],
+  "https://cdn4.telesco.pe/file/K4AXIjKFyNSxOCY5EAflo-bRARGGHXzk-V8-jzLVhro5fB4D3nwgjWErP9eIRtpOkEjso0I6qRu6sn3fzqed23BY4U-xS0VcQOnMMYVSGP9xq7M-hRGjHl0F3sgj3q4XbEU9s4XzTeGoTIsmyMf_WI08zBFcyeYAlrrpj-787yoiDNO5YfNU4_EbeZKmeeFBbNRCbA6MT8mM23_ZMxOnjln6tzLUo5lwiOeyfLw6jy4p4zCRtqqjle6neit8plukEITVp5hOYEhC8_6gKuD4cH3_g1RwXHb55yIEprcEKd0caV1j0mNr8S9WzcJqx9Foi5H9vL4-c0nWjFMqvJlrjA.jpg": [
+   "16b08b18"
   ],
   "https://cdn4.telesco.pe/file/K59aN4Gd6RmO4J4tv5hE7XPBi1TBxEgbEHcz4e25coctApYECPW26ouKpLtxRJDn0dqy1sQEGQy1aDPkcGL9r-ikD_HjN9XR6SUnt1pstV5lI_gbOtaq7ym9qhYyyE-1clGE3Y13tMDFNXHGsO-gxqAl21t5IV5jMVQPBeLbkVkNMNHp7rah0fQL9bwVxBVBPgCs50ZZvc-lLrYGhHPIz8YHraAiPaKd3fagbJJl53OIE5JNH7e_5a5BeyhFMzEY53DXlnHcekLRefN09GafdTqJA-5Yq0hxEgzJWc3gQhdd5noHT31YmMJc_rvPL5q4ye-i7imgtT8NiNM43-vkgg.jpg": [
    "1e77bd21"
@@ -468,6 +481,9 @@
   ],
   "https://cdn4.telesco.pe/file/MQ-qzPO7pBKTe1VLD0F0tgJA9sBnXM5twPNCi10jB97O-eK6r_YrYMnJMOZtayCsaz5OM7I2yXhF4je0K0cg4e9prLitqX8Gtgf0fJw7bGg9PAUb-zLu4gOZ-VeGc2Wl_9sVgegn_7FeY7DFs8MUKVY6BF_AUTr9UMXUE7Tb2XCl3Ft97eC4PB2L50PhMZDwB3uxAmBbYlgiKiArrq-LROu9cdkbLsFCQ0JT8r3ocd7TWLHUFR95w_ksyTzrOAsiib_0a5OCmSoaIjMmYvAhWneEXh4AIR0v9-N2gSlXL3qB5NmoLhlnphHwm6lLsiK24SxdSzEc-PvtKVBv8nhJHQ.jpg": [
    "8af90db1"
+  ],
+  "https://cdn4.telesco.pe/file/MRs_vTQM8yPZ09TjJ5ihyMn_YRpGPve8Ff8KdvpTuC7KQ-KwAnHqBDjb573mfR15Sr7RbdwCIcoqdpUjqyg9so_QRCQSPKbE4bOZY_SB2TsYR6dFdG_si5Gr-Bvh7MtKRpUWKJMOEyIX9z6aGjYeCTM6DZwo6ghJMEcLxQElIyDAW1-_BD1ROKhqIm3KDtXTxDKtk0Uc9HnoFrQQeo2MyQzXUScYatlJiLEa0g4XX-eyd2LtMiVlJI6TEsaJg1BuYGJ6ANTFAdC6qEgy7ikCqVG_7F54Jds0ZIoLjY3k5J-KVmQI2SiuC5qR4NM33RAvj1so1D2we6mRL1Gu-pfDhw.jpg": [
+   "c0ac265a"
   ],
   "https://cdn4.telesco.pe/file/MUuGm6-lWxdHOTBt8H4pqAGoxkDEhT2EGsMH5HC2e2Jx1ApxOWLovRGtkI4BlnASKX45-Thlp9sS3e95NEDWLyGnG9F8NAvqrgmXzLddZf5ym0VGhqFXP-kkbfYKs0SRlVNLbwECqWYAAWJIW3jwpUNhv7Nv578xY9bebmNHT2_hWo1A1xCpVOmleq58jGwVn8mBFOrnwbDBzL2x3DO6hPoyV9zV1QI_FFSkQVc0Hv6vkLv4-UiS5VWW4DncCtFaVDg_9dseQg8rECUMkcXnkPl6L1AlZ9oH1kj7rVbHVLJEecE7rSqWYUfrDBSwR206Pnu1PjlUpGDapL6MdJHECw": [
    "14949ebf"
@@ -805,6 +821,9 @@
   "https://cdn4.telesco.pe/file/WpI_yquI6wym0_I5YCUQTmsJANGw6Bh5mSRWEOoCWg5-a_png0ddeevcA9cW7kqpKYjhgE6T8jnUI6iAJA_uPlLPl2VU2WtyipTxbp35Vs7Sh77ft5cKUI0u7aGbMjJkc85_tOVieXkcR9PK-vSgS1cQSj8QlMwdYmGbE5zFcCRDaft2qO76puOK29kHuNbEZWcRVuM3CHwcUf0r62YEzDSCQosg1PhQBgvS-Dvgkg_cOMg_C2TZKwRVsxI5TbPaLQoVqCFX88pMB4tRXMhOOqupW7bUpZwjnpzupDjAYobKkw1ZQ70rPKTarrvk85BrcWBvp46diyXY8VNYwyWuVQ.jpg": [
    "b536b0ef"
   ],
+  "https://cdn4.telesco.pe/file/WxFswqHlxC3h_sqruA5bXMYzh4oqKjT_1iz8oEHN0Dga4ZI5ExQS4npag5Z_0Rgsz-pQlcKy0U0byz5xsB70tEcau_mPspH5jZG0hIA3x4fIxig_tXCRInLM9WsBtTJBfRDEfo-XyVhTmvF4aKj5664DN8uTPSwjiu2JROzLmS0pWQNZ_iREmQjFjDs_GYbG7Fm7CnvjVGVxIJcUbWgzrb2CJbq1FevOUbgCIRT6Oy3rCECgwXA6rVkNAldb01SBZLb1EsWodqtZ3b3NnVBCPbWTNYuufIGioBZO2UpJKlF5nS8z9sAk4LIw6_kvgEnErv8RGx9lxlS5bx7ibCSLcg.jpg": [
+   "46f03734"
+  ],
   "https://cdn4.telesco.pe/file/Wy6UKbPrx0iM3nC7wpibt-HVuxwXk6lbyO2KSUthlTFbJM2INF5PLPNP1dELJBCVealTGrwHxJFNeTBNmYf1cDRMo1UT7Os3vUiKj1AzauetW2O2Bax0lJZO7wuuZwfe0ETG1neAP0lBu0z5MU7inRgzt3IIwUb8MmUH-kRheCz3kRzn-9kiuV-rcRz6kLbCoynSccz84sVzsL8ilFZ6_ugPnqr-c_D4QOAiGtjgV78P0b2NaDGi9oXzy9XqlrFonRRESq-jJ-FJvAJEL_FgUgh78BqK0E4uQ-1_DqvWY9XV-80wHnvk7Qz4hWJWLCvLX4NQ28Ppy2SAw49klJnRoQ.jpg": [
    "0f1dbd62"
   ],
@@ -1036,6 +1055,9 @@
   "https://cdn4.telesco.pe/file/ddlydBNhRV8oLlcc0Ms7lEjN6jff4prDqJQDwMqRVOW2E43XizyZXjaDOkuonYk5Q8HxjmAuO5qVAZpXEN_-c7G6artGsotZysqh9pLYMm7izvtuOHhQ1J-LSHFtoACdsu-oiS-wbgEOSi8FMrjD3Pd9Tc7pTwcV6zevoBx3JPJanopw-L0YrA_hHOoEso14E1vdVkvdmFOscZf8xZuxWokqOX58i9Es7iBunZXxslxrg-qVA_T2go78uv_noqrTCrSVVZFih2AphhST06XnV_eKJY_UFJQCuY0nePo3j8BFUogwFMRInzzMrcOcD1kTXGW4FW57AsXAFBafYbpbrw.jpg": [
    "81bc0c8b"
   ],
+  "https://cdn4.telesco.pe/file/dy_kaRHiBIuarW-brdUpKjvVNVMVQ0exfxBaQSH1X-m8bJr0t3I151cDJ5zSFqCReV938M94WzVEbzHsUZ7j92_X76OlDhzuv_hwoI6cjyW0453kDuh4AASZzf2_Xii8fRrBaD170fi0rlW9jGzv6B3jH3v6zZHit1Jue1Btl35tJZJKJ1rEVlerW5cjK7q76oV4fFy85ZRX0cZMjqJHSbLEtUKX5UywH2fctiIQiG8n7aeBoxDZQx7LPJPwLzRg_M9jraowS_eO_EBt7T_fgjXtJbIxHG3PGRNtWtS-Bo21bh1gwOmUpNWoe9r8xdHt-eH4saW8kkEBHkTJkNEUug.jpg": [
+   "91e4990e"
+  ],
   "https://cdn4.telesco.pe/file/e33N0a52vn_6m_EN8HLVZDrAuE4GwUIP05SavP0SmmrwzSsbKarFFdkTsk1m4oygOys3oODh1taF1aM_iU6tV43DrAsmXwQNKxioyi8Za1dR7wOaepGdVfl_uhphgreo7uZmjnHn_TQTdQMpTtBWm7xMiOGevFmrSh6lVQnmdxWNiHhLRDu3UepyR3Rbl0fnWW5USs03sd77CA0Ngvh6m63jtyOiPQpbCWRnZxsobkVoH8vAujHqlpXeUy_3ux_p-eL7qSwUim7XuRi9-H1VZV_cHnJXdvrOX7JDKn3XHYmEMpS1qxvhCHA8G_ykz7uSEJLtfARF9skHFmAlB8QMtA.jpg": [
    "485fa7b8"
   ],
@@ -1186,6 +1208,9 @@
   "https://cdn4.telesco.pe/file/iU33QjltoM3mqPrg2x4FUscS0CgP-NOMBxgqKUySXptV1fEFtZdq8-PUI2g2A0khSwvVTDS6ymJi1ld_x63JhxahX0QD_wKjhJLamT0GcieofIt6lcjUT2D7k1e8SCkXJxNSNQ5V3khH20Cy_R3KrPHC5cD1L7oDweAXBzgLchaBhRqlit5O_z0PVlYtlGtrTghQ6FrUVaWT7yrEinHNwEt9d_2L2gYLKIakAYqXH8L97mJe2niX9Qb0QGrwLqzRoXTSMZJ5G7vqYI6Z99vDC6t3QBfj5fI1DztxXvKaRRJxQylVsUvSV9xT4LrGaPBlVZNDJvRbpQ4WT11_nfltXA.jpg": [
    "1e77bd21"
   ],
+  "https://cdn4.telesco.pe/file/ibJ7nic-5964vx3OuQKXF__TSDAlxtbnBRMq3LMlnWW0x2MIl583V2mtz4wdeCIJN7q8Hx7HZU5BgOkFDtjW5R-Gp7kwleCflyp0k7YYTWu8SUj3LjhLrNTNwZikCKx64HOm2_RdVV_w_koipgcNxvOJvhLKmKT_k1zRb7_SZ9UCcgUVIqUNR6eyoJlo1qbR4WvV7Rd-v2LCOXxVrhAkhZ6Ip_728gUNUmvqykQH6KQAX-4dSWhrd7oPLKhOD1oYHRKy-_uElPs_cRSEL2obdQ31fbsvuGgBmaPu8KXnQrI8KkI6JXqzbfSeW39ULsvgJj6DUkuzXIsg6pL5zxX76w.jpg": [
+   "c99a7a3b"
+  ],
   "https://cdn4.telesco.pe/file/ilm837ezEfD2XlesVF_AjOCz6JBdeADJVjuK5Vak64D7HbvFww5LEARep60DxmCCHqZjlzEWGv4s1LtaL1S-eAXjHsfJHDAk7AjIKPZ3bSa0W_h2gkhs5OSu8eCPHH6fqDg6k6q8aap0V0hHmpyHSXRCyKe9t7eUcgOa9_DYyQam39XH0TY5WU8yEuTZbNIVl6Z6_1WaY95is0TXFYKLc6_YjewC1fPZlz5zrVriZn5nQUNW-fGrZwOIh7cNrb6y47PQJdtOtOw83uPiU-rFyY2WXLAIvqoOdLG-KdA_WD8nQiDOuRHmmvhUQcOQNcJVLDwvo1Y1Jb2R8KN7g9kTEQ.jpg": [
    "e97deedc"
   ],
@@ -1221,6 +1246,9 @@
   ],
   "https://cdn4.telesco.pe/file/k4YH3N13Qpyi_lHTg6TbKeBfEnlnez7bvy77CNnBWUdpiBu_zn9V5iKUyDQHNuO2NVauRXZTsVTWw6FwqQcCF70b-_jTgKk5a7jQq00WBTMEulEL01tj__kE2SFxWDHFl5-lMNyAzwVVFtbpDXTAAPIL-qBP6uluDMzGMwLvUog2CybSlBTXeGPDjSOokAWt-rj3tlQ4Nx2Nn4EQlfLMEiZps_B5D2FbNjjm2plFD3wEFbOluYBw6iND9aT3gf2IYLCgfEVjOqqPGqHZzAuel6tyIh-eHpgugvm0vTv4F1JpSlYt2HchLxokZi4_EXx42zBlICweZyxNSNrURwGamQ.jpg": [
    "8f06008a"
+  ],
+  "https://cdn4.telesco.pe/file/k5iAOJWiiSM1HGKUNwuWDp3I7l7xH0M2AfQxeaGiw1XZxO52PZoBAfI_eZ3otSVwj--JC82NLwqgx7bWcrKPFnG_t4KHLxacwPE4EhKpGStV4DziNUyfzp-0lo6_X-Zi8-m9WDTAdPS0OXN3a-PrzHu6Wf5pntOeFKwb6yNbnjfDzVSSvTJeMvC4o96Cd7h97VIq7QE7Q4yemZnlVBT1nllr0FGlO9aDA2kfZwU-1goKOb8w5LhCwJE_KSUEPcmKNvpbiX80HLxhkbs-9Yr-ImPOg8Wweog_b-il5U6beJ4KyMRpa8EUmGWIeP4S9sob3w03aX62cL1Qz3OXOEHeKQ.jpg": [
+   "98363755"
   ],
   "https://cdn4.telesco.pe/file/kUDJctpoUNrkZKkagB6mB7OEX4kZtoMZwYJsQQy89Qsd6r4qcydU6T9p4Ux2H1eCTwXpvBTCKfvjRDl64yjmg4iRzBwmCPwAIijWSRShZAtML81Qhin4ag_BCgYWXPaPUrLi7zJlMjke0md7xtdvrHPJnJiuwEO71GPFJ1pHVsk6J536jU4_FFccu8R2cMYDp2SXa2JvzPCCwlLHQeUi0TvGK8t8iT1TWChNjbOeKyiQ8dr6AyuN_34Q2q8VQDmS5zlcGitWNRr_C9RuObifV294CedPvFZ2_FBa6sa0H3AxwwUI5KVEchW6gX79xoMvlHTzZROf_fGJeKzTpXvzTw.jpg": [
    "18c85454"
@@ -2686,6 +2714,9 @@
   "https://cdn4.telesco.pe/file/pfJefjDgkNDVu9i5uJyQSzd_wPXl5eyAe_Am6NA7bNmPpAodJZWQrHibKjQKiEBcPiDFlWuArbaX2rXkosEwpEa_d_VY6R-bx56YRvIF0N3U9iLvSk4mcwGm9z22E4DaedElykBVwwPK5EJ4OB8yE9Ap_DdRAhW2uVL-5XvV5ZPVnccw1sIpv0Gw2qjNo2Xo8Wx2W7qdfnFIX6V2qDbg6c1rYjTMF0Hy7cLw10Vx3fj00ofuX6D9ftgHVlO1ES7l8pdolZeT3Y_Swnvi4IksI_OwWNT4olOspO_5TJzMVFCQvYc9OM-qW0F-pV6W5OWMr9Nnf0qo2G7y7BPyqcVkEA.jpg": [
    "f05abe5a"
   ],
+  "https://cdn4.telesco.pe/file/pfKmLRRISdl9gJNJ3vWo43Y1LXLHo9_82sRuTff_H3I064NTjOm3NnNgvchKomlN7gWbmacoKpR1sM40HmDWkvsROI5gpabXQ7f0isShfSPT_TorEh95CD8P08AVKVKtgkkXS9qYtQeBu1I50ACdk39hW2E1Ntuey8XUJvfqp4HT0j-DG4sT7i3C9XWG2m8nMjnWfcFvHVpyI49K2TIVUaFm2VYJtdUkmxa5gWc-R-51BCg5L028KjGoOTdzZEUcrJRZKgLUXJWeDDD2qtBfqHcBWRgCTRW_FWQfgDsQdkfGFITlEbGBIBG7sbifEuzw-K5rw-rMbYu2XRsXe2Xlgg.jpg": [
+   "df14f3a8"
+  ],
   "https://cdn4.telesco.pe/file/pfuTMwVNMSt7YCG4xrK5CCYZdYaVmZPJ7s6zw7LrDgtPbTxn1mW0cwfO2u7kZMID03Vbl1-WFKJTCJfZ4tzPPI-iEddwrNsZ8SYAglrAfxl5-M55wM2CYkJa9P-U8LtE91sxDbq2me0oWG5CFZs5IwKYX3GXqrJfy5xJDhfWuVLCL5xvwZG7IL9dyvVOGNhfTLjyVexxhLzlQvUPn5IQjvEVnQ_iLtFOIQhuxBbzWI0rB1vzdFcLw0WNWdVybmzT0UGlpOdBScUxazWUAUc5xXNrK_0WNzb11S0juE59fgvAsEoPt8p_-i-puCxuNabWJDvBIgdtDdfyOKl6vuOVxw.jpg": [
    "c67efc34"
   ],
@@ -3198,6 +3229,9 @@
   ],
   "https://cdn4.telesco.pe/file/qykuNrJdJt_E8H1tDHOHHRNjAZMXFtqhgJmTXAmelFyaxj4W9ypsDoYUkIVcawuYlSaiMkSVmWOZ9Vs5W3Gd__5z0vxvByL5LEt7Zpy-z-Uj30wbV-rcM44FIStLoAct68bcDYCugXfpM2wr8RoAkWy5LaXruAoqBHHr5t6tUhlsRTUacMMUpgIpqg5WBf8dhgXP2lEphLZYiuMJoYsRlna0CpUy5InO4mUBo63kJJFPL0WPnApntGLgLXY0DQkNM7vNWl2szdsowdONRnAreGlJ-YFXx65afsZSrGMxJ-Qee-5dZiNnRl6SU_RARSCdrI6dug39wfcgOig5SsH0Xg.jpg": [
    "20c5f90f"
+  ],
+  "https://cdn4.telesco.pe/file/qzNh2KU6dRbuvCPTPeW-ltt1qIHuGPUW1PuvnCJcemAHvE-hN7toaKWS7alJLiljWEkh_ERB204k65q4D_aGjyQHDtkrBG_sBefCjbdA4f5SovW16_GICmA4S0trwK7743js8J0fQG6-gKLOXS_ZtFvs6TmIxcDMYI82zPwS-idisFm1wjAnsNmmNJzlZ20su6xYcjdR9257aFhzW0c9oy7x6ED6goH3ysbkZunboHM6vgp3t9HMgSCPTSN5G-knVd8lnL2yz1lWfBd6o2MTvjKDa0DQB6EXGzx1CukiYLjEWattH7Cfj8QQ6CeZ1c6cgCcJETVYRW8hVR8aePss_A.jpg": [
+   "108034a1"
   ],
   "https://cdn4.telesco.pe/file/qzYL1ZFx0NAAD7WdgHb9TFSYk0VJSCGHefb2U02l2v9i1SCCML9_LpqG4YQgNOGYJJoQj6XGyjU-yPEi_HnNuInJqvBUCROuriXuPRMisEi3FzMBjH7xLE08Eo21AetIU2kuJo_8BAaiLQG-eS3FY9urMcu9YFta1FiqI5l6G6TO1HXtfTT-JCkWG3kUz4P0w36VO435bzxAFMtalDMBEMZaJ2-isg78bl08teyTHa0uMciMn64Wd8IF54K1yj-qO-gCPBRSytlCeTsvsTjk-8oRbjQ8oOOtqWazhADRLSYd1D9-WayjUSatNJ71RKn3KODJ4c9oIpQDvpXcUvwtLA.jpg": [
    "d246f65c"
@@ -7656,7 +7690,25 @@
    "cdd7e910"
   ]
  },
- "pool": {},
+ "pool": {
+  "df14f3a8": {
+   "added_at": "2026-12-29T09:45:49+00:00",
+   "channel_id": "berdychiv",
+   "id": "df14f3a8",
+   "kind": "public",
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://cdn4.telesco.pe/file/pfKmLRRISdl9gJNJ3vWo43Y1LXLHo9_82sRuTff_H3I064NTjOm3NnNgvchKomlN7gWbmacoKpR1sM40HmDWkvsROI5gpabXQ7f0isShfSPT_TorEh95CD8P08AVKVKtgkkXS9qYtQeBu1I50ACdk39hW2E1Ntuey8XUJvfqp4HT0j-DG4sT7i3C9XWG2m8nMjnWfcFvHVpyI49K2TIVUaFm2VYJtdUkmxa5gWc-R-51BCg5L028KjGoOTdzZEUcrJRZKgLUXJWeDDD2qtBfqHcBWRgCTRW_FWQfgDsQdkfGFITlEbGBIBG7sbifEuzw-K5rw-rMbYu2XRsXe2Xlgg.jpg"
+    }
+   ],
+   "published_at": "2026-12-29T08:23:39+00:00",
+   "scope": "local",
+   "source": "РІО Бердичів Новини",
+   "text": "🇺🇦Імена призерів міського етапу конкурсу ім. Т. Шевченка 2026 у Бердичеві\n\nУ Бердичеві підбили підсумки ІІ (міського) етапу ХVІІ Міжнародного мовно-літературного конкурсу учнівської та студентської молоді імені Тараса Шевченка. За його результатами визначили переможців і призерів серед учнів місцевих закладів освіти.\nДЕТАЛЬНІШЕ\n—",
+   "url": "https://t.me/rio_berdychiv_informatsiya/38561"
+  }
+ },
  "runs": [
   "2026-11-15T10-36",
   "2026-11-15T11-47",
@@ -7795,7 +7847,8 @@
   "2026-12-28T19-15",
   "2026-12-28T20-45",
   "2026-12-29T08-45",
-  "2026-12-29T10-15"
+  "2026-12-29T10-15",
+  "2026-12-29T11-45"
  ],
  "seen": {
   "0008af9a585022512d344566ee0554f19aaeac16a25223cfe70e6c78f1478ebe": "2026-12-26T18:45:56+00:00",
@@ -8264,6 +8317,7 @@
   "278c03b276c4fd598dbfec7754b7f3614d6c05935f2dddb50de0d31b4734b790": "2026-12-22T10:15:43+00:00",
   "2798457aeeecd9830ab3fd6c57b05790621d6168dfd8136b78531cc765b86252": "2026-12-23T18:45:50+00:00",
   "27a231e2a9be4a79d7383c9c4d3ca1572a45c3a5f29fe2d29e5a35a29c2f27e9": "2026-12-18T14:45:39+00:00",
+  "27b48c8e6c2307109694e0898c0c45f86aa024e9aeb5fe3b7275634feb9480b8": "2026-12-29T09:45:49+00:00",
   "27f284d7856fe9cb45e8aee53c39a4f1d31c0146b9b594ca46fb6f84fbc180e6": "2026-12-21T14:45:40+00:00",
   "27fd66ce706165d6733a7e9ae76ec02f3e83e98213f4de273c6ecef293e8c45c": "2026-12-17T14:45:33+00:00",
   "283ffe153372250e6089d8731ac21078d12601c8840dcb5465f5a95fad97bde9": "2026-12-20T06:45:45+00:00",
@@ -8489,6 +8543,7 @@
   "3d0e802fef71e0da7f45549aebf52acab391f4eeeaf836d7bbd4dfd66dfc78f2": "2026-12-21T12:45:53+00:00",
   "3d1697b3a0a25ed1bffa0416305a818596f4bc01cbf6aae7d5057977d4774224": "2026-12-22T12:45:51+00:00",
   "3d1d7180377375a6994642215ca94bc07b4610e788443e97b2cb9e20daf1f14e": "2026-12-18T12:45:34+00:00",
+  "3d22bb134d589615c744e946ae6a0f7d59b03859c25c83fc62cbf2a92b26e9cc": "2026-12-29T09:45:49+00:00",
   "3d4dd1bfe81e5d3a90767f0b6304cdbc1a96398ccdd2f8b4e59c98741a3848ad": "2026-12-16T18:45:42+00:00",
   "3d6910d7c8d5beaf3b6e292971c48b235c13ba4b3e92b624fcf7ffa4117e2018": "2026-12-22T18:45:42+00:00",
   "3d6e1aa6d2dc53137041e48554bdc879b5b061512946b4991d138d26cedf6066": "2026-12-23T06:46:02+00:00",
@@ -8688,6 +8743,7 @@
   "4e440d430d1a22386fb617213e821a18ef124543adc67e5dff490e86cadd4aa4": "2026-12-20T10:15:45+00:00",
   "4e471018c4467db85d272771453fbf80d889f43c13f10fbd4bd50e9a484d653e": "2026-12-18T14:45:39+00:00",
   "4e613b96117e6386fe7a06976403a3ec18a847b64df56853190b7d1c52caa5ba": "2026-12-28T18:45:48+00:00",
+  "4e69a4f55cef4e223303edc2feee2df12e01a25f7fc4367c69ad4cfa7230707a": "2026-12-29T09:45:49+00:00",
   "4eb3fea7f6d6cac02f976b96d26db5cc6a49f236f7a45296584a006fb392939b": "2026-12-22T06:45:43+00:00",
   "4ebb4e6a2f4cb2d0fbc658cd1999456085a6aaca47b792c6b5e4481e36753430": "2026-12-29T06:45:45+00:00",
   "4ec0fc1e6cbe0514c70aab5d21e35002949b9228ff9cdb7e87130febeda7aa98": "2026-12-18T18:45:40+00:00",
@@ -8723,6 +8779,7 @@
   "517863c83eaba79ca1477a79048e28000118a6afd98e95c4d4e799676fe090f2": "2026-12-18T12:45:34+00:00",
   "517ed43a3999d3f67416931e108bd1a5f07666d2c09b21fe5b82d93a347dc7e2": "2026-12-29T06:45:45+00:00",
   "51867bf4681d74184da592488a3eed165ac07a96c06b5862e475bb7fbc778f40": "2026-12-28T14:15:30+00:00",
+  "51c5362e8d56b788a5d59f94e561804a53a8ac927ac2e59133659342aaaa7e83": "2026-12-29T09:45:49+00:00",
   "51c6e9347de56060ff528695bc2eaa76540ee834b49719dc609aee828098b122": "2026-12-21T14:45:40+00:00",
   "51d85222f16eae2524fea9f10c06ed30a26b979d8d2f6f7c5427a54b198fae56": "2026-12-15T19:26:07+00:00",
   "520d205b25cee16dba87eec52bd0d37911901f5779e79edee4171c5c134de60e": "2026-12-22T06:45:43+00:00",
@@ -8795,6 +8852,7 @@
   "58bd84e62b1265a28ef4fdab5b6db94552b457bc15a39284f2c2e56fe35e500b": "2026-12-21T12:45:53+00:00",
   "58d4772ee7096e5c5160ca94a13f10637b5b3c3cf8120274f934423656253ad1": "2026-12-15T19:26:07+00:00",
   "58de8742e3f3d4d212e5c20e18067224e831cf439a77528389f1d32a80761763": "2026-12-17T06:45:40+00:00",
+  "58e17928c5a5b9349c70361185e88ce12a584523fb660da8788419aa5d1e60e6": "2026-12-29T09:45:49+00:00",
   "58e9262f5a96503b13d30864dc42f52af1d675aa367c4eaba88f04341d8ff056": "2026-12-28T06:46:04+00:00",
   "58f39f732870d33bc314358c5524559043d6312f5c25b6a69b92af57281097fa": "2026-12-22T12:45:51+00:00",
   "58f87f16e897bc7741d55112c7250fc47be85c479ef8a2157992316f6e84a932": "2026-12-22T10:15:43+00:00",
@@ -8893,6 +8951,7 @@
   "60e48e9f93a56d852a217cf5434fdf9a03fdf4e8a8bca29e750759bec7f304c9": "2026-12-19T14:45:47+00:00",
   "6102fe8d5d39eb38bf10567f2ce73073f107318753ff85f712bd029fa8e119c5": "2026-12-25T08:15:47+00:00",
   "61054864a2307cf56a5eb034276f2260c106a07513aee0d3ef45482c7975bc13": "2026-12-15T19:26:07+00:00",
+  "611212791f248c41095456243a058bc453e134dbab3624782556a6891713c98d": "2026-12-29T09:45:49+00:00",
   "611357abf1e2422581cb78efb514e9267714caa653654b69da8bf86a63ebdd3a": "2026-12-18T14:45:39+00:00",
   "611f3f3bdb57ac070b484f93a7e5f5d551288b84f33b7ac983228229617ffbde": "2026-12-27T09:45:46+00:00",
   "615d50442d777e86eea547ea8b54ea2054904591f31c35e1c4bb4d575402eb9a": "2026-12-22T06:45:43+00:00",
@@ -9053,6 +9112,7 @@
   "6e3778e17f63a313e1e4114feb386bb3ca1b2d992ce64679671a0bf830042834": "2026-12-26T12:45:50+00:00",
   "6e966f43ed2f526222b0192eb3481b0cb78f691f84d395213d19cc3a1d8e9260": "2026-12-28T18:45:48+00:00",
   "6ea94ff66a582e61b9dba3f7e296fd6310ff79d018df315fbd950fa4119bf704": "2026-12-22T06:45:43+00:00",
+  "6ebf37fa275dfea04801d64994cde9391b928d9bd7482ba28a8ffa28be593a27": "2026-12-29T09:45:49+00:00",
   "6ef36c8b2e740d94d6de53ba306ba2c62a390ffad53731798e0fd20d15e809a2": "2026-12-25T14:15:53+00:00",
   "6f23cb8203ee6fb649e97b0428c1f4b0da32a97d893b36e65dcbf8ecf2d1c534": "2026-12-21T12:45:53+00:00",
   "6f36ce78cc122af9d6e5524614eb3e17ff648bc3cee48160a39c1614b24ebdb4": "2026-12-23T10:15:42+00:00",
@@ -9116,6 +9176,7 @@
   "74342bcff7150cc915b67cfcc540be3e1deab70d3090c615002fa75d520826da": "2026-12-27T11:15:52+00:00",
   "7453fe6cf9b2dda3e64c3e815946519165fba89b3461138545e5bc31b151068b": "2026-12-20T12:45:51+00:00",
   "74553f6c79531a4ba8a3d006fda345baf716f08dc688061469a3e928034dbb67": "2026-12-19T10:16:58+00:00",
+  "74708c6ffe0c97e60ea1666b70598e4d9773dcef7a2852bb44cfd615f96a22ff": "2026-12-29T09:45:49+00:00",
   "747de298cd3d4d4c9002054b76482513e99cb7759f7169add962f5a9e234d5e0": "2026-12-23T14:45:49+00:00",
   "7497071b527909848b3a9b1009a276ed3a6511af1d9e3a05c9b06a740aaa19de": "2026-12-16T14:08:33+00:00",
   "74a732fb3a8c627da17e3772cd94a1a6c04616ce04d9b056c04a9619899bf63b": "2026-12-24T15:45:53+00:00",
@@ -9564,6 +9625,7 @@
   "9bb3544999987400897825ab38361e70478bb64a3d7c153f62878c57b7b15a39": "2026-12-24T15:45:53+00:00",
   "9bbe2ea756c3810a8cd69a0e3d05f1246729acca5defa5cd93e62101a967e2e3": "2026-12-17T10:15:38+00:00",
   "9c088c00f8d4946d9ecde39eef942614b4cdf1774541aa059c780d02e6b1a4c5": "2026-12-18T12:45:34+00:00",
+  "9c0e3f39f994f75c614aa9cee494ea796f318b1cd447065fcd54592c7d52dbd5": "2026-12-29T09:45:49+00:00",
   "9c4ae51ec3df15ff52799425f58160a36092c327be9309a8c6e3e2c1cc82af7f": "2026-12-17T06:45:40+00:00",
   "9c775b5c5a5d6e842378a8e2ca117201acf5c5085e57419e15cee9f8f39125c8": "2026-12-23T14:45:49+00:00",
   "9c77dd1ce9a8cb411d23db28d1ec058c60e14a0d6cdbd12f418a5d3e0ffbdfc0": "2026-12-15T19:26:07+00:00",
@@ -9609,6 +9671,7 @@
   "a03068def42e50bd0a7273a03fe0c7d3197253933f0fa876b2892cb817f93456": "2026-12-17T06:45:40+00:00",
   "a0597af16bf248043d1b6cff6ff5baaddbca979f7eaa18df0de57dc231f2f6d6": "2026-12-21T18:45:48+00:00",
   "a05c7b5dd592073f434d3f3a593d134287c6149fd5b4afd28dea94101ce6f66b": "2026-12-27T17:15:54+00:00",
+  "a05d0e94f92c4b36d567cf1acf55660f4d47c404c4d95062ac8d4564a2031ac1": "2026-12-29T09:45:49+00:00",
   "a072f82debc850ebccf6b4b59e8f3343f3d746cb8dd1cea655d61aa7b55a453f": "2026-12-15T19:26:07+00:00",
   "a07d4d957b68fd00c54ef9060f2322bf707df2e9e0b7020aa5efab54331a4408": "2026-12-28T08:15:58+00:00",
   "a08392bd9d067e19c762a4fc1bb7b5e0a3c841ba9b2a3ee9c15918b16db8dafc": "2026-12-28T09:45:47+00:00",
@@ -9808,6 +9871,7 @@
   "b0c8ec8094a299f37d8766a6b98089416d533facc970e74f839c1b960ef7a388": "2026-12-16T14:08:33+00:00",
   "b0dcf95ad09f7958fab882b667a9a3db44216753a805525e8ceac61bd595e7e9": "2026-12-23T06:46:02+00:00",
   "b1403afd24abe7339027091690e076dfd4c526d6f38ef7bc8e98476856c0d232": "2026-12-18T12:45:34+00:00",
+  "b15ed37f2c359f11176dab9c6bd3bc4d73631c316114b7ebb710e8a8c195f925": "2026-12-29T09:45:49+00:00",
   "b15f0b552c5cec0a1a28380afc17765da95a52f0fb7086fbc1b0ab9af7428617": "2026-12-15T19:26:07+00:00",
   "b16405449cd5cf31920962acfdb59e84305b3961c50265d082caa2c01f1ce71b": "2026-12-19T06:45:52+00:00",
   "b1684178ddb9cf7c7a01fd8681a9c09f1531e145860183ff46eb46c8ea8b77bd": "2026-12-17T10:15:38+00:00",
@@ -9817,6 +9881,7 @@
   "b1cbd090abe489746f45d94abb2284b8ba1efe2c6eb7d1bc26de4457f1d97a9a": "2026-12-19T10:16:58+00:00",
   "b1d264fd0e0506ed8d1b46e597539a98f8d58d02aeac479dd222f0657a0338c0": "2026-12-23T14:45:49+00:00",
   "b1dab2834678ba33523cb356a7660cc284d20ec4980d366f131d4acd51304456": "2026-12-19T18:45:45+00:00",
+  "b1db166885e24e7b6d5995f918b0a0bdc46254c16916a13019901dc81bba64f7": "2026-12-29T09:45:49+00:00",
   "b1dd1da21f8e76738853b4f043381002593a3d92e1e72ded4312a643e25ce4ed": "2026-12-15T19:26:07+00:00",
   "b1f9a3e03bb54bb5a467448bcb58b302e3757a7d9a8cdc3228a8469487caced7": "2026-12-25T15:45:55+00:00",
   "b21d0c09c7d422a6bbb4bead004b82a521a2199d2d65f8984f48ef988df9ab9d": "2026-12-23T06:46:02+00:00",
@@ -10184,6 +10249,7 @@
   "d233b40f413487f252d1e758112f87960e9635fb54662116bc54c3f31bda4125": "2026-12-26T06:45:53+00:00",
   "d239f92d733e6470cde340eca1a704052281e6fe685b9e35efd8338921174c54": "2026-12-21T12:45:53+00:00",
   "d25b155ef87e24ed9393491ab0370dada4d991b269fc536bef4872fc1f4a846c": "2026-12-17T10:15:38+00:00",
+  "d261191eaf6c021f9872e688fb80f4500ff9ac3494962290f30a63ca2f70b0ab": "2026-12-29T09:45:49+00:00",
   "d26222c014f5571a515b8ac2fb8bd2a75895203472dfcaec709b8467f2973c5f": "2026-12-17T06:45:40+00:00",
   "d28d23119f08d3c07ea0bd7826f23a6ad609410ce9e705f63929f1f943bd637f": "2026-12-24T11:15:57+00:00",
   "d2a3de201e70d32a5548272a571fd8ad3daaf50f8508aeafa326470bc65c50e4": "2026-12-24T12:45:55+00:00",
@@ -10256,6 +10322,7 @@
   "d95899540b8b823bb1411ec7ea72b925067e43c8fd517ef5bb8d5023333a05e1": "2026-12-22T10:15:43+00:00",
   "d95d7b28d2a2ed9d4842ad0973d130876eceb955dfa11e10e4b6a4853c92b48e": "2026-12-18T06:45:38+00:00",
   "d95dd018d432526ba30d580692db17d11984e06d84d4138acfd1caf3cafb8d6d": "2026-12-28T08:15:58+00:00",
+  "d9604164f218080d6f7f6e0fd76a97cb155386d4e65cd484b09e6bc1a31a59b6": "2026-12-29T09:45:49+00:00",
   "d9649bdb886af1a2e68e9cb8afd402870c556915220dfac6bb42abb15fff3ded": "2026-12-22T14:45:46+00:00",
   "d978304216fbc11df897008aecef72b04262c9eec266f44fae2bd89354198748": "2026-12-21T12:45:53+00:00",
   "d9a9ca8be454ede8eeb990360fec6645c64e014f543a31607ab08271f3e0d7e8": "2026-12-21T14:45:40+00:00",
@@ -10389,6 +10456,7 @@
   "e3485bc116221d37d6c8cf32900c9ee1915f186df7f90b1c77a9f26a1aa21392": "2026-12-21T14:45:40+00:00",
   "e35845a023468346a1f275d3e08b1e17f2038bab101a5e0c5ef297a0c2abdc41": "2026-12-21T12:45:53+00:00",
   "e35bf7616b19b71005b2e264c89f494c976d3747b1737d8631d50f838eafdd2a": "2026-12-17T06:45:40+00:00",
+  "e35c54b5402fdf308d4b39580130cc211c6dcb6a33fc89591f3729a648d83b6f": "2026-12-29T09:45:49+00:00",
   "e3636bdd794a21eb4189ea5571392bd081e6fd903fb7b00ae09270aa63522614": "2026-12-21T12:45:53+00:00",
   "e369b6619a51439ab12ea9aac42914fc6da9e5c2cdd3764245eaf1a924215377": "2026-12-18T10:15:39+00:00",
   "e3833f7bdcb58f9c35e1eef3ec6f711c023bab2eb1cb44be45ebf2410839a052": "2026-12-27T06:45:45+00:00",
@@ -10519,6 +10587,7 @@
   "eeec7f2a94750e5a83bf98fa7615c873b0209456ab34e3028a4170f498a85176": "2026-12-23T10:15:42+00:00",
   "ef0e70c5067500a41e4dd06d39f66ee7da1c36d455c0b79789ffecad5591dd78": "2026-12-21T12:45:53+00:00",
   "ef43f710ef428616d30c69ccbb28ef9bcbb903cc56d1801a1adbb5e6af2451c7": "2026-12-22T12:45:51+00:00",
+  "ef4f2fd5a078c46b86a0bcdc838a19c50dcfeb2eb0b4435e8be524fd68f805a5": "2026-12-29T09:45:49+00:00",
   "ef5a40c312d5739c0f44e3ade5ce534f069b1c533c2e768dac82eace282a6460": "2026-12-20T18:45:40+00:00",
   "ef5a9b0546d37266c0398be6457d10dc77dbe088620ba9204cbbfa3f5b245cc1": "2026-12-15T19:26:07+00:00",
   "ef61665e6ade7d6564801a3e9c7881c163ef3433310155e2a773af46e7f922ff": "2026-12-27T15:45:58+00:00",
@@ -10540,6 +10609,7 @@
   "f0e5bcbf0abe5af0c926e2c8afce4745726a36ad5a5e39559a2d6eee2bab7aab": "2026-12-20T12:45:51+00:00",
   "f0f174e9f191b4b0f7ab376cbc8cee91f684a04a72f470e32da7a8ba8cf68674": "2026-12-23T10:15:42+00:00",
   "f10319395965d8831062ff269c5dfaf3b2ef6b9341ae38071563e45918924534": "2026-12-19T06:45:52+00:00",
+  "f113e55e098afc1552e91f1bf2c4b9cf6f76699adcfd0aa3aa73aa3ebe7a53b4": "2026-12-29T09:45:49+00:00",
   "f1153b7e1236213b0076f74f1893f0c857b81c6e9c6dfb34d6807c80a67c4905": "2026-12-19T10:16:58+00:00",
   "f1206bbcacab244f4a4d05f2e268ac18decdd465e54dc9a1ef985f6c92670089": "2026-12-22T18:45:42+00:00",
   "f160314cb3b85d9411b9ad8d95de0fcabebd025915cf1c90f764a13a344bca97": "2026-12-23T18:45:50+00:00",
@@ -10720,54 +10790,54 @@
    "cursor": "1359",
    "fails": 0,
    "last_item": "2026-12-24T06:45:55+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "berdychiv|telegram|@officially_in_berdychiv": {
    "cursor": "67966",
    "fails": 0,
    "last_item": "2026-12-29T08:15:35+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "berdychiv|telegram|@rio_berdychiv_informatsiya": {
-   "cursor": "38560",
+   "cursor": "38564",
    "fails": 0,
-   "last_item": "2026-12-29T08:15:35+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_item": "2026-12-29T09:45:49+00:00",
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "berdychiv|telegram|@shvaikivka": {
    "cursor": "6",
    "fails": 0,
    "last_item": "2026-12-24T06:45:55+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "berdychiv|website|https://andrushivka.info/feed": {
-   "cursor": "https://andrushivka.info/?p=96740,https://andrushivka.info/?p=96851,https://andrushivka.info/?p=96799,https://andrushivka.info/?p=96752,https://andrushivka.info/?p=96780,https://andrushivka.info/?p=96803,https://andrushivka.info/?p=96762,https://andrushivka.info/?p=96785,https://andrushivka.info/?p=96766,https://andrushivka.info/?p=96772,https://andrushivka.info/?p=96791,https://andrushivka.info/?p=96776,https://andrushivka.info/?p=96795,https://andrushivka.info/?p=96748,https://andrushivka.info/?p=96744",
+   "cursor": "https://andrushivka.info/?p=96791,https://andrushivka.info/?p=96772,https://andrushivka.info/?p=96776,https://andrushivka.info/?p=96795,https://andrushivka.info/?p=96866,https://andrushivka.info/?p=96744,https://andrushivka.info/?p=96740,https://andrushivka.info/?p=96785,https://andrushivka.info/?p=96752,https://andrushivka.info/?p=96780,https://andrushivka.info/?p=96851,https://andrushivka.info/?p=96766,https://andrushivka.info/?p=96762,https://andrushivka.info/?p=96803,https://andrushivka.info/?p=96748,https://andrushivka.info/?p=96799",
    "fails": 0,
-   "last_item": "2026-12-28T14:15:30+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_item": "2026-12-29T09:45:49+00:00",
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "berdychiv|website|https://berdychiv-rada.gov.ua/feed": {
-   "cursor": "https://berdychiv-rada.gov.ua/?p=130775,https://berdychiv-rada.gov.ua/?p=130762,https://berdychiv-rada.gov.ua/?p=130822,https://berdychiv-rada.gov.ua/?p=130953,https://berdychiv-rada.gov.ua/?p=130788,https://berdychiv-rada.gov.ua/?p=130951,https://berdychiv-rada.gov.ua/?p=130810,https://berdychiv-rada.gov.ua/?p=130798,https://berdychiv-rada.gov.ua/?p=130930,https://berdychiv-rada.gov.ua/?p=130828,https://berdychiv-rada.gov.ua/?p=130826,https://berdychiv-rada.gov.ua/?p=110920,https://berdychiv-rada.gov.ua/?p=130912,https://berdychiv-rada.gov.ua/?p=130840,https://berdychiv-rada.gov.ua/?p=130792,https://berdychiv-rada.gov.ua/?p=130943,https://berdychiv-rada.gov.ua/?p=130889,https://berdychiv-rada.gov.ua/?p=130918,https://berdychiv-rada.gov.ua/?p=130904,https://berdychiv-rada.gov.ua/?p=130895,https://berdychiv-rada.gov.ua/?p=130766,https://berdychiv-rada.gov.ua/?p=130771,https://berdychiv-rada.gov.ua/?p=130915,https://berdychiv-rada.gov.ua/?p=130786,https://berdychiv-rada.gov.ua/?p=130906,https://berdychiv-rada.gov.ua/?p=130899,https://berdychiv-rada.gov.ua/?p=130862,https://berdychiv-rada.gov.ua/?p=130819",
+   "cursor": "https://berdychiv-rada.gov.ua/?p=130953,https://berdychiv-rada.gov.ua/?p=130912,https://berdychiv-rada.gov.ua/?p=130918,https://berdychiv-rada.gov.ua/?p=130762,https://berdychiv-rada.gov.ua/?p=110920,https://berdychiv-rada.gov.ua/?p=130895,https://berdychiv-rada.gov.ua/?p=130951,https://berdychiv-rada.gov.ua/?p=130930,https://berdychiv-rada.gov.ua/?p=130826,https://berdychiv-rada.gov.ua/?p=130904,https://berdychiv-rada.gov.ua/?p=130889,https://berdychiv-rada.gov.ua/?p=130792,https://berdychiv-rada.gov.ua/?p=130819,https://berdychiv-rada.gov.ua/?p=130899,https://berdychiv-rada.gov.ua/?p=130840,https://berdychiv-rada.gov.ua/?p=130788,https://berdychiv-rada.gov.ua/?p=130771,https://berdychiv-rada.gov.ua/?p=130810,https://berdychiv-rada.gov.ua/?p=130766,https://berdychiv-rada.gov.ua/?p=130798,https://berdychiv-rada.gov.ua/?p=130862,https://berdychiv-rada.gov.ua/?p=130943,https://berdychiv-rada.gov.ua/?p=130775,https://berdychiv-rada.gov.ua/?p=130915,https://berdychiv-rada.gov.ua/?p=130828,https://berdychiv-rada.gov.ua/?p=130786,https://berdychiv-rada.gov.ua/?p=130906,https://berdychiv-rada.gov.ua/?p=130822",
    "fails": 0,
    "last_item": "2026-12-29T08:15:35+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "berdychiv|website|https://berdychiv.in.ua/feed": {
-   "cursor": "https://berdychiv.in.ua/?p=39787,https://berdychiv.in.ua/?p=40195,https://berdychiv.in.ua/?p=39512,https://berdychiv.in.ua/?p=40647,https://berdychiv.in.ua/?p=40155,https://berdychiv.in.ua/?p=39521,https://berdychiv.in.ua/?p=39899,https://berdychiv.in.ua/?p=40388,https://berdychiv.in.ua/?p=40169,https://berdychiv.in.ua/?p=39691,https://berdychiv.in.ua/?p=40241,https://berdychiv.in.ua/?p=40482,https://berdychiv.in.ua/?p=39860,https://berdychiv.in.ua/?p=40791,https://berdychiv.in.ua/?p=40345,https://berdychiv.in.ua/?p=40640,https://berdychiv.in.ua/?p=40782,https://berdychiv.in.ua/?p=40174,https://berdychiv.in.ua/?p=39744,https://berdychiv.in.ua/?p=40576",
+   "cursor": "https://berdychiv.in.ua/?p=40241,https://berdychiv.in.ua/?p=39899,https://berdychiv.in.ua/?p=40791,https://berdychiv.in.ua/?p=40388,https://berdychiv.in.ua/?p=40647,https://berdychiv.in.ua/?p=40174,https://berdychiv.in.ua/?p=40782,https://berdychiv.in.ua/?p=39744,https://berdychiv.in.ua/?p=40195,https://berdychiv.in.ua/?p=39521,https://berdychiv.in.ua/?p=40155,https://berdychiv.in.ua/?p=39691,https://berdychiv.in.ua/?p=40482,https://berdychiv.in.ua/?p=40169,https://berdychiv.in.ua/?p=39512,https://berdychiv.in.ua/?p=39860,https://berdychiv.in.ua/?p=39787,https://berdychiv.in.ua/?p=40576,https://berdychiv.in.ua/?p=40640,https://berdychiv.in.ua/?p=40345",
    "fails": 0,
    "last_item": "2026-12-24T06:45:55+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "berdychiv|website|https://rio-berdychiv.info": {
    "cursor": null,
    "fails": 0,
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "berdychiv|website|https://www.berdichev.biz": {
-   "cursor": "https://www.berdichev.biz/?p=168515,https://www.berdichev.biz/?p=168484,https://www.berdichev.biz/?p=168487,https://www.berdichev.biz/?p=168223,https://www.berdichev.biz/?p=167039,https://www.berdichev.biz/?p=168423,https://www.berdichev.biz/?p=167012,https://www.berdichev.biz/?p=167181,https://www.berdichev.biz/?p=168187,https://www.berdichev.biz/?p=168041,https://www.berdichev.biz/?p=168274,https://www.berdichev.biz/?p=168570,https://www.berdichev.biz/?p=168342,https://www.berdichev.biz/?p=168262,https://www.berdichev.biz/?p=166980,https://www.berdichev.biz/?p=168333,https://www.berdichev.biz/?p=168171,https://www.berdichev.biz/?p=168268,https://www.berdichev.biz/?p=168181,https://www.berdichev.biz/?p=168351,https://www.berdichev.biz/?p=167030,https://www.berdichev.biz/?p=168357,https://www.berdichev.biz/?p=168400,https://www.berdichev.biz/?p=168589,https://www.berdichev.biz/?p=168080,https://www.berdichev.biz/?p=168503,https://www.berdichev.biz/?p=168127,https://www.berdichev.biz/?p=167376,https://www.berdichev.biz/?p=167132,https://www.berdichev.biz/?p=167015,https://www.berdichev.biz/?p=168150,https://www.berdichev.biz/?p=168083,https://www.berdichev.biz/?p=168451,https://www.berdichev.biz/?p=168526,https://www.berdichev.biz/?p=168537,https://www.berdichev.biz/?p=167178,https://www.berdichev.biz/?p=167093,https://www.berdichev.biz/?p=168406,https://www.berdichev.biz/?p=167112,https://www.berdichev.biz/?p=168435,https://www.berdichev.biz/?p=167184,https://www.berdichev.biz/?p=168403,https://www.berdichev.biz/?p=168102,https://www.berdichev.biz/?p=168249,https://www.berdichev.biz/?p=168255,https://www.berdichev.biz/?p=166977,https://www.berdichev.biz/?p=167352,https://www.berdichev.biz/?p=168370,https://www.berdichev.biz/?p=168308,https://www.berdichev.biz/?p=168524,https://www.berdichev.biz/?p=167129,https://www.berdichev.biz/?p=166989,https://www.berdichev.biz/?p=167152,https://www.berdichev.biz/?p=167082,https://www.berdichev.biz/?p=168241,https://www.berdichev.biz/?p=168394,https://www.berdichev.biz/?p=168535,https://www.berdichev.biz/?p=168460,https://www.berdichev.biz/?p=168259,https://www.berdichev.biz/?p=168585,https://www.berdichev.biz/?p=168412,https://www.berdichev.biz/?p=168202,https://www.berdichev.biz/?p=167090,https://www.berdichev.biz/?p=167359,https://www.berdichev.biz/?p=167148,https://www.berdichev.biz/?p=168468,https://www.berdichev.biz/?p=167170,https://www.berdichev.biz/?p=168475,https://www.berdichev.biz/?p=168415,https://www.berdichev.biz/?p=167099,https://www.berdichev.biz/?p=168122,https://www.berdichev.biz/?p=167059,https://www.berdichev.biz/?p=168354,https://www.berdichev.biz/?p=168290,https://www.berdichev.biz/?p=168230,https://www.berdichev.biz/?p=168257,https://www.berdichev.biz/?p=168512,https://www.berdichev.biz/?p=167165,https://www.berdichev.biz/?p=168283,https://www.berdichev.biz/?p=167372,https://www.berdichev.biz/?p=167173,https://www.berdichev.biz/?p=167369,https://www.berdichev.biz/?p=168577,https://www.berdichev.biz/?p=168348,https://www.berdichev.biz/?p=167072,https://www.berdichev.biz/?p=167192,https://www.berdichev.biz/?p=168048,https://www.berdichev.biz/?p=168141,https://www.berdichev.biz/?p=168105,https://www.berdichev.biz/?p=167190,https://www.berdichev.biz/?p=168446,https://www.berdichev.biz/?p=168559,https://www.berdichev.biz/?p=167024,https://www.berdichev.biz/?p=168130,https://www.berdichev.biz/?p=168271,https://www.berdichev.biz/?p=168496,https://www.berdichev.biz/?p=167085,https://www.berdichev.biz/?p=168518,https://www.berdichev.biz/?p=168298,https://www.berdichev.biz/?p=168153,https://www.berdichev.biz/?p=168296,https://www.berdichev.biz/?p=168136,https://www.berdichev.biz/?p=168095,https://www.berdichev.biz/?p=168092,https://www.berdichev.biz/?p=168573,https://www.berdichev.biz/?p=168448,https://www.berdichev.biz/?p=168189,https://www.berdichev.biz/?p=168509,https://www.berdichev.biz/?p=168557,https://www.berdichev.biz/?p=168547,https://www.berdichev.biz/?p=168344,https://www.berdichev.biz/?p=168228,https://www.berdichev.biz/?p=168544,https://www.berdichev.biz/?p=167116,https://www.berdichev.biz/?p=168506,https://www.berdichev.biz/?p=168199,https://www.berdichev.biz/?p=167002,https://www.berdichev.biz/?p=168379,https://www.berdichev.biz/?p=167044,https://www.berdichev.biz/?p=168567,https://www.berdichev.biz/?p=167062,https://www.berdichev.biz/?p=167158,https://www.berdichev.biz/?p=167144,https://www.berdichev.biz/?p=168454,https://www.berdichev.biz/?p=168252,https://www.berdichev.biz/?p=168389,https://www.berdichev.biz/?p=168196,https://www.berdichev.biz/?p=168373,https://www.berdichev.biz/?p=168028,https://www.berdichev.biz/?p=168239,https://www.berdichev.biz/?p=167096,https://www.berdichev.biz/?p=168368,https://www.berdichev.biz/?p=168147,https://www.berdichev.biz/?p=168532,https://www.berdichev.biz/?p=168587,https://www.berdichev.biz/?p=167080,https://www.berdichev.biz/?p=167356,https://www.berdichev.biz/?p=167167,https://www.berdichev.biz/?p=168550,https://www.berdichev.biz/?p=168111,https://www.berdichev.biz/?p=168481,https://www.berdichev.biz/?p=168155,https://www.berdichev.biz/?p=167162,https://www.berdichev.biz/?p=168540,https://www.berdichev.biz/?p=168479,https://www.berdichev.biz/?p=168364,https://www.berdichev.biz/?p=167175,https://www.berdichev.biz/?p=168418,https://www.berdichev.biz/?p=167087,https://www.berdichev.biz/?p=167010,https://www.berdichev.biz/?p=168114,https://www.berdichev.biz/?p=168465,https://www.berdichev.biz/?p=168438,https://www.berdichev.biz/?p=167135,https://www.berdichev.biz/?p=168441,https://www.berdichev.biz/?p=168320,https://www.berdichev.biz/?p=168207,https://www.berdichev.biz/?p=168089,https://www.berdichev.biz/?p=168086,https://www.berdichev.biz/?p=168463,https://www.berdichev.biz/?p=168323,https://www.berdichev.biz/?p=166973,https://www.berdichev.biz/?p=167123,https://www.berdichev.biz/?p=168192,https://www.berdichev.biz/?p=168124,https://www.berdichev.biz/?p=168385,https://www.berdichev.biz/?p=168582,https://www.berdichev.biz/?p=168553,https://www.berdichev.biz/?p=167194,https://www.berdichev.biz/?p=166985,https://www.berdichev.biz/?p=168397,https://www.berdichev.biz/?p=166995,https://www.berdichev.biz/?p=168032,https://www.berdichev.biz/?p=168035,https://www.berdichev.biz/?p=167142,https://www.berdichev.biz/?p=168317,https://www.berdichev.biz/?p=168175,https://www.berdichev.biz/?p=168444,https://www.berdichev.biz/?p=167362,https://www.berdichev.biz/?p=168579,https://www.berdichev.biz/?p=168330,https://www.berdichev.biz/?p=168391,https://www.berdichev.biz/?p=168326,https://www.berdichev.biz/?p=167053,https://www.berdichev.biz/?p=168144,https://www.berdichev.biz/?p=167077,https://www.berdichev.biz/?p=168529,https://www.berdichev.biz/?p=168493,https://www.berdichev.biz/?p=168382,https://www.berdichev.biz/?p=167068,https://www.berdichev.biz/?p=167056,https://www.berdichev.biz/?p=167187,https://www.berdichev.biz/?p=168361,https://www.berdichev.biz/?p=168165,https://www.berdichev.biz/?p=168098,https://www.berdichev.biz/?p=168265,https://www.berdichev.biz/?p=168138,https://www.berdichev.biz/?p=167155,https://www.berdichev.biz/?p=168563,https://www.berdichev.biz/?p=168167",
+   "cursor": "https://www.berdichev.biz/?p=168567,https://www.berdichev.biz/?p=168274,https://www.berdichev.biz/?p=168196,https://www.berdichev.biz/?p=168423,https://www.berdichev.biz/?p=167187,https://www.berdichev.biz/?p=168406,https://www.berdichev.biz/?p=167093,https://www.berdichev.biz/?p=167148,https://www.berdichev.biz/?p=167059,https://www.berdichev.biz/?p=168475,https://www.berdichev.biz/?p=167085,https://www.berdichev.biz/?p=168506,https://www.berdichev.biz/?p=167144,https://www.berdichev.biz/?p=168342,https://www.berdichev.biz/?p=168451,https://www.berdichev.biz/?p=167369,https://www.berdichev.biz/?p=168255,https://www.berdichev.biz/?p=168357,https://www.berdichev.biz/?p=167082,https://www.berdichev.biz/?p=168391,https://www.berdichev.biz/?p=168241,https://www.berdichev.biz/?p=167132,https://www.berdichev.biz/?p=168415,https://www.berdichev.biz/?p=167056,https://www.berdichev.biz/?p=167077,https://www.berdichev.biz/?p=168532,https://www.berdichev.biz/?p=168089,https://www.berdichev.biz/?p=167165,https://www.berdichev.biz/?p=166980,https://www.berdichev.biz/?p=168550,https://www.berdichev.biz/?p=168308,https://www.berdichev.biz/?p=168092,https://www.berdichev.biz/?p=167162,https://www.berdichev.biz/?p=168493,https://www.berdichev.biz/?p=168323,https://www.berdichev.biz/?p=168150,https://www.berdichev.biz/?p=168589,https://www.berdichev.biz/?p=168048,https://www.berdichev.biz/?p=168095,https://www.berdichev.biz/?p=168382,https://www.berdichev.biz/?p=167053,https://www.berdichev.biz/?p=168192,https://www.berdichev.biz/?p=167087,https://www.berdichev.biz/?p=168127,https://www.berdichev.biz/?p=168529,https://www.berdichev.biz/?p=168141,https://www.berdichev.biz/?p=168348,https://www.berdichev.biz/?p=168330,https://www.berdichev.biz/?p=167010,https://www.berdichev.biz/?p=168028,https://www.berdichev.biz/?p=168582,https://www.berdichev.biz/?p=168438,https://www.berdichev.biz/?p=168553,https://www.berdichev.biz/?p=168144,https://www.berdichev.biz/?p=167192,https://www.berdichev.biz/?p=167190,https://www.berdichev.biz/?p=168271,https://www.berdichev.biz/?p=167175,https://www.berdichev.biz/?p=168344,https://www.berdichev.biz/?p=168479,https://www.berdichev.biz/?p=168354,https://www.berdichev.biz/?p=168181,https://www.berdichev.biz/?p=166989,https://www.berdichev.biz/?p=168544,https://www.berdichev.biz/?p=167012,https://www.berdichev.biz/?p=168412,https://www.berdichev.biz/?p=166977,https://www.berdichev.biz/?p=168370,https://www.berdichev.biz/?p=167090,https://www.berdichev.biz/?p=167184,https://www.berdichev.biz/?p=167129,https://www.berdichev.biz/?p=168041,https://www.berdichev.biz/?p=167039,https://www.berdichev.biz/?p=167072,https://www.berdichev.biz/?p=168579,https://www.berdichev.biz/?p=167158,https://www.berdichev.biz/?p=168468,https://www.berdichev.biz/?p=168441,https://www.berdichev.biz/?p=167080,https://www.berdichev.biz/?p=168577,https://www.berdichev.biz/?p=167142,https://www.berdichev.biz/?p=168187,https://www.berdichev.biz/?p=168283,https://www.berdichev.biz/?p=167372,https://www.berdichev.biz/?p=168487,https://www.berdichev.biz/?p=168153,https://www.berdichev.biz/?p=168080,https://www.berdichev.biz/?p=168268,https://www.berdichev.biz/?p=168518,https://www.berdichev.biz/?p=168259,https://www.berdichev.biz/?p=168465,https://www.berdichev.biz/?p=168526,https://www.berdichev.biz/?p=168032,https://www.berdichev.biz/?p=167002,https://www.berdichev.biz/?p=167152,https://www.berdichev.biz/?p=167173,https://www.berdichev.biz/?p=168147,https://www.berdichev.biz/?p=166973,https://www.berdichev.biz/?p=168138,https://www.berdichev.biz/?p=168503,https://www.berdichev.biz/?p=168379,https://www.berdichev.biz/?p=168265,https://www.berdichev.biz/?p=168202,https://www.berdichev.biz/?p=168389,https://www.berdichev.biz/?p=168435,https://www.berdichev.biz/?p=168557,https://www.berdichev.biz/?p=166985,https://www.berdichev.biz/?p=168317,https://www.berdichev.biz/?p=167356,https://www.berdichev.biz/?p=168570,https://www.berdichev.biz/?p=168351,https://www.berdichev.biz/?p=167112,https://www.berdichev.biz/?p=168418,https://www.berdichev.biz/?p=168385,https://www.berdichev.biz/?p=167123,https://www.berdichev.biz/?p=167024,https://www.berdichev.biz/?p=168537,https://www.berdichev.biz/?p=168368,https://www.berdichev.biz/?p=168563,https://www.berdichev.biz/?p=168207,https://www.berdichev.biz/?p=167062,https://www.berdichev.biz/?p=168171,https://www.berdichev.biz/?p=168098,https://www.berdichev.biz/?p=167178,https://www.berdichev.biz/?p=167170,https://www.berdichev.biz/?p=167362,https://www.berdichev.biz/?p=168114,https://www.berdichev.biz/?p=168167,https://www.berdichev.biz/?p=167194,https://www.berdichev.biz/?p=168460,https://www.berdichev.biz/?p=168257,https://www.berdichev.biz/?p=168585,https://www.berdichev.biz/?p=168189,https://www.berdichev.biz/?p=167352,https://www.berdichev.biz/?p=168223,https://www.berdichev.biz/?p=168540,https://www.berdichev.biz/?p=168262,https://www.berdichev.biz/?p=168136,https://www.berdichev.biz/?p=168403,https://www.berdichev.biz/?p=167155,https://www.berdichev.biz/?p=168484,https://www.berdichev.biz/?p=168326,https://www.berdichev.biz/?p=168446,https://www.berdichev.biz/?p=168155,https://www.berdichev.biz/?p=167359,https://www.berdichev.biz/?p=167030,https://www.berdichev.biz/?p=168249,https://www.berdichev.biz/?p=168165,https://www.berdichev.biz/?p=168228,https://www.berdichev.biz/?p=168199,https://www.berdichev.biz/?p=168515,https://www.berdichev.biz/?p=168559,https://www.berdichev.biz/?p=167167,https://www.berdichev.biz/?p=168290,https://www.berdichev.biz/?p=168535,https://www.berdichev.biz/?p=166995,https://www.berdichev.biz/?p=168105,https://www.berdichev.biz/?p=168320,https://www.berdichev.biz/?p=168239,https://www.berdichev.biz/?p=168524,https://www.berdichev.biz/?p=168124,https://www.berdichev.biz/?p=168512,https://www.berdichev.biz/?p=168509,https://www.berdichev.biz/?p=167044,https://www.berdichev.biz/?p=167068,https://www.berdichev.biz/?p=168122,https://www.berdichev.biz/?p=168496,https://www.berdichev.biz/?p=168587,https://www.berdichev.biz/?p=168394,https://www.berdichev.biz/?p=167096,https://www.berdichev.biz/?p=167099,https://www.berdichev.biz/?p=168175,https://www.berdichev.biz/?p=167116,https://www.berdichev.biz/?p=168454,https://www.berdichev.biz/?p=168035,https://www.berdichev.biz/?p=168400,https://www.berdichev.biz/?p=167135,https://www.berdichev.biz/?p=168361,https://www.berdichev.biz/?p=168444,https://www.berdichev.biz/?p=168102,https://www.berdichev.biz/?p=168463,https://www.berdichev.biz/?p=168083,https://www.berdichev.biz/?p=168364,https://www.berdichev.biz/?p=167181,https://www.berdichev.biz/?p=168547,https://www.berdichev.biz/?p=168397,https://www.berdichev.biz/?p=168333,https://www.berdichev.biz/?p=168111,https://www.berdichev.biz/?p=168448,https://www.berdichev.biz/?p=168481,https://www.berdichev.biz/?p=168373,https://www.berdichev.biz/?p=167015,https://www.berdichev.biz/?p=168230,https://www.berdichev.biz/?p=168298,https://www.berdichev.biz/?p=168252,https://www.berdichev.biz/?p=168573,https://www.berdichev.biz/?p=167376,https://www.berdichev.biz/?p=168296,https://www.berdichev.biz/?p=168130,https://www.berdichev.biz/?p=168086",
    "fails": 0,
    "last_item": "2026-12-29T06:45:45+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "korosten|telegram|@korostenskamiskarada": {
    "cursor": "13687",
@@ -10828,70 +10898,70 @@
    "last_ok": "2026-12-23T18:45:50+00:00"
   },
   "national|telegram|@Ukrenergo": {
-   "cursor": "5790",
+   "cursor": "5791",
    "fails": 0,
-   "last_item": "2026-12-29T08:15:35+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_item": "2026-12-29T09:45:49+00:00",
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "national|telegram|@dsns_telegram": {
-   "cursor": "84246",
+   "cursor": "84251",
    "fails": 0,
-   "last_item": "2026-12-29T08:15:35+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_item": "2026-12-29T09:45:49+00:00",
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "national|telegram|@suspilnenews": {
-   "cursor": "81818",
+   "cursor": "81822",
    "fails": 0,
-   "last_item": "2026-12-29T08:15:35+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_item": "2026-12-29T09:45:49+00:00",
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "national|telegram|@ukrinform_news": {
-   "cursor": "175400",
+   "cursor": "175404",
    "fails": 0,
-   "last_item": "2026-12-29T08:15:35+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_item": "2026-12-29T09:45:49+00:00",
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "oblast|telegram|@dsns_zhytomyr": {
    "cursor": "41186",
    "fails": 0,
    "last_item": "2026-12-29T08:15:35+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "oblast|telegram|@patrol_police_zt": {
-   "cursor": "14237",
+   "cursor": "14238",
    "fails": 0,
-   "last_item": "2026-12-29T06:45:45+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_item": "2026-12-29T09:45:49+00:00",
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "oblast|telegram|@suspilnezhytomyr": {
-   "cursor": "43284",
+   "cursor": "43285",
    "fails": 0,
-   "last_item": "2026-12-29T08:15:35+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_item": "2026-12-29T09:45:49+00:00",
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "oblast|telegram|@zhytomyrmilitaryadministration": {
-   "cursor": "61182",
+   "cursor": "61188",
    "fails": 0,
-   "last_item": "2026-12-29T08:15:35+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_item": "2026-12-29T09:45:49+00:00",
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "oblast|telegram|@zt_police": {
-   "cursor": "26940",
+   "cursor": "26941",
    "fails": 0,
-   "last_item": "2026-12-29T08:15:35+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_item": "2026-12-29T09:45:49+00:00",
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "oblast|telegram|@ztoe_ua": {
-   "cursor": "2050",
+   "cursor": "2051",
    "fails": 0,
-   "last_item": "2026-12-29T06:45:45+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_item": "2026-12-29T09:45:49+00:00",
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "oblast|web_scrape|https://zt.npu.gov.ua": {
    "cursor": "https://zt.npu.gov.ua/news/utochnennia-osobystykh-vidomostei-zavershylosia-spustoshenniam-rakhunku-zhytomyrski-politseiski-zasterihaiut-vid-shakhraiskoi-skhemy,https://zt.npu.gov.ua/news/pro-bezpeku-na-dorozi-ta-prava-dytyny-politseiski-korostenia-pospilkuvalysia-z-litseistamy,https://zt.npu.gov.ua/news/u-zhytomyri-politseiski-obiednaly-predstavnykiv-sylovykh-struktur-na-zmahanniakh-z-hyrovoho-sportu,https://zt.npu.gov.ua/news/na-zviahelshchyni-vnaslidok-dtp-travmy-otrymaly-pasazhyry-lehkovyka-politsiia-vstanovliuie-obstavyny-podii,https://zt.npu.gov.ua/news/smertelno-travmuvav-ridnoho-brata-u-zhytomyrskomu-raioni-politseiski-zatrymaly-pidozriuvanoho,https://zt.npu.gov.ua/news/slidchi-politsii-vstanovliuiut-svidkiv-dtp-shcho-stalasia-mynuloi-oseni-v-zhytomyri,https://zt.npu.gov.ua/news/zviahelski-politseiski-zasterihaiut-molod-vid-nebezpechnykh-propozytsii-v-interneti,https://zt.npu.gov.ua/news/na-zhytomyrshchyni-politsiia-zavershyla-rozsliduvannia-zahybeli-khudoby-pered-sudom-postane-dyrektor-derzhpidpryiemstva,https://zt.npu.gov.ua/news/vtratyly-ponad-360-tysiach-hryven-na-psevdoroboti-berdychivski-politseiski-rozsliduiut-shakhraistva,https://zt.npu.gov.ua/news/zhytomyrianyna-ekstradovano-z-polshchi-khlopets-vykradav-koshty-z-bankivskykh-rakhunkiv-ukraintsiv,https://zt.npu.gov.ua/news/prodavav-avto-v-interneti-zhytomyrski-politseiski-povidomyly-pro-pidozru-prychetnomu-do-nyzky-shakhraistv,https://zt.npu.gov.ua/news/navychky-shcho-riatuiut-zhyttia-u-zhytomyri-politseiski-provely-bezpekovi-navchannia-dlia-litseistiv,https://zt.npu.gov.ua/news/psevdokompensatsii-za-vidkliuchennia-svitla-politseiski-zviahelshchyny-poperedzhaiut-pro-cherhovu-shakhraisku-skhemu,https://zt.npu.gov.ua/news/u-natspolitsii-vyznachyly-priorytety-podalshoi-roboty-z-rozshuku-znyklykh-bezvisty-ta-identyfikatsii-zahyblykh,https://zt.npu.gov.ua/news/u-zhytomyrskomu-raioni-politseiski-zatrymaly-pidozriuvanoho-v-zamakhu-na-vbyvstvo-zhinky,https://zt.npu.gov.ua/news/vtratyla-ponad-37-tysiach-hryven-cherez-shakhraiv-politsiia-zhytomyra-zasterihaie,https://zt.npu.gov.ua/news/u-zviaheli-vnaslidok-dtp-tilesni-ushkodzhennia-otrymav-vodii-trytsykla-politsiia-vstanovliuie-obstavyny-podii,https://zt.npu.gov.ua/news/na-malynshchyni-politseiski-vstanovliuiut-obstavyny-travmuvannia-vodiiky-lehkovyka-v-dtp,https://zt.npu.gov.ua/news/politsiia-rozshukuie-bezvisty-znykloho-63-richnoho-zhytelia-berezivskoi-hromady,https://zt.npu.gov.ua/news/u-zhytomyri-politsiia-rozshukuie-piatokh-vykhovantsiv-reabilitatsiinoho-tsentru,https://zt.npu.gov.ua/news/druh-prosyt-u-borh-zhytomyrski-politseiski-zasterihaiut-vid-poshyrenoi-shakhraiskoi-skhemy_2026,https://zt.npu.gov.ua/news/pryhoshchav-ditei-narkotykamy-politseiski-vykryly-zhytelia-korostenia-v-zlochynakh,https://zt.npu.gov.ua/news/znai-svoi-prava-ta-bud-u-bezpetsi-zhytomyrski-politseiski-zaprosyly-na-hostyny-litseistiv,https://zt.npu.gov.ua/news/vnaslidok-rosiiskoi-ataky-na-zhytomyrshchyni-zahynuv-cholovik-shche-odyn-u-reanimatsii-politsiia-dokumentuie-voiennyi-zlochyn,https://zt.npu.gov.ua/news/na-zhytomyrshchyni-startuvav-nabir-na-zamishchennia-posad-molodshoho-ta-serednoho-skladu-politsii,https://zt.npu.gov.ua/news/pro-povahu-bezpeku-ta-zhyttia-bez-nasylstva-u-khoroshevi-politseiska-provela-uroky-dlia-uchniv-litseiu,https://zt.npu.gov.ua/news/troie-travmovanykh-sered-iakykh-nepovnolitnia-u-zhytomyri-politsiia-pratsiuie-na-mistsi-vorozhoi-ataky,https://zt.npu.gov.ua/news/daruvaly-emotsii-ta-pidtrymku-u-zhytomyri-politseiski-orhanizuvaly-dozvillia-dlia-ditei-zahyblykh-i-poranenykh-koleh,https://zt.npu.gov.ua/news/yednaiemo-kordony-dity-ta-politseiski-zhytomyrshchyny-doluchylysia-do-blahodiinoi-aktsii,https://zt.npu.gov.ua/news/poviryla-v-bankivsku-perevirku-ta-vtratyla-maizhe-5-000-dolariv-zviahelski-politseiski-vstanovliuiut-obstavyny-shakhraistva,https://zt.npu.gov.ua/news/bezpechni-zymovi-kanikuly-zviahelski-politseiski-nahadaly-ditiam-vazhlyvi-pravyla-pid-chas-vidpochynku,https://zt.npu.gov.ua/news/u-ruzhynskii-hromadi-predstavyly-novoho-kerivnyka-viddilennia-politsii,https://zt.npu.gov.ua/news/na-zhytomyrshchyni-politseiski-vykryly-skhemu-nezakonnoho-perepravlennia-cholovikiv-za-kordon,https://zt.npu.gov.ua/news/perevir-persh-nizh-poviryty-zviahelski-politseiski-zasterehly-liudei-starshoho-viku-vid-shakhraistva,https://zt.npu.gov.ua/news/na-zhytomyrshchyni-politseiski-vitaly-zi-sviatom-ditei-iaki-potrebuiut-osoblyvoi-pidtrymky,https://zt.npu.gov.ua/news/bezpechne-seredovyshche-pochynaietsia-z-povahy-zviahelski-politseiski-provely-zaniattia-dlia-pidlitkiv,https://zt.npu.gov.ua/news/pro-minnu-bezpeku-ta-pravyla-povedinky-z-nebezpechnymy-znakhidkamy-pravookhorontsi-berdycheva-provely-urok-dlia-litseistiv,https://zt.npu.gov.ua/news/na-zviahelshchyni-travmy-v-dtp-otrymaly-dvoie-liudei-politsiia-provodyt-rozsliduvannia,https://zt.npu.gov.ua/news/berdychivski-politseiski-doluchylysia-do-shchorichnoi-mizhnarodnoi-kampanii-16-dniv-proty-nasylstva,https://zt.npu.gov.ua/news/otruila-viiskovosluzhbovtsia-na-zamovlennia-politseiski-zhytomyrshchyny-zatrymaly-pidozriuvanu,https://zt.npu.gov.ua/news/politsiia-vstanovliuie-obstavyny-smertelnoi-dtp-na-zviahelshchyni,https://zt.npu.gov.ua/news/u-zhytomyri-travmy-v-dtp-otrymav-pishokhid-politsiia-vstanovliuie-obstavyny-podii-281226,https://zt.npu.gov.ua/news/sviatkovyi-nastrii-ta-urok-bezpeky-iuvenalna-politseiska-zavitala-do-zhytomyrskykh-doshkilniat,https://zt.npu.gov.ua/news/u-zviaheli-vnaslidok-dtp-travmy-otrymala-pishokhidka-politsiia-rozpochala-rozsliduvannia,https://zt.npu.gov.ua/news/na-zhytomyrshchyni-rozpochavsia-konkursnyi-vidbir-na-sluzhbu-do-batalionu-politsii-osoblyvoho-pryznachennia-striletskyi,https://zt.npu.gov.ua/news/vykraly-avto-znaiomoho-zhytomyrski-politseiski-vykryly-prychetnykh-do-uhonu,https://zt.npu.gov.ua/news/novi-vrazhennia-ta-malenki-peremohy-donka-poranenoho-spetspryznachentsia-politsii-vidvidala-kinnyi-tsentr-u-zhytomyri,https://zt.npu.gov.ua/news/politseiski-zhytomyrshchyny-pryvitaly-enerhetykiv-iz-profesiinym-sviatom,https://zt.npu.gov.ua/news/korostenski-politseiski-rozsliduiut-obstavyny-zahybeli-liudyny-na-zaliznytsi,https://zt.npu.gov.ua/news/politseiski-ta-riatuvalnyky-berdychivshchyny-provodiat-profilaktychni-zakhody-poblyzu-mistsevykh-vodoim,https://zt.npu.gov.ua/news/zhytomyrski-politseiski-zatrymaly-pidozriuvanoho-v-rozbiinomu-napadi-u-cherniakhovi,https://zt.npu.gov.ua/news/milionni-aktyvy-oformleni-na-kolyshniu-politseiski-vykryly-novi-obstavyny-makhinatsii-zastupnyka-zhytomyrskoho-miskoho-holovy,https://zt.npu.gov.ua/news/cherez-vorozhu-ataku-na-zhytomyrshchyni-zahynuv-cholovik-shche-12-liudei-poraneni-politsiia-dokumentuie-voiennyi-zlochyn-rf,https://zt.npu.gov.ua/news/15-rokiv-uviaznennia-za-derzhavnu-zradu-u-zhytomyri-zasudyly-ahentku-rf-za-pidhotovku-teraktu,https://zt.npu.gov.ua/news/politsiia-rozshukuie-bezvisty-znyklu-67-richnu-zhytelku-zhytomyrskoho-raionu,https://zt.npu.gov.ua/news/politseiskyi-zhytomyrshchyny-vziav-uchast-u-vseukrainskykh-ihrakh-neskorenykh,https://zt.npu.gov.ua/news/na-zhytomyrshchyni-pid-kolesamy-avtomobilia-zahynuv-pishokhid-politsiia-provodyt-rozsliduvannia,https://zt.npu.gov.ua/news/z-pochatku-roku-zhytomyrski-politseiski-rozshukaly-ta-povernuly-dodomu-85-ditei,https://zt.npu.gov.ua/news/vid-teorii-do-praktyky-zhytomyrski-politseiski-peredaiut-dosvid-maibutnim-koleham,https://zt.npu.gov.ua/news/zhytomyrski-politseiski-zavershyly-dosudove-rozsliduvannia-smertelnoi-dtp_2026,https://zt.npu.gov.ua/news/zhytomyrski-politseiski-pereviriaiut-zakonnist-prodazhu-novorichnykh-derev,https://zt.npu.gov.ua/news/u-dtp-v-peredmisti-zhytomyra-zahynula-zhinka-politseiski-rozpochaly-rozsliduvannia,https://zt.npu.gov.ua/news/na-zhytomyrshchyni-iuvenalni-politseiski-navchaiut-shkoliariv-pravyl-povedinky-na-dorozi,https://zt.npu.gov.ua/news/kredyt-bez-vidoma-vlasnytsi-zviahelski-politseiski-vstanovliuiut-obstavyny-shakhraistva,https://zt.npu.gov.ua/news/tovarysh-prosyt-pro-pozyku-zhytomyrski-politseiski-zasterihaiut-vid-poshyrenoi-shakhraiskoi-skhemy,https://zt.npu.gov.ua/news/zhytomyrski-politseiski-zasterihaiut-kompensatsiia-za-vidkliuchennia-svitla-shakhraistvo,https://zt.npu.gov.ua/news/prykhovani-zahrozy-v-kiberprostori-na-zhytomyrshchyni-pravookhorontsi-provely-onlain-zaniattia-dlia-shkoliariv,https://zt.npu.gov.ua/news/unaslidok-ataky-rf-poranenyi-cholovik-politsiia-dokumentuie-voienni-zlochyny-na-zhytomyrshchyni,https://zt.npu.gov.ua/news/politseiski-zhytomyrshchyny-vykryly-kanal-postachannia-narkotykiv-do-vypravnoi-ustanovy,https://zt.npu.gov.ua/news/na-zhytomyrshchyni-dlia-druzhyn-pravookhorontsiv-provely-kulinarnyi-maister-klas,https://zt.npu.gov.ua/news/teplo-dytiachykh-usmishok-zviahelski-politseiski-pryvitaly-himnazystiv-iz-zymovymy-sviatamy,https://zt.npu.gov.ua/news/vyrubaly-derev-na-ponad-135-mln-hryven-na-zhytomyrshchyni-politseiski-povidomyly-pro-pidozry-shistom-lisorubam,https://zt.npu.gov.ua/news/pryvlasnyv-prykrasy-ta-koshty-zhytomyrski-politseiski-povidomyly-pro-pidozru-pratsivnyku-lombardu,https://zt.npu.gov.ua/news/pidrobka-dokumentiv-ta-roztrata-biudzhetnykh-koshtiv-na-zhytomyrshchyni-politseiski-povidomyly-pro-pidozry-kerivnytstvu-sportshkoly,https://zt.npu.gov.ua/news/novi-vrazhennia-ta-emotsiine-vidnovlennia-u-zhytomyri-dlia-syna-poranenoho-politseiskoho-orhanizuvaly-ipoterapiiu,https://zt.npu.gov.ua/news/politseiski-zhytomyrshchyny-viddaly-shanu-zahyblomu-biitsiu-obiednanoi-shturmovoi-bryhady-npu-liut-kyrylu-banulu,https://zt.npu.gov.ua/news/do-6-rokiv-uviaznennia-zahrozhuie-zhyteliu-zhytomyrshchyny-za-zberihannia-dytiachoi-pornohrafii-politseiski-zavershyly-rozsliduvannia,https://zt.npu.gov.ua/news/na-zhytomyrshchyni-politseiski-peredaly-podarunky-ditiam-zahyblykh-ta-znyklykh-bezvisty-na-viini-koleh,https://zt.npu.gov.ua/news/vnosyly-nepravdyvi-dani-pro-medychni-posluhy-politseiski-zhytomyrshchyny-zavershyly-rozsliduvannia-finansovykh-makhinatsii,https://zt.npu.gov.ua/news/vyrubuvaly-sosny-navit-u-zapovidnii-zoni-na-zhytomyrshchyni-sudytymut-dvokh-chornykh-lisorubiv,https://zt.npu.gov.ua/news/emihratsiia-za-1700-dolariv-na-zhytomyrshchyni-politseiski-vykryly-skhemu-nezakonnoho-perepravlennia-cholovikiv-cherez-kordon,https://zt.npu.gov.ua/news/vymahaly-hroshi-za-gratamy-slidchi-politsii-zavershyly-rozsliduvannia-zlochynnoi-diialnosti-uviaznenykh-u-zhytomyri,https://zt.npu.gov.ua/news/na-zhytomyrshchyni-politseiski-zatrymaly-pidozriuvanoho-v-ubyvstvi-odnoseltsia,https://zt.npu.gov.ua/news/na-korostenshchyni-v-dtp-travmuvavsia-mototsyklist-politsiia-vstanovliuie-obstavyny,https://zt.npu.gov.ua/news/na-zhytomyrshchyni-politseiski-psykholohy-ta-kinolohy-dopomahaiut-u-vidnovlenni-poranenykh-zakhysnykiv,https://zt.npu.gov.ua/news/karta-dytiachykh-bazhan-zhytomyrski-politseiski-doluchylysia-do-blahodiinoi-aktsii,https://zt.npu.gov.ua/news/netverezoiu-sila-za-kermo-avto-i-vchynyla-smertelnu-dtp-u-radomyshli-politseiski-povidomyly-pro-pidozru-vodiitsi,https://zt.npu.gov.ua/news/zakhyst-prav-ditei-zviahelski-politseiski-doluchylysia-do-praktychnoho-vorkshopu,https://zt.npu.gov.ua/news/unaslidok-dtp-na-zviahelshchyni-travmy-otrymav-pishokhid-politsiia-rozpochala-rozsliduvannia,https://zt.npu.gov.ua/news/teplyi-hruden-dlia-tvaryn-zviahelski-politseiski-ta-shkoliari-podbaly-pro-chotyrylapykh,https://zt.npu.gov.ua/news/u-liubari-zapratsiuvala-systema-custody-records-politsiia-zhytomyrshchyny-prodovzhuie-vprovadzhuvaty-standarty-zakhystu-prav-liudyny,https://zt.npu.gov.ua/news/shakhrai-oshukaly-pensionerku-na-ponad-16-tysiach-hryven-politsiia-zhytomyra-zasterihaie-pro-zlochynnu-skhemu,https://zt.npu.gov.ua/news/onlain-robota-vid-shakhraiv-zhytomyrski-politseiski-zasterihaiut-vid-poshyrenoi-zlodiiskoi-skhemy,https://zt.npu.gov.ua/news/zviahelski-politseiski-rozpovily-litseistam-pro-prava-ditei-ta-ikh-zakhyst,https://zt.npu.gov.ua/news/berdychivski-politseiski-provodiat-rozsliduvannia-dtp-z-travmuvanniam-mototsyklista,https://zt.npu.gov.ua/news/u-zhytomyrskomu-raioni-na-trasi-kyiv-chop-zitknulysia-mikroavtobus-i-vantazhivka-politseiski-vstanovliuiut-obstavyny,https://zt.npu.gov.ua/news/ne-stante-mishenniu-dlia-zlovmysnykiv-zhytomyrski-politseiski-zasterihaiut-liudei-pokhyloho-viku-vid-protypravnykh-posiahan,https://zt.npu.gov.ua/news/na-zhytomyrshchyni-politseiski-vykryly-pidpilnyi-hralnyi-zaklad,https://zt.npu.gov.ua/news/u-berdychivskomu-raionnomu-viddili-politsii-vidbulasia-zustrich-z-litseistamy,https://zt.npu.gov.ua/news/u-berdychevi-pid-kolesa-lehkovyka-potrapyla-dytyna-politseiski-vstanovliuiut-obstavyny-dtp,https://zt.npu.gov.ua/news/pratsivnyky-viddilu-zapobihannia-koruptsii-politsii-zhytomyrshchyny-doluchylysia-do-profesiinoho-obhovorennia-aktualnykh-pytan-rozbudovy-dobrochesnosti,https://zt.npu.gov.ua/news/u-zhytomyri-travmy-v-dtp-otrymav-17-richnyi-pishokhid-politsiia-provodyt-rozsliduvannia,https://zt.npu.gov.ua/news/u-zhytomyri-vnaslidok-lobovoho-zitknennia-lehkovykiv-travmovano-dvokh-vodiiv-politseiski-rozpochaly-dosudove-rozsliduvannia,https://zt.npu.gov.ua/news/politseiski-zhytomyrshchyny-zavershyly-rozsliduvannia-diialnosti-realizatoriv-falsyfikovanoho-alkoholiu,https://zt.npu.gov.ua/news/politseiski-ta-sapery-rozpovily-berdychivskym-litseistam-pro-pravyla-minnoi-ta-voiennoi-bezpeky,https://zt.npu.gov.ua/news/mobilnyi-klas-bezpeky-zviahelski-politseiski-ta-riatuvalnyky-navchaiut-litseistiv-vazhlyvykh-pravyl,https://zt.npu.gov.ua/news/povaha-do-dosvidu-ta-vdiachnist-za-sluzhbu-nachalnyk-politsii-zhytomyrshchyny-zustrivsia-z-veteranamy,https://zt.npu.gov.ua/news/dotrymannia-prav-liudyny-v-prioryteti-zhytomyrski-politseiski-pidbyly-pidsumky-roboty-informatsiinoi-pidsystemy-custody-records,https://zt.npu.gov.ua/news/politseiski-zhytomyrshchyny-pryvitaly-vykhovantsiv-sotsialnykh-zakladiv-iz-dnem-zakhystu-ditei,https://zt.npu.gov.ua/news/vidpochynok-bez-ryzykiv-zhytomyrski-politseiski-nahadaly-litseistam-pravyla-bezpeky,https://zt.npu.gov.ua/news/na-zhytomyrshchyni-vidkryly-78-mu-politseisku-stantsiiu-bezpeka-stala-blyzhchoiu-do-zhyteliv-pishchivskoi-hromady",
    "fails": 0,
    "last_item": "2026-12-28T15:45:48+00:00",
-   "last_ok": "2026-12-29T08:15:35+00:00"
+   "last_ok": "2026-12-29T09:45:49+00:00"
   },
   "radomyshl|telegram|@radomyshl_city": {
    "cursor": "33441",
