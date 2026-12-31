@@ -2,28 +2,6 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "31078339"
-  ],
-  "channel_id": "berdychiv",
-  "due_at": "2026-12-31T18:22:27+00:00",
-  "html": "<b>На Бердичівщині розшукують зниклого 14-річного Назара Струтовського</b>\n\n❗️ Поліцейські Бердичівщини розшукують безвісти зниклого 14-річного Назара Струтовського.\n\nЯкщо ви щось знаєте про місцеперебування хлопця, зателефонуйте на 102.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "local",
-  "media": [
-   {
-    "type": "photo",
-    "url": "https://cdn4.telesco.pe/file/hMo5hVR7WV31XEjQRJNwkKxnKDZM88CwGjhvscmAnS1UpDvcB8V4HPjfgbEXrf8sZ36HKA42kPAQ1iJ0NaDudD8ComExJMRBEf2POK3RVvMEWp_FBFiOOGiZZAa7F8q_96q_MASDOjcfWBY92rTiI-Z1riiDLzGdr_-DPkl2zKxWYX1O1dsXoEKpH0-kDQK7LGKW0xWt-DNAMsUNLP1hcZ1psL40ZyOxhSwdF1yqYYzIPx5v3ZZfkhVIZDOzbe8YH-qkpSIr1Zult3BJUxCbVB3yLBojHLkFEVni4FUmlvXN35HsG5HSh6u57A9esCE4ZtQ-1Nl_PgS9LACfBIpJQw.jpg"
-   }
-  ],
-  "run_id": "2026-12-31T19-15",
-  "source_urls": [
-   "https://t.me/rio_berdychiv_informatsiya/38633"
-  ],
-  "text": "На Бердичівщині розшукують зниклого 14-річного Назара Струтовського\n\n❗️ Поліцейські Бердичівщини розшукують безвісти зниклого 14-річного Назара Струтовського.\n\nЯкщо ви щось знаєте про місцеперебування хлопця, зателефонуйте на 102.",
-  "urgent": false
- },
- {
-  "attempts": 0,
-  "candidate_ids": [
    "2439012e"
   ],
   "channel_id": "berdychiv",
