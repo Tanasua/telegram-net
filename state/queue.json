@@ -1,1 +1,46 @@
-[]
+[
+ {
+  "attempts": 0,
+  "candidate_ids": [
+   "a2b6b827"
+  ],
+  "channel_id": "berdychiv",
+  "due_at": "2026-12-31T14:57:14+00:00",
+  "html": "<b>Біля госпіталю встановили 29 антипаркувальних півсфер</b>\n\n🚧 30 грудня працівники шляхової дільниці встановили на тротуарі біля госпіталю в Бердичеві 29 антипаркувальних бетонних напівсфер. Це має запобігти хаотичному паркуванню в пішохідній зоні та забезпечити вільний і безпечний прохід для пішоходів.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
+  "kind": "local",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://cdn4.telesco.pe/file/Qow2dzziRv9Bf_hoxpg5w4ysd9OvEnk9S590t28Ut_A-n2_Au_i99vLtWDV7Phvsf1_EL9CoxhijZE6B0Xmm7L7X135TwF88b7RSH4evTzMJfHKMd1_h3571lniw8uSo8TKSYreKNwCOUla6C1ahz-QM4zB7JjA0ZyCXcP05CCAWn4Lcv87e4wurvr0wk4SLi_ur_lSeQkQqcHZzsNU8TdydyL_3jCUAkTYPe-rYn_7Rk5N9PvpxiqBmAJXU_LE-4UoZKcBA-R-eKFz1KeHsWFdgfuWBl0IRi_SE7vR-em9-McGV3Os-Z1obF3CI6g9hRIFbiE9foAz1mrrCs7-mxQ.jpg"
+   }
+  ],
+  "run_id": "2026-12-31T16-15",
+  "source_urls": [
+   "https://t.me/Officially_in_Berdychiv/68080"
+  ],
+  "text": "Біля госпіталю встановили 29 антипаркувальних півсфер\n\n🚧 30 грудня працівники шляхової дільниці встановили на тротуарі біля госпіталю в Бердичеві 29 антипаркувальних бетонних напівсфер. Це має запобігти хаотичному паркуванню в пішохідній зоні та забезпечити вільний і безпечний прохід для пішоходів.",
+  "urgent": false
+ },
+ {
+  "attempts": 0,
+  "candidate_ids": [
+   "4e6c160d"
+  ],
+  "channel_id": "berdychiv",
+  "due_at": "2026-12-31T15:37:14+00:00",
+  "html": "<b>Ще 350 українських захисників повернулися додому з полону</b>\n\n🫂 Відбувся четвертий етап обміну військовополоненими: ще 350 захисників повернулися додому. Більшість із них захищала Україну на Донецькому й Харківському напрямках, ще частина — на Сумщині, Запоріжжі, Луганщині, Дніпровщині й Херсонщині.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
+  "kind": "national",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://cdn4.telesco.pe/file/Xb5mEEKlwNpvmNNgnpENUlpvCEQsIzCybSAGqEiXzVW6SaaOmBcSxdEYXuYw5ioMQSDAFmxK8q1h1cK4ku4vtPMTMB2X4oyh_1B4oA4-hTn9_qq5pJB04csOlQfvefU8WPvrKMKieiTb3JHkmJAFNy55cBDF6U8DCKJRQ5kHTvU6nsq7R-fj_Site7_shYVT441BIrvG-xMArIjs5X90yIJIcIYgOlDfgIbVYrOcYYx2hbyyOYQBNi3dDzx2gudghJz5wi6SOZRBZDL1DcGU7_xonpBOcShl-sSPvCzqixMr7mW6aScvjkhD0K1l6On4HQpOG6fL1l9ds2kRPWKgaQ.jpg"
+   }
+  ],
+  "run_id": "2026-12-31T16-15",
+  "source_urls": [
+   "https://t.me/rio_berdychiv_informatsiya/38628"
+  ],
+  "text": "Ще 350 українських захисників повернулися додому з полону\n\n🫂 Відбувся четвертий етап обміну військовополоненими: ще 350 захисників повернулися додому. Більшість із них захищала Україну на Донецькому й Харківському напрямках, ще частина — на Сумщині, Запоріжжі, Луганщині, Дніпровщині й Херсонщині.",
+  "urgent": false
+ }
+]
