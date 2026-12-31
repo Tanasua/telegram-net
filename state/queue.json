@@ -2,33 +2,6 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "569879e1"
-  ],
-  "channel_id": "berdychiv",
-  "cover": {
-   "fallback_html": "<b>З полону повернувся земляк із Бердичівщини, а завтра в нього день народження</b>\n\n🇺🇦 Сьогодні, в останній день року, з російського полону повернувся наш земляк — Микола Назаров із Бердичівщини. Захисник пробув у неволі два роки, а завтра, 1 січня, у нього день народження.\n\nНайцінніший подарунок, який тільки можна уявити. З поверненням додому!\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-   "photo": "https://cdn4.telesco.pe/file/Tefs3as4t6GrLiwFM1Enz8gqM7lfpjDBWVd70Fb4QjR4pIvoBC-RgffJuLtiCM8XMcT7BXbHMPA10oEcwnJ1HafEcy_SHE1Hd1krZ0MEq1PryKk3ZKzhTUovepBZonZRvjSMP_7_GI_fbNCaOotuMYcz8f6l9NkJlupdyrBpu9f8Bo2RRIGJ3FXDeM_B-pjUccY-uMJso4-5EKthkrtaIwo1ZVfLMQtsqi3oMqN1XSlOlh3O-NGX9D8YVT2dj7tPtU0AOyOFici-P0_qYK8wda5ghE5qvB3ILxgl__eYUsCugIbxuD2tako22EdXbrBd9-690s7xNTSqcRpXqSx3EQ.jpg",
-   "title": "З полону повернувся земляк із Бердичівщини, а завтра в нього день народження"
-  },
-  "due_at": "2026-12-31T20:22:27+00:00",
-  "html": "🇺🇦 Сьогодні, в останній день року, з російського полону повернувся наш земляк — Микола Назаров із Бердичівщини. Захисник пробув у неволі два роки, а завтра, 1 січня, у нього день народження.\n\nНайцінніший подарунок, який тільки можна уявити. З поверненням додому!\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "local",
-  "media": [
-   {
-    "type": "photo",
-    "url": "https://cdn4.telesco.pe/file/Tefs3as4t6GrLiwFM1Enz8gqM7lfpjDBWVd70Fb4QjR4pIvoBC-RgffJuLtiCM8XMcT7BXbHMPA10oEcwnJ1HafEcy_SHE1Hd1krZ0MEq1PryKk3ZKzhTUovepBZonZRvjSMP_7_GI_fbNCaOotuMYcz8f6l9NkJlupdyrBpu9f8Bo2RRIGJ3FXDeM_B-pjUccY-uMJso4-5EKthkrtaIwo1ZVfLMQtsqi3oMqN1XSlOlh3O-NGX9D8YVT2dj7tPtU0AOyOFici-P0_qYK8wda5ghE5qvB3ILxgl__eYUsCugIbxuD2tako22EdXbrBd9-690s7xNTSqcRpXqSx3EQ.jpg"
-   }
-  ],
-  "run_id": "2026-12-31T20-45",
-  "source_urls": [
-   "https://t.me/rio_berdychiv_informatsiya/38636"
-  ],
-  "text": "🇺🇦 Сьогодні, в останній день року, з російського полону повернувся наш земляк — Микола Назаров із Бердичівщини. Захисник пробув у неволі два роки, а завтра, 1 січня, у нього день народження.\n\nНайцінніший подарунок, який тільки можна уявити. З поверненням додому!",
-  "urgent": false
- },
- {
-  "attempts": 0,
-  "candidate_ids": [
    "59cd71ed"
   ],
   "channel_id": "berdychiv",
