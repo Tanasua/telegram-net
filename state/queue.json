@@ -2,28 +2,6 @@
  {
   "attempts": 0,
   "candidate_ids": [
-   "156718cc"
-  ],
-  "channel_id": "berdychiv",
-  "due_at": "2027-01-01T13:46:36+00:00",
-  "html": "<b>ЄС заборонив імпорт російського скрапленого газу</b>\n\n🇪🇺 З 1 січня в ЄС набув чинності закон про заборону імпорту російського скрапленого природного газу. Імпортери мають підтверджувати, що газ не російського походження, а за порушення компаніям загрожують значні штрафи.\n\nНаступний етап — відмова від російського трубопровідного газу: довгострокові контракти на його постачання мають припинити дію до 30 вересня 2027 року.\n\n<b>❤️ Мій Бердичів | Новини Бердичева 🇺🇦</b>\n\n⚡️Новини нашого району⚡️\n\n<a href=\"https://t.me/myberdychivnews\"><b>👉👉👉 Підписатися 👈👈👈</b></a>",
-  "kind": "national",
-  "media": [
-   {
-    "type": "photo",
-    "url": "https://cdn4.telesco.pe/file/PvbKtqsKylSH5a3WqXg_viV6AjmEwJ-8JAV4EienKCoMbgQ862bpOBspL9dKAzA83jntoUC7v_Ho6lk6gWkR1gRR2V8JgeI4f4wFFAGoiSgGU64GtDDg6WsegHpI_7VhodTX2aqnFc_IRpD8uZfqmpIoltGLsHf8-KYtny4UMyfTpMkW4F6wA7LPVjThiRDfjbUECBuaX-giNS1gUqSb0rRHafx0IR87GO6sAKT94_sqecxshII5M1C1j6j_CWalGLEFcYVZGCIBy4dN0HM2_x1iS020n7qhwFG24c5AE2jrQPRjL92X7GEIJlZfFT4NjAzqOwGdLzrwOfQ5MbGrjg.jpg"
-   }
-  ],
-  "run_id": "2027-01-01T13-15",
-  "source_urls": [
-   "https://t.me/ukrinform_news/175578"
-  ],
-  "text": "ЄС заборонив імпорт російського скрапленого газу\n\n🇪🇺 З 1 січня в ЄС набув чинності закон про заборону імпорту російського скрапленого природного газу. Імпортери мають підтверджувати, що газ не російського походження, а за порушення компаніям загрожують значні штрафи.\n\nНаступний етап — відмова від російського трубопровідного газу: довгострокові контракти на його постачання мають припинити дію до 30 вересня 2027 року.",
-  "urgent": false
- },
- {
-  "attempts": 0,
-  "candidate_ids": [
    "47e20aa7"
   ],
   "channel_id": "berdychiv",
