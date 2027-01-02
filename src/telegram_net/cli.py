@@ -257,12 +257,13 @@ def cmd_alerts(args) -> int:
     if not relay_on:
         logger.warning("Сигнали тривоги на паузі (settings.alerts_relay=false): цикл лише відлічує розклад workflow")
     sender = None if args.dry_run or not relay_on else _publisher(required=True)
-    map_provider = None
+    map_provider = local_maps = None
     if not args.no_map and relay_on:
         from telegram_net.neptun import capture_map
+        from telegram_net.neptun_view import default_capturer
 
-        map_provider = capture_map
-    relay = AlertRelay(config, sender, map_provider)
+        map_provider, local_maps = capture_map, default_capturer
+    relay = AlertRelay(config, sender, map_provider, local_maps=local_maps)
     http = httpx.Client(timeout=15)
     url = f"https://t.me/s/{config.settings.alerts_source}"
 
